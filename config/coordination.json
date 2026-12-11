@@ -21,16 +21,16 @@
       "priority": "P0",
       "title": "Activar sincronización de 10 minutos y revisar primera ejecución",
       "owner": null,
-      "status": "pendiente",
-      "reason": "Requiere subir el workflow y permitir Actions; el horario puede retrasarse."
+      "status": "resuelto",
+      "reason": "Primera ejecución 48744880270 completada: diez fuentes con estado ok. Cron cada diez minutos configurado; GitHub puede retrasarlo."
     },
     {
       "id": "SP-004",
       "priority": "P1",
       "title": "Activar GitHub Pages para el tablero de lectura",
       "owner": null,
-      "status": "pendiente",
-      "reason": "La aplicación estática queda preparada; el despliegue requiere configuración de la repo."
+      "status": "resuelto",
+      "reason": "Pages configurado con GitHub Actions. Despliegue 48745000379 completado y tablero verificado en https://zs-nexus.github.io/Hospital-Index/."
     },
     {
       "id": "SP-005",
@@ -75,7 +75,7 @@
     {
       "id": "SEG-005",
       "priority": "P1",
-      "title": "Precisar los 21 casos de uso con criterios de aceptación",
+      "title": "Precisar los 32 requisitos actuales con criterios de aceptación",
       "owner": null,
       "status": "propuesto",
       "reason": "El Google Doc actual contiene 32 entradas, dos CU6 y ningún CU24; se conservan 21 casos del PDF como referencia histórica."
@@ -99,7 +99,7 @@
     {
       "id": "SEG-007",
       "priority": "P0",
-      "title": "Resolver catálogo de 34 roles frente a 38 entradas del documento",
+      "title": "Consolidar catálogo de roles con el contrato actual",
       "owner": null,
       "status": "actualizado_por_contrato",
       "reason": "Se toma como referencia el contrato v1.3 publicado: 40 roles en 11 módulos. No se realizaron altas de roles."
