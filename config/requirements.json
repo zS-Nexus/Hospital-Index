@@ -1,0 +1,454 @@
+[
+  {
+    "id": "SEG-DOC-CU01",
+    "sourceNumber": 1,
+    "title": "Autenticar usuario",
+    "group": "Sesiones y tokens",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "codigo_observado",
+      "note": "Login presente; integración con Urgencias pendiente de aceptación.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/AuthController.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU02",
+    "sourceNumber": 2,
+    "title": "Emitir token",
+    "group": "Sesiones y tokens",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "codigo_observado",
+      "note": "Firma RS256 y claims presentes; no acredita despliegue.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Auth/JwtTokenIssuer.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU03",
+    "sourceNumber": 3,
+    "title": "Validar sesión y firma del JWT",
+    "group": "Sesiones y tokens",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+      "level": "parcial",
+      "note": "Validación JWT y sesión central presentes; validar integración y comportamiento tras cierre.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/src/TAIH.Seguridad.Api/Program.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU04",
+    "sourceNumber": 4,
+    "title": "Validar expiración y renovar token",
+    "group": "Sesiones y tokens",
+    "source": "coordinacion",
+    "question": "Se observa expiración en código; no se observó endpoint de refresh ni ciclo completo de revocación.",
+    "codeEvidence": {
+      "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+      "level": "fuera_del_alcance_actual",
+      "note": "El contrato v1.3 no prevé refresh_token; se vuelve a iniciar sesión al expirar. No registrar como implementación fallida.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/docs/INTEGRACION_SEGURIDAD.md"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU05",
+    "sourceNumber": 5,
+    "title": "Cerrar sesión y revocar token",
+    "group": "Sesiones y tokens",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+      "level": "codigo_observado",
+      "note": "Se incorporaron cierre y revocación de sesión central; no se presupone revocación inmediata de JWT ya emitidos en otros módulos.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU06-CATALOGO",
+    "sourceNumber": 6,
+    "title": "Administrar catálogo de roles y permisos por módulo y usuario",
+    "group": "Roles y permisos",
+    "source": "coordinacion",
+    "question": "El contrato v1.3 declara 40 roles; falta matriz de permisos por recurso. CU6 sigue duplicado en el Google Doc histórico.",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "Alta/consulta de roles presentes; permisos por recurso y discrepancias pendientes.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/RolesController.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU06-ALTA-USUARIO",
+    "sourceNumber": 6,
+    "title": "Alta de usuario",
+    "group": "Roles y permisos",
+    "source": "coordinacion",
+    "question": "El documento repite CU6. Se conserva un identificador interno único; no se ha aprobado una renumeración.",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "codigo_observado",
+      "note": "Alta administrativa y validación de roles existentes presentes.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU07",
+    "sourceNumber": 7,
+    "title": "Asignar rol a usuario",
+    "group": "Roles y permisos",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "Asignación al crear usuario; falta operación sobre usuario existente.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU08",
+    "sourceNumber": 8,
+    "title": "Modificar rol de usuario",
+    "group": "Roles y permisos",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "pendiente",
+      "note": "No se observó modificación de asignaciones existentes.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU09",
+    "sourceNumber": 9,
+    "title": "Consultar usuarios y roles por departamento",
+    "group": "Roles y permisos",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "codigo_observado",
+      "note": "Consultas administrativas presentes.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU10",
+    "sourceNumber": 10,
+    "title": "Evaluar autorización según rol",
+    "group": "Roles y permisos",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "Políticas presentes; falta matriz por recurso y alcance.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU11",
+    "sourceNumber": 11,
+    "title": "Detectar y bloquear acceso no autorizado",
+    "group": "Roles y permisos",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "401/403 presentes; ampliar pruebas entre equipos.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU12",
+    "sourceNumber": 12,
+    "title": "Registrar errores o fallos no controlados",
+    "group": "Monitoreo y protección",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "Manejador de errores presente; monitoreo del hospital pendiente.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU13",
+    "sourceNumber": 13,
+    "title": "Detectar y alertar comportamientos anómalos",
+    "group": "Monitoreo y protección",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "Hay límites e intentos de login; faltan alertas completas.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU14",
+    "sourceNumber": 14,
+    "title": "Detectar y bloquear SQL injection",
+    "group": "Monitoreo y protección",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "Uso de EF; falta evidencia de cobertura SQL injection en módulos externos.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU15",
+    "sourceNumber": 15,
+    "title": "Prevenir XSS en HTML",
+    "group": "Monitoreo y protección",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "CSP/cabeceras presentes; revisar contextos de salida.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU16",
+    "sourceNumber": 16,
+    "title": "Prevenir XSS en TypeScript",
+    "group": "Monitoreo y protección",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "TypeScript por sí solo no neutraliza XSS.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU17",
+    "sourceNumber": 17,
+    "title": "Prevenir CSRF y robo de sesión",
+    "group": "Monitoreo y protección",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "por_precisar",
+      "note": "Definir defensa según cookies o Bearer de cada consumidor.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU18",
+    "sourceNumber": 18,
+    "title": "Prevenir navegación forzada y acceso indebido",
+    "group": "Monitoreo y protección",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "Requiere autorización en APIs, no solo navegación de la UI.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU19",
+    "sourceNumber": 19,
+    "title": "Ajustes preventivos frente a DDoS",
+    "group": "Monitoreo y protección",
+    "source": "coordinacion",
+    "question": "Rate limiting no acredita mitigación volumétrica ni una prueba de capacidad del hospital.",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "Rate limiting no acredita defensa DDoS volumétrica.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU20",
+    "sourceNumber": 20,
+    "title": "Pruebas de SQL injection",
+    "group": "Pruebas de seguridad",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "evidencia_pendiente",
+      "note": "Faltan resultados reproducibles específicos de SQL injection.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU21",
+    "sourceNumber": 21,
+    "title": "Pruebas de XSS",
+    "group": "Pruebas de seguridad",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "evidencia_pendiente",
+      "note": "Faltan resultados por contexto de XSS.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU22",
+    "sourceNumber": 22,
+    "title": "Pruebas de CSRF",
+    "group": "Pruebas de seguridad",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "evidencia_pendiente",
+      "note": "Faltan resultados según transporte real de credenciales.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU23",
+    "sourceNumber": 23,
+    "title": "Pruebas de control de acceso",
+    "group": "Pruebas de seguridad",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "Ampliar pruebas de control de acceso a recursos y escrituras.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU25",
+    "sourceNumber": 25,
+    "title": "Registrar actividades de usuario durante la sesión",
+    "group": "Auditoría y reportes",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+      "level": "codigo_observado",
+      "note": "Se incorporó bitácora de las operaciones de Seguridad; actividades externas requieren integración por módulo.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU26",
+    "sourceNumber": 26,
+    "title": "Consultar bitácora por usuario y módulo",
+    "group": "Auditoría y reportes",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+      "level": "codigo_observado",
+      "note": "Se documenta GET /api/bitacora con filtros, paginación y SEG_ADMIN; aceptación integrada pendiente.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU27",
+    "sourceNumber": 27,
+    "title": "Generar reportes de incidentes",
+    "group": "Auditoría y reportes",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "solo_esquema",
+      "note": "Esquema de incidentes presente; generación de reportes pendiente.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU28",
+    "sourceNumber": 28,
+    "title": "Consultar y visualizar reportes",
+    "group": "Auditoría y reportes",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "pendiente",
+      "note": "Consulta de reportes sin evidencia completa.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU29",
+    "sourceNumber": 29,
+    "title": "Exportar reportes de incidentes",
+    "group": "Auditoría y reportes",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "pendiente",
+      "note": "Exportación sin evidencia completa.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU30",
+    "sourceNumber": 30,
+    "title": "Registrar actividades internas de seguridad",
+    "group": "Control interno",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+      "level": "codigo_observado",
+      "note": "Se registran operaciones administrativas y de autenticación de SEG.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU31",
+    "sourceNumber": 31,
+    "title": "Consultar logs del módulo de seguridad",
+    "group": "Control interno",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+      "level": "parcial",
+      "note": "Consulta de bitácora presente; no equivale a un visor de todos los logs técnicos del hospital.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  },
+  {
+    "id": "SEG-DOC-CU32",
+    "sourceNumber": 32,
+    "title": "Verificar integridad y salud del módulo",
+    "group": "Control interno",
+    "source": "coordinacion",
+    "codeEvidence": {
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "level": "parcial",
+      "note": "Health de bases presente; integridad funcional por definir.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Salud/SaludBaseDatos.cs"
+    },
+    "acceptanceStatus": "pendiente_de_aceptacion"
+  }
+]

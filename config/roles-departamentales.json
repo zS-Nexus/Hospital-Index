@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "version": "1.3",
+  "source": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/docs/INTEGRACION_SEGURIDAD.md",
+  "sourceSha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+  "namesStatus": "documentados_como_acordados_en_contrato",
+  "moduleCodesStatus": "segun_contrato_publicado",
+  "roleCodesStatus": "segun_contrato_publicado",
+  "expectedDepartments": 11,
+  "expectedRoles": 40,
+  "scope": "Referencia documental; no asigna usuarios, permisos ni roles en el hospital.",
+  "departments": [
+    {
+      "modulo": "SEG",
+      "nombre": "Seguridad Informática",
+      "roles": [
+        {
+          "codigo": "ADMIN",
+          "nombre": "ADMIN"
+        }
+      ]
+    },
+    {
+      "modulo": "TS",
+      "nombre": "Trabajo Social",
+      "roles": [
+        {
+          "codigo": "TRABAJADOR_SOCIAL",
+          "nombre": "TRABAJADOR SOCIAL"
+        },
+        {
+          "codigo": "ADMIN",
+          "nombre": "ADMIN"
+        }
+      ]
+    },
+    {
+      "modulo": "EXP",
+      "nombre": "Expediente Clínico",
+      "roles": [
+        {
+          "codigo": "REGISTRO",
+          "nombre": "REGISTRO"
+        },
+        {
+          "codigo": "MEDICO",
+          "nombre": "MEDICO"
+        },
+        {
+          "codigo": "ENFERMERIA",
+          "nombre": "ENFERMERIA"
+        },
+        {
+          "codigo": "RESPONSABLE",
+          "nombre": "RESPONSABLE"
+        },
+        {
+          "codigo": "ADMIN",
+          "nombre": "ADMIN"
+        }
+      ]
+    },
+    {
+      "modulo": "ALM",
+      "nombre": "Almacén",
+      "roles": [
+        {
+          "codigo": "ALMACENISTA",
+          "nombre": "ALMACENISTA"
+        },
+        {
+          "codigo": "SUPERVISOR_ALMACEN",
+          "nombre": "SUPERVISOR ALMACEN"
+        },
+        {
+          "codigo": "RESPONSABLE_INVENTARIO",
+          "nombre": "RESPONSABLE INVENTARIO"
+        },
+        {
+          "codigo": "CALIDAD",
+          "nombre": "CALIDAD"
+        },
+        {
+          "codigo": "RESPONSABLE_DISPOSICION",
+          "nombre": "RESPONSABLE DISPOSICION"
+        }
+      ]
+    },
+    {
+      "modulo": "QX",
+      "nombre": "Quirófano",
+      "roles": [
+        {
+          "codigo": "JEFE",
+          "nombre": "JEFE"
+        },
+        {
+          "codigo": "CIRUJANO",
+          "nombre": "CIRUJANO"
+        },
+        {
+          "codigo": "ANESTESIOLOGO",
+          "nombre": "ANESTESIOLOGO"
+        },
+        {
+          "codigo": "ENFERMERIA",
+          "nombre": "ENFERMERIA"
+        },
+        {
+          "codigo": "APOYO",
+          "nombre": "APOYO"
+        },
+        {
+          "codigo": "LIMPIEZA",
+          "nombre": "LIMPIEZA"
+        }
+      ]
+    },
+    {
+      "modulo": "FAR",
+      "nombre": "Farmacia",
+      "roles": [
+        {
+          "codigo": "FARMACEUTICO",
+          "nombre": "FARMACEUTICO"
+        },
+        {
+          "codigo": "AUXILIAR_FARMACIA",
+          "nombre": "AUXILIAR FARMACIA"
+        },
+        {
+          "codigo": "SUPERVISOR_FARMACIA",
+          "nombre": "SUPERVISOR FARMACIA"
+        },
+        {
+          "codigo": "RESPONSABLE_SANITARIO",
+          "nombre": "RESPONSABLE SANITARIO"
+        }
+      ]
+    },
+    {
+      "modulo": "URG",
+      "nombre": "Urgencias",
+      "roles": [
+        {
+          "codigo": "RECEPCIONISTA",
+          "nombre": "RECEPCIONISTA"
+        },
+        {
+          "codigo": "ENFERMERO",
+          "nombre": "ENFERMERO"
+        },
+        {
+          "codigo": "MEDICO",
+          "nombre": "MEDICO"
+        },
+        {
+          "codigo": "ADMIN",
+          "nombre": "ADMIN"
+        }
+      ]
+    },
+    {
+      "modulo": "BS",
+      "nombre": "Banco de Sangre",
+      "roles": [
+        {
+          "codigo": "MEDICO",
+          "nombre": "MEDICO"
+        },
+        {
+          "codigo": "ADMIN",
+          "nombre": "ADMIN"
+        },
+        {
+          "codigo": "PERSONAL_BANCO",
+          "nombre": "PERSONAL BANCO"
+        }
+      ]
+    },
+    {
+      "modulo": "CE",
+      "nombre": "Consulta Externa",
+      "roles": [
+        {
+          "codigo": "RECEPCION",
+          "nombre": "RECEPCION"
+        },
+        {
+          "codigo": "MEDICO",
+          "nombre": "MEDICO"
+        },
+        {
+          "codigo": "ADMIN",
+          "nombre": "ADMIN"
+        }
+      ]
+    },
+    {
+      "modulo": "IMG",
+      "nombre": "Imagenología",
+      "roles": [
+        {
+          "codigo": "MEDICO_SOLICITANTE",
+          "nombre": "MEDICO SOLICITANTE"
+        },
+        {
+          "codigo": "PERSONAL_IMAGENOLOGIA",
+          "nombre": "PERSONAL IMAGENOLOGIA"
+        },
+        {
+          "codigo": "ADMIN",
+          "nombre": "ADMIN"
+        }
+      ]
+    },
+    {
+      "modulo": "HOS",
+      "nombre": "Piso Hospitalario",
+      "roles": [
+        {
+          "codigo": "ENFERMERO",
+          "nombre": "ENFERMERO"
+        },
+        {
+          "codigo": "MEDICO",
+          "nombre": "MEDICO"
+        },
+        {
+          "codigo": "JEFE_PISO",
+          "nombre": "JEFE PISO"
+        },
+        {
+          "codigo": "ADMIN",
+          "nombre": "ADMIN"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "status": "referencia_vigente",
+    "historicalCounts": [
+      34,
+      38
+    ],
+    "note": "Las listas anteriores son históricas; el contrato publicado declara 40 roles en 11 módulos."
+  }
+}

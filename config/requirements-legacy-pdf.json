@@ -1,0 +1,130 @@
+[
+  {
+    "id": "SEG-CU01",
+    "title": "Autenticar usuario y emitir token",
+    "group": "Sesiones y tokens",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU02",
+    "title": "Validar sesión y firma del JWT",
+    "group": "Sesiones y tokens",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU03",
+    "title": "Validar expiración y renovar token",
+    "group": "Sesiones y tokens",
+    "source": "seguridad-cu",
+    "question": "Definir expiración, sesión activa, refresh token y revocación; no extender un token vencido sin política acordada."
+  },
+  {
+    "id": "SEG-CU04",
+    "title": "Cerrar sesión y revocar token",
+    "group": "Sesiones y tokens",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU05",
+    "title": "Administrar roles y permisos por departamento y usuario",
+    "group": "Roles y permisos",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU06",
+    "title": "Asignar o modificar rol a usuario",
+    "group": "Roles y permisos",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU07",
+    "title": "Consultar usuarios y roles por departamento",
+    "group": "Roles y permisos",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU08",
+    "title": "Evaluar autorización según rol",
+    "group": "Roles y permisos",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU09",
+    "title": "Detectar y bloquear acceso no autorizado",
+    "group": "Roles y permisos",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU10",
+    "title": "Registrar errores o fallos no controlados",
+    "group": "Monitoreo e incidentes",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU11",
+    "title": "Detectar y alertar comportamientos anómalos",
+    "group": "Monitoreo e incidentes",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU12",
+    "title": "Bloquear sesiones o actividades sospechosas",
+    "group": "Monitoreo e incidentes",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU13",
+    "title": "Registrar actividades durante la sesión",
+    "group": "Monitoreo e incidentes",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU14",
+    "title": "Consultar bitácoras por usuario y departamento",
+    "group": "Monitoreo e incidentes",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU15",
+    "title": "Generar reportes de incidentes",
+    "group": "Monitoreo e incidentes",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU16",
+    "title": "Consultar y visualizar reportes de incidentes",
+    "group": "Monitoreo e incidentes",
+    "source": "seguridad-cu",
+    "question": "La nota fotográfica indica duplicidad con CU10; requiere confirmación del profesor antes de eliminar o fusionar."
+  },
+  {
+    "id": "SEG-CU17",
+    "title": "Exportar reportes de incidentes",
+    "group": "Monitoreo e incidentes",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU18",
+    "title": "Dar seguimiento a incidentes",
+    "group": "Monitoreo e incidentes",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU19",
+    "title": "Registrar actividades internas de seguridad",
+    "group": "Control interno",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU20",
+    "title": "Consultar logs del módulo de seguridad",
+    "group": "Control interno",
+    "source": "seguridad-cu"
+  },
+  {
+    "id": "SEG-CU21",
+    "title": "Verificar integridad y salud del módulo",
+    "group": "Control interno",
+    "source": "seguridad-cu"
+  }
+]

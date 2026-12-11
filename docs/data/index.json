@@ -1,0 +1,1388 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T08:24:56.071Z",
+  "collectionMethod": "pendiente_primera_sincronizacion",
+  "project": {
+    "name": "SILERIO · Hospital Index",
+    "expectedTeams": 10,
+    "staleAfterMinutes": 20,
+    "repositories": [
+      {
+        "id": "seguridad",
+        "name": "Seguridad informática",
+        "module": "SEG",
+        "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+        "team": "Responsable por confirmar",
+        "branches": "all",
+        "integrationBranch": "features/develop",
+        "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+      },
+      {
+        "id": "almacen",
+        "name": "Almacén",
+        "module": "ALM",
+        "repository": "ITD-CoordinacionCC/TAIH_Almacen",
+        "team": "Responsable por confirmar",
+        "branches": "all",
+        "integrationBranch": "develop",
+        "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+      },
+      {
+        "id": "consulta-externa",
+        "name": "Consulta externa",
+        "module": "CE",
+        "repository": "ITD-CoordinacionCC/TAIH_ConsultaExterna",
+        "team": "Responsable por confirmar",
+        "branches": "all",
+        "integrationBranch": "main",
+        "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+      },
+      {
+        "id": "expediente",
+        "name": "Expediente clínico",
+        "module": "EXP",
+        "repository": "ITD-CoordinacionCC/TAIH_ExpedienteClinico",
+        "team": "Responsable por confirmar",
+        "branches": "all",
+        "integrationBranch": "main",
+        "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+      },
+      {
+        "id": "farmacia",
+        "name": "Farmacia",
+        "module": "FAR",
+        "repository": "ITD-CoordinacionCC/TAIH_Farmacias",
+        "team": "Responsable por confirmar",
+        "branches": "all",
+        "integrationBranch": "develop",
+        "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+      },
+      {
+        "id": "imagenologia",
+        "name": "Imagenología",
+        "module": "IMG",
+        "repository": "ITD-CoordinacionCC/TAIH_Imagenologia",
+        "team": "Responsable por confirmar",
+        "branches": "all",
+        "integrationBranch": "develop",
+        "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+      },
+      {
+        "id": "piso-hospitalario",
+        "name": "Piso hospitalario",
+        "module": "HOS",
+        "repository": "ITD-CoordinacionCC/TAIH_PisoHospitalario",
+        "team": "Responsable por confirmar",
+        "branches": "all",
+        "integrationBranch": "develop",
+        "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+      },
+      {
+        "id": "quirofano",
+        "name": "Quirófano",
+        "module": "QX",
+        "repository": "ITD-CoordinacionCC/TAIH_Quirofano",
+        "team": "Responsable por confirmar",
+        "branches": "all",
+        "integrationBranch": "develop",
+        "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+      },
+      {
+        "id": "trabajo-social",
+        "name": "Trabajo social",
+        "module": "TS",
+        "repository": "ITD-CoordinacionCC/TAIH_TrabajoSocial",
+        "team": "Responsable por confirmar",
+        "branches": "all",
+        "integrationBranch": "develop",
+        "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+      },
+      {
+        "id": "urgencias",
+        "name": "Urgencias",
+        "module": "URG",
+        "repository": "ITD-CoordinacionCC/TAIH_Urgencias",
+        "team": "Responsable por confirmar",
+        "branches": "all",
+        "integrationBranch": "develop",
+        "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+      }
+    ],
+    "documents": [
+      {
+        "id": "contrato-vigente",
+        "title": "Contrato de integración de Seguridad v1.3",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/docs/INTEGRACION_SEGURIDAD.md",
+        "readStatus": "leido",
+        "scope": "Fuente vigente para roles, SSO, tokens de servicio, bitácora y decisión de no usar refresh_token por ahora."
+      },
+      {
+        "id": "seguridad-cu",
+        "title": "CasosDeUso_Seguridad.pdf",
+        "readStatus": "leido",
+        "scope": "21 casos de uso; requisitos, no evidencia de implementación Referencia histórica: contrastar con el contrato v1.3 de la repo."
+      },
+      {
+        "id": "seguridad-objetivo",
+        "title": "Seguridad Informática.docx",
+        "readStatus": "leido",
+        "scope": "Objetivo, ocho actividades y relación con todos los departamentos"
+      },
+      {
+        "id": "coordinacion",
+        "title": "Documento de coordinación",
+        "url": "https://docs.google.com/document/d/1_IWXauc4bm6VYEe-9hbrrQ9A75kxL4uCUmdJtv9TlSk/edit",
+        "readStatus": "leido",
+        "scope": "Exportación revisada el 10 de diciembre: 32 entradas, CU6 duplicado, CU24 ausente y 38 entradas de rol. No se presupone aceptación. Referencia histórica: contrastar con el contrato v1.3 de la repo."
+      },
+      {
+        "id": "apps-extra",
+        "title": "Apps sin Silerio.zip",
+        "readStatus": "leido",
+        "scope": "Exportación de conversación: propuesta de contratos JSON, errores, token, puertos, propiedad de datos y endpoints. Sin código adjunto de módulos. Datos personales excluidos."
+      },
+      {
+        "id": "topicos",
+        "title": "Tópicos de desarrollo de apps.zip",
+        "readStatus": "leido",
+        "scope": "Conversación del equipo: sesiones, vulnerabilidades y logs; prioridad de autenticación de Urgencias y estructura de base. Datos personales excluidos."
+      },
+      {
+        "id": "notas-fotos",
+        "title": "Dos fotografías aportadas",
+        "readStatus": "leido",
+        "scope": "Notas sobre JMeter, SQL injection, XSS, CSRF, roles y rate limiting; detalles pendientes de acuerdo"
+      },
+      {
+        "id": "roles-coordinador",
+        "title": "Roles aportados por el coordinador",
+        "readStatus": "leido",
+        "scope": "34 roles en diez departamentos. Diferencias con las 38 entradas del Google Doc pendientes de resolución. Referencia histórica: contrastar con el contrato v1.3 de la repo."
+      }
+    ],
+    "expectedModules": 11,
+    "missingModules": [
+      {
+        "module": "BS",
+        "name": "Banco de Sangre",
+        "reason": "No se localizó una repo pública en la búsqueda TAIH de la organización; enlace pendiente de confirmar."
+      }
+    ]
+  },
+  "repositories": [
+    {
+      "id": "seguridad",
+      "name": "Seguridad informática",
+      "module": "SEG",
+      "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+      "team": "Responsable por confirmar",
+      "branches": [],
+      "integrationBranch": "features/develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad",
+      "defaultBranch": "features/develop",
+      "status": "pendiente",
+      "indexedAt": null,
+      "lastAttemptAt": null,
+      "issues": null,
+      "pulls": null,
+      "recentRuns": null,
+      "warnings": [
+        "Repo localizada; primera sincronización automática pendiente. No se ha inferido avance funcional."
+      ]
+    },
+    {
+      "id": "almacen",
+      "name": "Almacén",
+      "module": "ALM",
+      "repository": "ITD-CoordinacionCC/TAIH_Almacen",
+      "team": "Responsable por confirmar",
+      "branches": [],
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Almacen",
+      "defaultBranch": "develop",
+      "status": "pendiente",
+      "indexedAt": null,
+      "lastAttemptAt": null,
+      "issues": null,
+      "pulls": null,
+      "recentRuns": null,
+      "warnings": [
+        "Repo localizada; primera sincronización automática pendiente. No se ha inferido avance funcional."
+      ]
+    },
+    {
+      "id": "consulta-externa",
+      "name": "Consulta externa",
+      "module": "CE",
+      "repository": "ITD-CoordinacionCC/TAIH_ConsultaExterna",
+      "team": "Responsable por confirmar",
+      "branches": [],
+      "integrationBranch": "main",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna",
+      "defaultBranch": "main",
+      "status": "pendiente",
+      "indexedAt": null,
+      "lastAttemptAt": null,
+      "issues": null,
+      "pulls": null,
+      "recentRuns": null,
+      "warnings": [
+        "Repo localizada; primera sincronización automática pendiente. No se ha inferido avance funcional."
+      ]
+    },
+    {
+      "id": "expediente",
+      "name": "Expediente clínico",
+      "module": "EXP",
+      "repository": "ITD-CoordinacionCC/TAIH_ExpedienteClinico",
+      "team": "Responsable por confirmar",
+      "branches": [],
+      "integrationBranch": "main",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico",
+      "defaultBranch": "main",
+      "status": "pendiente",
+      "indexedAt": null,
+      "lastAttemptAt": null,
+      "issues": null,
+      "pulls": null,
+      "recentRuns": null,
+      "warnings": [
+        "Repo localizada; primera sincronización automática pendiente. No se ha inferido avance funcional."
+      ]
+    },
+    {
+      "id": "farmacia",
+      "name": "Farmacia",
+      "module": "FAR",
+      "repository": "ITD-CoordinacionCC/TAIH_Farmacias",
+      "team": "Responsable por confirmar",
+      "branches": [],
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias",
+      "defaultBranch": "develop",
+      "status": "pendiente",
+      "indexedAt": null,
+      "lastAttemptAt": null,
+      "issues": null,
+      "pulls": null,
+      "recentRuns": null,
+      "warnings": [
+        "Repo localizada; primera sincronización automática pendiente. No se ha inferido avance funcional."
+      ]
+    },
+    {
+      "id": "imagenologia",
+      "name": "Imagenología",
+      "module": "IMG",
+      "repository": "ITD-CoordinacionCC/TAIH_Imagenologia",
+      "team": "Responsable por confirmar",
+      "branches": [],
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia",
+      "defaultBranch": "develop",
+      "status": "pendiente",
+      "indexedAt": null,
+      "lastAttemptAt": null,
+      "issues": null,
+      "pulls": null,
+      "recentRuns": null,
+      "warnings": [
+        "Repo localizada; primera sincronización automática pendiente. No se ha inferido avance funcional."
+      ]
+    },
+    {
+      "id": "piso-hospitalario",
+      "name": "Piso hospitalario",
+      "module": "HOS",
+      "repository": "ITD-CoordinacionCC/TAIH_PisoHospitalario",
+      "team": "Responsable por confirmar",
+      "branches": [],
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario",
+      "defaultBranch": "develop",
+      "status": "pendiente",
+      "indexedAt": null,
+      "lastAttemptAt": null,
+      "issues": null,
+      "pulls": null,
+      "recentRuns": null,
+      "warnings": [
+        "Repo localizada; primera sincronización automática pendiente. No se ha inferido avance funcional."
+      ]
+    },
+    {
+      "id": "quirofano",
+      "name": "Quirófano",
+      "module": "QX",
+      "repository": "ITD-CoordinacionCC/TAIH_Quirofano",
+      "team": "Responsable por confirmar",
+      "branches": [],
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano",
+      "defaultBranch": "develop",
+      "status": "pendiente",
+      "indexedAt": null,
+      "lastAttemptAt": null,
+      "issues": null,
+      "pulls": null,
+      "recentRuns": null,
+      "warnings": [
+        "Repo localizada; primera sincronización automática pendiente. No se ha inferido avance funcional."
+      ]
+    },
+    {
+      "id": "trabajo-social",
+      "name": "Trabajo social",
+      "module": "TS",
+      "repository": "ITD-CoordinacionCC/TAIH_TrabajoSocial",
+      "team": "Responsable por confirmar",
+      "branches": [],
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial",
+      "defaultBranch": "develop",
+      "status": "pendiente",
+      "indexedAt": null,
+      "lastAttemptAt": null,
+      "issues": null,
+      "pulls": null,
+      "recentRuns": null,
+      "warnings": [
+        "Repo localizada; primera sincronización automática pendiente. No se ha inferido avance funcional."
+      ]
+    },
+    {
+      "id": "urgencias",
+      "name": "Urgencias",
+      "module": "URG",
+      "repository": "ITD-CoordinacionCC/TAIH_Urgencias",
+      "team": "Responsable por confirmar",
+      "branches": [],
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Urgencias",
+      "defaultBranch": "develop",
+      "status": "pendiente",
+      "indexedAt": null,
+      "lastAttemptAt": null,
+      "issues": null,
+      "pulls": null,
+      "recentRuns": null,
+      "warnings": [
+        "Repo localizada; primera sincronización automática pendiente. No se ha inferido avance funcional."
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "SEG-DOC-CU01",
+      "sourceNumber": 1,
+      "title": "Autenticar usuario",
+      "group": "Sesiones y tokens",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "codigo_observado",
+        "note": "Login presente; integración con Urgencias pendiente de aceptación.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/AuthController.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU02",
+      "sourceNumber": 2,
+      "title": "Emitir token",
+      "group": "Sesiones y tokens",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "codigo_observado",
+        "note": "Firma RS256 y claims presentes; no acredita despliegue.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Auth/JwtTokenIssuer.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU03",
+      "sourceNumber": 3,
+      "title": "Validar sesión y firma del JWT",
+      "group": "Sesiones y tokens",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+        "level": "parcial",
+        "note": "Validación JWT y sesión central presentes; validar integración y comportamiento tras cierre.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/src/TAIH.Seguridad.Api/Program.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU04",
+      "sourceNumber": 4,
+      "title": "Validar expiración y renovar token",
+      "group": "Sesiones y tokens",
+      "source": "coordinacion",
+      "question": "Se observa expiración en código; no se observó endpoint de refresh ni ciclo completo de revocación.",
+      "codeEvidence": {
+        "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+        "level": "fuera_del_alcance_actual",
+        "note": "El contrato v1.3 no prevé refresh_token; se vuelve a iniciar sesión al expirar. No registrar como implementación fallida.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/docs/INTEGRACION_SEGURIDAD.md"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU05",
+      "sourceNumber": 5,
+      "title": "Cerrar sesión y revocar token",
+      "group": "Sesiones y tokens",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+        "level": "codigo_observado",
+        "note": "Se incorporaron cierre y revocación de sesión central; no se presupone revocación inmediata de JWT ya emitidos en otros módulos.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU06-CATALOGO",
+      "sourceNumber": 6,
+      "title": "Administrar catálogo de roles y permisos por módulo y usuario",
+      "group": "Roles y permisos",
+      "source": "coordinacion",
+      "question": "El contrato v1.3 declara 40 roles; falta matriz de permisos por recurso. CU6 sigue duplicado en el Google Doc histórico.",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "Alta/consulta de roles presentes; permisos por recurso y discrepancias pendientes.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/RolesController.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU06-ALTA-USUARIO",
+      "sourceNumber": 6,
+      "title": "Alta de usuario",
+      "group": "Roles y permisos",
+      "source": "coordinacion",
+      "question": "El documento repite CU6. Se conserva un identificador interno único; no se ha aprobado una renumeración.",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "codigo_observado",
+        "note": "Alta administrativa y validación de roles existentes presentes.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU07",
+      "sourceNumber": 7,
+      "title": "Asignar rol a usuario",
+      "group": "Roles y permisos",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "Asignación al crear usuario; falta operación sobre usuario existente.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU08",
+      "sourceNumber": 8,
+      "title": "Modificar rol de usuario",
+      "group": "Roles y permisos",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "pendiente",
+        "note": "No se observó modificación de asignaciones existentes.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU09",
+      "sourceNumber": 9,
+      "title": "Consultar usuarios y roles por departamento",
+      "group": "Roles y permisos",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "codigo_observado",
+        "note": "Consultas administrativas presentes.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU10",
+      "sourceNumber": 10,
+      "title": "Evaluar autorización según rol",
+      "group": "Roles y permisos",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "Políticas presentes; falta matriz por recurso y alcance.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU11",
+      "sourceNumber": 11,
+      "title": "Detectar y bloquear acceso no autorizado",
+      "group": "Roles y permisos",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "401/403 presentes; ampliar pruebas entre equipos.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU12",
+      "sourceNumber": 12,
+      "title": "Registrar errores o fallos no controlados",
+      "group": "Monitoreo y protección",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "Manejador de errores presente; monitoreo del hospital pendiente.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU13",
+      "sourceNumber": 13,
+      "title": "Detectar y alertar comportamientos anómalos",
+      "group": "Monitoreo y protección",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "Hay límites e intentos de login; faltan alertas completas.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU14",
+      "sourceNumber": 14,
+      "title": "Detectar y bloquear SQL injection",
+      "group": "Monitoreo y protección",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "Uso de EF; falta evidencia de cobertura SQL injection en módulos externos.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU15",
+      "sourceNumber": 15,
+      "title": "Prevenir XSS en HTML",
+      "group": "Monitoreo y protección",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "CSP/cabeceras presentes; revisar contextos de salida.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU16",
+      "sourceNumber": 16,
+      "title": "Prevenir XSS en TypeScript",
+      "group": "Monitoreo y protección",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "TypeScript por sí solo no neutraliza XSS.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU17",
+      "sourceNumber": 17,
+      "title": "Prevenir CSRF y robo de sesión",
+      "group": "Monitoreo y protección",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "por_precisar",
+        "note": "Definir defensa según cookies o Bearer de cada consumidor.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU18",
+      "sourceNumber": 18,
+      "title": "Prevenir navegación forzada y acceso indebido",
+      "group": "Monitoreo y protección",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "Requiere autorización en APIs, no solo navegación de la UI.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU19",
+      "sourceNumber": 19,
+      "title": "Ajustes preventivos frente a DDoS",
+      "group": "Monitoreo y protección",
+      "source": "coordinacion",
+      "question": "Rate limiting no acredita mitigación volumétrica ni una prueba de capacidad del hospital.",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "Rate limiting no acredita defensa DDoS volumétrica.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU20",
+      "sourceNumber": 20,
+      "title": "Pruebas de SQL injection",
+      "group": "Pruebas de seguridad",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "evidencia_pendiente",
+        "note": "Faltan resultados reproducibles específicos de SQL injection.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU21",
+      "sourceNumber": 21,
+      "title": "Pruebas de XSS",
+      "group": "Pruebas de seguridad",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "evidencia_pendiente",
+        "note": "Faltan resultados por contexto de XSS.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU22",
+      "sourceNumber": 22,
+      "title": "Pruebas de CSRF",
+      "group": "Pruebas de seguridad",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "evidencia_pendiente",
+        "note": "Faltan resultados según transporte real de credenciales.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU23",
+      "sourceNumber": 23,
+      "title": "Pruebas de control de acceso",
+      "group": "Pruebas de seguridad",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "Ampliar pruebas de control de acceso a recursos y escrituras.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU25",
+      "sourceNumber": 25,
+      "title": "Registrar actividades de usuario durante la sesión",
+      "group": "Auditoría y reportes",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+        "level": "codigo_observado",
+        "note": "Se incorporó bitácora de las operaciones de Seguridad; actividades externas requieren integración por módulo.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU26",
+      "sourceNumber": 26,
+      "title": "Consultar bitácora por usuario y módulo",
+      "group": "Auditoría y reportes",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+        "level": "codigo_observado",
+        "note": "Se documenta GET /api/bitacora con filtros, paginación y SEG_ADMIN; aceptación integrada pendiente.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU27",
+      "sourceNumber": 27,
+      "title": "Generar reportes de incidentes",
+      "group": "Auditoría y reportes",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "solo_esquema",
+        "note": "Esquema de incidentes presente; generación de reportes pendiente.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU28",
+      "sourceNumber": 28,
+      "title": "Consultar y visualizar reportes",
+      "group": "Auditoría y reportes",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "pendiente",
+        "note": "Consulta de reportes sin evidencia completa.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU29",
+      "sourceNumber": 29,
+      "title": "Exportar reportes de incidentes",
+      "group": "Auditoría y reportes",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "pendiente",
+        "note": "Exportación sin evidencia completa.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU30",
+      "sourceNumber": 30,
+      "title": "Registrar actividades internas de seguridad",
+      "group": "Control interno",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+        "level": "codigo_observado",
+        "note": "Se registran operaciones administrativas y de autenticación de SEG.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU31",
+      "sourceNumber": 31,
+      "title": "Consultar logs del módulo de seguridad",
+      "group": "Control interno",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+        "level": "parcial",
+        "note": "Consulta de bitácora presente; no equivale a un visor de todos los logs técnicos del hospital.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    },
+    {
+      "id": "SEG-DOC-CU32",
+      "sourceNumber": 32,
+      "title": "Verificar integridad y salud del módulo",
+      "group": "Control interno",
+      "source": "coordinacion",
+      "codeEvidence": {
+        "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+        "level": "parcial",
+        "note": "Health de bases presente; integridad funcional por definir.",
+        "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Salud/SaludBaseDatos.cs"
+      },
+      "acceptanceStatus": "pendiente_de_aceptacion",
+      "status": "documentado_sin_verificar",
+      "signals": [],
+      "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
+    }
+  ],
+  "coordination": {
+    "tasks": [
+      {
+        "id": "SP-001",
+        "priority": "P0",
+        "title": "Habilitar escritura en Hospital-Index y publicar la base probada",
+        "owner": null,
+        "status": "resuelto",
+        "reason": "Se confirmó push=true con la conexión zS-Nexus. Solo Hospital-Index admite escritura; fuentes ITD de solo lectura."
+      },
+      {
+        "id": "SP-002",
+        "priority": "P0",
+        "title": "Confirmar responsables y localizar la repo de Banco de Sangre",
+        "owner": null,
+        "status": "parcial",
+        "reason": "Diez repos públicas registradas; responsables por confirmar. El contrato enumera once módulos."
+      },
+      {
+        "id": "SP-003",
+        "priority": "P0",
+        "title": "Activar sincronización de 10 minutos y revisar primera ejecución",
+        "owner": null,
+        "status": "pendiente",
+        "reason": "Requiere subir el workflow y permitir Actions; el horario puede retrasarse."
+      },
+      {
+        "id": "SP-004",
+        "priority": "P1",
+        "title": "Activar GitHub Pages para el tablero de lectura",
+        "owner": null,
+        "status": "pendiente",
+        "reason": "La aplicación estática queda preparada; el despliegue requiere configuración de la repo."
+      },
+      {
+        "id": "SP-005",
+        "priority": "P0",
+        "title": "Leer el Google Doc y extraer los dos ZIP",
+        "owner": null,
+        "status": "resuelto",
+        "reason": "Se leyeron el documento exportado y los dos ZIP. Se excluyeron datos personales de las conversaciones."
+      },
+      {
+        "id": "SEG-001",
+        "priority": "P0",
+        "title": "Acordar contrato de identidad, sesión y errores con todos los equipos",
+        "owner": null,
+        "status": "propuesto",
+        "reason": "Definir emisor, audiencia, claves, roles, departamentos, renovación, revocación y códigos de respuesta."
+      },
+      {
+        "id": "SEG-002",
+        "priority": "P0",
+        "title": "Acordar matriz de roles, permisos y recursos por módulo",
+        "owner": null,
+        "status": "propuesto",
+        "reason": "Cada equipo confirma sus recursos y acciones; seguridad consolida las reglas."
+      },
+      {
+        "id": "SEG-003",
+        "priority": "P0",
+        "title": "Investigar CI fallido y ejecutar pruebas sobre el commit actual",
+        "owner": null,
+        "status": "revisado",
+        "reason": "Hay versiones nuevas posteriores a 640758d; el indexador consulta CI por SHA sin heredar resultados de commits anteriores."
+      },
+      {
+        "id": "SEG-004",
+        "priority": "P1",
+        "title": "Definir contrato de eventos de auditoría y tratamiento de fallos",
+        "owner": null,
+        "status": "propuesto",
+        "reason": "Acordar campos mínimos y cómo evitar que auditoría interrumpa módulos clínicos; nunca almacenar tokens o datos de pacientes en Spider."
+      },
+      {
+        "id": "SEG-005",
+        "priority": "P1",
+        "title": "Precisar los 21 casos de uso con criterios de aceptación",
+        "owner": null,
+        "status": "propuesto",
+        "reason": "El Google Doc actual contiene 32 entradas, dos CU6 y ningún CU24; se conservan 21 casos del PDF como referencia histórica."
+      },
+      {
+        "id": "SEG-006",
+        "priority": "P1",
+        "title": "Crear plan de pruebas de seguridad en entorno autorizado",
+        "owner": null,
+        "status": "propuesto",
+        "reason": "SQL injection, XSS, CSRF, permisos, expiración de sesión y límites de peticiones; no ejecutar carga ni ataques desde Spider."
+      },
+      {
+        "id": "SP-006",
+        "priority": "P2",
+        "title": "Añadir API autenticada o MCP para consultas desde chats",
+        "owner": null,
+        "status": "propuesto",
+        "reason": "La V0.1 ofrece JSON y contexto copiable. No incluye un servidor MCP ni chat IA integrado."
+      },
+      {
+        "id": "SEG-007",
+        "priority": "P0",
+        "title": "Resolver catálogo de 34 roles frente a 38 entradas del documento",
+        "owner": null,
+        "status": "actualizado_por_contrato",
+        "reason": "Se toma como referencia el contrato v1.3 publicado: 40 roles en 11 módulos. No se realizaron altas de roles."
+      },
+      {
+        "id": "SEG-008",
+        "priority": "P0",
+        "title": "Validar SSO y cierre de sesión central con consumidores",
+        "owner": null,
+        "status": "revisado",
+        "reason": "SSO y cierre central añadidos. Refresh_token no está previsto en v1.3; verificar alcance real de revocación de JWT externos."
+      },
+      {
+        "id": "SEG-009",
+        "priority": "P0",
+        "title": "Integrar recolección de bitácora de Quirófano",
+        "owner": null,
+        "status": "pendiente",
+        "reason": "El README declara GET /api/externa/v1/bitacora-accesos en Quirófano y consumidor en WebJobs todavía pendiente; validar con el equipo."
+      },
+      {
+        "id": "SEG-010",
+        "priority": "P0",
+        "title": "Probar flujo SSO entre Seguridad y un módulo consumidor",
+        "owner": null,
+        "status": "pendiente",
+        "reason": "Registrar aplicación y URIs exactas; verificar autorización de módulo, PKCE, cierre y resultado con datos de prueba."
+      }
+    ],
+    "contracts": [
+      {
+        "id": "INT-01",
+        "from": "Seguridad",
+        "to": "Módulos consumidores",
+        "topic": "SSO, JWT RS256 y claves públicas",
+        "status": "contrato_publicado_prueba_integrada_pendiente"
+      },
+      {
+        "id": "INT-02",
+        "from": "Quirófano",
+        "to": "Seguridad / WebJobs",
+        "topic": "Consulta de bitácora de accesos",
+        "status": "consumidor_pendiente_segun_README"
+      },
+      {
+        "id": "INT-03",
+        "from": "Todos los módulos",
+        "to": "Seguridad",
+        "topic": "Recursos, acciones y permisos por rol",
+        "status": "por_acordar"
+      }
+    ]
+  },
+  "audit": [
+    {
+      "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+      "sha": "493bf27eb0d937846b6b14791c7143c9b0f8a842",
+      "classification": "observado",
+      "text": "La API visible contiene WeatherForecastController y el arranque de plantilla. Esto no acredita autenticación, emisión JWT ni contratos de seguridad implementados.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/493bf27eb0d937846b6b14791c7143c9b0f8a842/src/TAIH.Seguridad.Api/Program.cs"
+    },
+    {
+      "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+      "sha": "493bf27eb0d937846b6b14791c7143c9b0f8a842",
+      "classification": "observado",
+      "text": "UnitTest1 del proyecto de pruebas de seguridad tiene el cuerpo vacío. Su existencia no acredita pruebas de vulnerabilidades ni aceptación de casos de uso.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/493bf27eb0d937846b6b14791c7143c9b0f8a842/tests/TAIH.Seguridad.SecurityTests/UnitTest1.cs"
+    },
+    {
+      "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+      "sha": "493bf27eb0d937846b6b14791c7143c9b0f8a842",
+      "classification": "observado",
+      "text": "El workflow declara jobs separados; test utiliza --no-build sin descargar artefactos ni compilar en ese job. El deploy contiene mensajes echo. Requiere revisión; no se determinó que esto causara el fallo histórico ni que exista un despliegue operativo.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/493bf27eb0d937846b6b14791c7143c9b0f8a842/.github/workflows/actions.yml"
+    },
+    {
+      "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "classification": "observado",
+      "text": "La rama develop ya contiene login, administración de roles/usuarios, firma RS256 y validación JWT. No confundir el catálogo documentado con una integración aceptada por todos los equipos.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+    },
+    {
+      "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "classification": "observado",
+      "text": "El controlador de autenticación observado tiene login y me. El ciclo completo de refresh/logout/revocación sigue pendiente de implementación o evidencia.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/AuthController.cs"
+    },
+    {
+      "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+      "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+      "classification": "observado",
+      "text": "Se observó CI exitoso para este commit. Las observaciones de plantilla y fallo de CI en commits anteriores son históricas.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/.github/workflows/actions.yml"
+    },
+    {
+      "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+      "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+      "classification": "observado",
+      "text": "El contrato y README actuales incorporan SSO, tokens de servicio, sesión central y bitácora. Refresh_token queda fuera del alcance actual. No se ha certificado aquí la integración de todos los consumidores.",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/docs/INTEGRACION_SEGURIDAD.md"
+    }
+  ],
+  "clinicalRoles": {
+    "schemaVersion": 1,
+    "version": "1.3",
+    "source": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/docs/INTEGRACION_SEGURIDAD.md",
+    "sourceSha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+    "namesStatus": "documentados_como_acordados_en_contrato",
+    "moduleCodesStatus": "segun_contrato_publicado",
+    "roleCodesStatus": "segun_contrato_publicado",
+    "expectedDepartments": 11,
+    "expectedRoles": 40,
+    "scope": "Referencia documental; no asigna usuarios, permisos ni roles en el hospital.",
+    "departments": [
+      {
+        "modulo": "SEG",
+        "nombre": "Seguridad Informática",
+        "roles": [
+          {
+            "codigo": "ADMIN",
+            "nombre": "ADMIN"
+          }
+        ]
+      },
+      {
+        "modulo": "TS",
+        "nombre": "Trabajo Social",
+        "roles": [
+          {
+            "codigo": "TRABAJADOR_SOCIAL",
+            "nombre": "TRABAJADOR SOCIAL"
+          },
+          {
+            "codigo": "ADMIN",
+            "nombre": "ADMIN"
+          }
+        ]
+      },
+      {
+        "modulo": "EXP",
+        "nombre": "Expediente Clínico",
+        "roles": [
+          {
+            "codigo": "REGISTRO",
+            "nombre": "REGISTRO"
+          },
+          {
+            "codigo": "MEDICO",
+            "nombre": "MEDICO"
+          },
+          {
+            "codigo": "ENFERMERIA",
+            "nombre": "ENFERMERIA"
+          },
+          {
+            "codigo": "RESPONSABLE",
+            "nombre": "RESPONSABLE"
+          },
+          {
+            "codigo": "ADMIN",
+            "nombre": "ADMIN"
+          }
+        ]
+      },
+      {
+        "modulo": "ALM",
+        "nombre": "Almacén",
+        "roles": [
+          {
+            "codigo": "ALMACENISTA",
+            "nombre": "ALMACENISTA"
+          },
+          {
+            "codigo": "SUPERVISOR_ALMACEN",
+            "nombre": "SUPERVISOR ALMACEN"
+          },
+          {
+            "codigo": "RESPONSABLE_INVENTARIO",
+            "nombre": "RESPONSABLE INVENTARIO"
+          },
+          {
+            "codigo": "CALIDAD",
+            "nombre": "CALIDAD"
+          },
+          {
+            "codigo": "RESPONSABLE_DISPOSICION",
+            "nombre": "RESPONSABLE DISPOSICION"
+          }
+        ]
+      },
+      {
+        "modulo": "QX",
+        "nombre": "Quirófano",
+        "roles": [
+          {
+            "codigo": "JEFE",
+            "nombre": "JEFE"
+          },
+          {
+            "codigo": "CIRUJANO",
+            "nombre": "CIRUJANO"
+          },
+          {
+            "codigo": "ANESTESIOLOGO",
+            "nombre": "ANESTESIOLOGO"
+          },
+          {
+            "codigo": "ENFERMERIA",
+            "nombre": "ENFERMERIA"
+          },
+          {
+            "codigo": "APOYO",
+            "nombre": "APOYO"
+          },
+          {
+            "codigo": "LIMPIEZA",
+            "nombre": "LIMPIEZA"
+          }
+        ]
+      },
+      {
+        "modulo": "FAR",
+        "nombre": "Farmacia",
+        "roles": [
+          {
+            "codigo": "FARMACEUTICO",
+            "nombre": "FARMACEUTICO"
+          },
+          {
+            "codigo": "AUXILIAR_FARMACIA",
+            "nombre": "AUXILIAR FARMACIA"
+          },
+          {
+            "codigo": "SUPERVISOR_FARMACIA",
+            "nombre": "SUPERVISOR FARMACIA"
+          },
+          {
+            "codigo": "RESPONSABLE_SANITARIO",
+            "nombre": "RESPONSABLE SANITARIO"
+          }
+        ]
+      },
+      {
+        "modulo": "URG",
+        "nombre": "Urgencias",
+        "roles": [
+          {
+            "codigo": "RECEPCIONISTA",
+            "nombre": "RECEPCIONISTA"
+          },
+          {
+            "codigo": "ENFERMERO",
+            "nombre": "ENFERMERO"
+          },
+          {
+            "codigo": "MEDICO",
+            "nombre": "MEDICO"
+          },
+          {
+            "codigo": "ADMIN",
+            "nombre": "ADMIN"
+          }
+        ]
+      },
+      {
+        "modulo": "BS",
+        "nombre": "Banco de Sangre",
+        "roles": [
+          {
+            "codigo": "MEDICO",
+            "nombre": "MEDICO"
+          },
+          {
+            "codigo": "ADMIN",
+            "nombre": "ADMIN"
+          },
+          {
+            "codigo": "PERSONAL_BANCO",
+            "nombre": "PERSONAL BANCO"
+          }
+        ]
+      },
+      {
+        "modulo": "CE",
+        "nombre": "Consulta Externa",
+        "roles": [
+          {
+            "codigo": "RECEPCION",
+            "nombre": "RECEPCION"
+          },
+          {
+            "codigo": "MEDICO",
+            "nombre": "MEDICO"
+          },
+          {
+            "codigo": "ADMIN",
+            "nombre": "ADMIN"
+          }
+        ]
+      },
+      {
+        "modulo": "IMG",
+        "nombre": "Imagenología",
+        "roles": [
+          {
+            "codigo": "MEDICO_SOLICITANTE",
+            "nombre": "MEDICO SOLICITANTE"
+          },
+          {
+            "codigo": "PERSONAL_IMAGENOLOGIA",
+            "nombre": "PERSONAL IMAGENOLOGIA"
+          },
+          {
+            "codigo": "ADMIN",
+            "nombre": "ADMIN"
+          }
+        ]
+      },
+      {
+        "modulo": "HOS",
+        "nombre": "Piso Hospitalario",
+        "roles": [
+          {
+            "codigo": "ENFERMERO",
+            "nombre": "ENFERMERO"
+          },
+          {
+            "codigo": "MEDICO",
+            "nombre": "MEDICO"
+          },
+          {
+            "codigo": "JEFE_PISO",
+            "nombre": "JEFE PISO"
+          },
+          {
+            "codigo": "ADMIN",
+            "nombre": "ADMIN"
+          }
+        ]
+      }
+    ],
+    "comparison": {
+      "status": "referencia_vigente",
+      "historicalCounts": [
+        34,
+        38
+      ],
+      "note": "Las listas anteriores son históricas; el contrato publicado declara 40 roles en 11 módulos."
+    }
+  }
+}

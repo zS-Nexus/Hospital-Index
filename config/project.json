@@ -1,0 +1,167 @@
+{
+  "name": "SILERIO · Hospital Index",
+  "expectedTeams": 10,
+  "staleAfterMinutes": 20,
+  "repositories": [
+    {
+      "id": "seguridad",
+      "name": "Seguridad informática",
+      "module": "SEG",
+      "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+      "team": "Responsable por confirmar",
+      "branches": "all",
+      "integrationBranch": "features/develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+    },
+    {
+      "id": "almacen",
+      "name": "Almacén",
+      "module": "ALM",
+      "repository": "ITD-CoordinacionCC/TAIH_Almacen",
+      "team": "Responsable por confirmar",
+      "branches": "all",
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+    },
+    {
+      "id": "consulta-externa",
+      "name": "Consulta externa",
+      "module": "CE",
+      "repository": "ITD-CoordinacionCC/TAIH_ConsultaExterna",
+      "team": "Responsable por confirmar",
+      "branches": "all",
+      "integrationBranch": "main",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+    },
+    {
+      "id": "expediente",
+      "name": "Expediente clínico",
+      "module": "EXP",
+      "repository": "ITD-CoordinacionCC/TAIH_ExpedienteClinico",
+      "team": "Responsable por confirmar",
+      "branches": "all",
+      "integrationBranch": "main",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+    },
+    {
+      "id": "farmacia",
+      "name": "Farmacia",
+      "module": "FAR",
+      "repository": "ITD-CoordinacionCC/TAIH_Farmacias",
+      "team": "Responsable por confirmar",
+      "branches": "all",
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+    },
+    {
+      "id": "imagenologia",
+      "name": "Imagenología",
+      "module": "IMG",
+      "repository": "ITD-CoordinacionCC/TAIH_Imagenologia",
+      "team": "Responsable por confirmar",
+      "branches": "all",
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+    },
+    {
+      "id": "piso-hospitalario",
+      "name": "Piso hospitalario",
+      "module": "HOS",
+      "repository": "ITD-CoordinacionCC/TAIH_PisoHospitalario",
+      "team": "Responsable por confirmar",
+      "branches": "all",
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+    },
+    {
+      "id": "quirofano",
+      "name": "Quirófano",
+      "module": "QX",
+      "repository": "ITD-CoordinacionCC/TAIH_Quirofano",
+      "team": "Responsable por confirmar",
+      "branches": "all",
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+    },
+    {
+      "id": "trabajo-social",
+      "name": "Trabajo social",
+      "module": "TS",
+      "repository": "ITD-CoordinacionCC/TAIH_TrabajoSocial",
+      "team": "Responsable por confirmar",
+      "branches": "all",
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+    },
+    {
+      "id": "urgencias",
+      "name": "Urgencias",
+      "module": "URG",
+      "repository": "ITD-CoordinacionCC/TAIH_Urgencias",
+      "team": "Responsable por confirmar",
+      "branches": "all",
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+    }
+  ],
+  "documents": [
+    {
+      "id": "contrato-vigente",
+      "title": "Contrato de integración de Seguridad v1.3",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/docs/INTEGRACION_SEGURIDAD.md",
+      "readStatus": "leido",
+      "scope": "Fuente vigente para roles, SSO, tokens de servicio, bitácora y decisión de no usar refresh_token por ahora."
+    },
+    {
+      "id": "seguridad-cu",
+      "title": "CasosDeUso_Seguridad.pdf",
+      "readStatus": "leido",
+      "scope": "21 casos de uso; requisitos, no evidencia de implementación Referencia histórica: contrastar con el contrato v1.3 de la repo."
+    },
+    {
+      "id": "seguridad-objetivo",
+      "title": "Seguridad Informática.docx",
+      "readStatus": "leido",
+      "scope": "Objetivo, ocho actividades y relación con todos los departamentos"
+    },
+    {
+      "id": "coordinacion",
+      "title": "Documento de coordinación",
+      "url": "https://docs.google.com/document/d/1_IWXauc4bm6VYEe-9hbrrQ9A75kxL4uCUmdJtv9TlSk/edit",
+      "readStatus": "leido",
+      "scope": "Exportación revisada el 10 de diciembre: 32 entradas, CU6 duplicado, CU24 ausente y 38 entradas de rol. No se presupone aceptación. Referencia histórica: contrastar con el contrato v1.3 de la repo."
+    },
+    {
+      "id": "apps-extra",
+      "title": "Apps sin Silerio.zip",
+      "readStatus": "leido",
+      "scope": "Exportación de conversación: propuesta de contratos JSON, errores, token, puertos, propiedad de datos y endpoints. Sin código adjunto de módulos. Datos personales excluidos."
+    },
+    {
+      "id": "topicos",
+      "title": "Tópicos de desarrollo de apps.zip",
+      "readStatus": "leido",
+      "scope": "Conversación del equipo: sesiones, vulnerabilidades y logs; prioridad de autenticación de Urgencias y estructura de base. Datos personales excluidos."
+    },
+    {
+      "id": "notas-fotos",
+      "title": "Dos fotografías aportadas",
+      "readStatus": "leido",
+      "scope": "Notas sobre JMeter, SQL injection, XSS, CSRF, roles y rate limiting; detalles pendientes de acuerdo"
+    },
+    {
+      "id": "roles-coordinador",
+      "title": "Roles aportados por el coordinador",
+      "readStatus": "leido",
+      "scope": "34 roles en diez departamentos. Diferencias con las 38 entradas del Google Doc pendientes de resolución. Referencia histórica: contrastar con el contrato v1.3 de la repo."
+    }
+  ],
+  "expectedModules": 11,
+  "missingModules": [
+    {
+      "module": "BS",
+      "name": "Banco de Sangre",
+      "reason": "No se localizó una repo pública en la búsqueda TAIH de la organización; enlace pendiente de confirmar."
+    }
+  ]
+}

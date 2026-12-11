@@ -1,0 +1,155 @@
+{
+  "tasks": [
+    {
+      "id": "SP-001",
+      "priority": "P0",
+      "title": "Habilitar escritura en Hospital-Index y publicar la base probada",
+      "owner": null,
+      "status": "resuelto",
+      "reason": "Se confirmó push=true con la conexión zS-Nexus. Solo Hospital-Index admite escritura; fuentes ITD de solo lectura."
+    },
+    {
+      "id": "SP-002",
+      "priority": "P0",
+      "title": "Confirmar responsables y localizar la repo de Banco de Sangre",
+      "owner": null,
+      "status": "parcial",
+      "reason": "Diez repos públicas registradas; responsables por confirmar. El contrato enumera once módulos."
+    },
+    {
+      "id": "SP-003",
+      "priority": "P0",
+      "title": "Activar sincronización de 10 minutos y revisar primera ejecución",
+      "owner": null,
+      "status": "pendiente",
+      "reason": "Requiere subir el workflow y permitir Actions; el horario puede retrasarse."
+    },
+    {
+      "id": "SP-004",
+      "priority": "P1",
+      "title": "Activar GitHub Pages para el tablero de lectura",
+      "owner": null,
+      "status": "pendiente",
+      "reason": "La aplicación estática queda preparada; el despliegue requiere configuración de la repo."
+    },
+    {
+      "id": "SP-005",
+      "priority": "P0",
+      "title": "Leer el Google Doc y extraer los dos ZIP",
+      "owner": null,
+      "status": "resuelto",
+      "reason": "Se leyeron el documento exportado y los dos ZIP. Se excluyeron datos personales de las conversaciones."
+    },
+    {
+      "id": "SEG-001",
+      "priority": "P0",
+      "title": "Acordar contrato de identidad, sesión y errores con todos los equipos",
+      "owner": null,
+      "status": "propuesto",
+      "reason": "Definir emisor, audiencia, claves, roles, departamentos, renovación, revocación y códigos de respuesta."
+    },
+    {
+      "id": "SEG-002",
+      "priority": "P0",
+      "title": "Acordar matriz de roles, permisos y recursos por módulo",
+      "owner": null,
+      "status": "propuesto",
+      "reason": "Cada equipo confirma sus recursos y acciones; seguridad consolida las reglas."
+    },
+    {
+      "id": "SEG-003",
+      "priority": "P0",
+      "title": "Investigar CI fallido y ejecutar pruebas sobre el commit actual",
+      "owner": null,
+      "status": "revisado",
+      "reason": "Hay versiones nuevas posteriores a 640758d; el indexador consulta CI por SHA sin heredar resultados de commits anteriores."
+    },
+    {
+      "id": "SEG-004",
+      "priority": "P1",
+      "title": "Definir contrato de eventos de auditoría y tratamiento de fallos",
+      "owner": null,
+      "status": "propuesto",
+      "reason": "Acordar campos mínimos y cómo evitar que auditoría interrumpa módulos clínicos; nunca almacenar tokens o datos de pacientes en Spider."
+    },
+    {
+      "id": "SEG-005",
+      "priority": "P1",
+      "title": "Precisar los 21 casos de uso con criterios de aceptación",
+      "owner": null,
+      "status": "propuesto",
+      "reason": "El Google Doc actual contiene 32 entradas, dos CU6 y ningún CU24; se conservan 21 casos del PDF como referencia histórica."
+    },
+    {
+      "id": "SEG-006",
+      "priority": "P1",
+      "title": "Crear plan de pruebas de seguridad en entorno autorizado",
+      "owner": null,
+      "status": "propuesto",
+      "reason": "SQL injection, XSS, CSRF, permisos, expiración de sesión y límites de peticiones; no ejecutar carga ni ataques desde Spider."
+    },
+    {
+      "id": "SP-006",
+      "priority": "P2",
+      "title": "Añadir API autenticada o MCP para consultas desde chats",
+      "owner": null,
+      "status": "propuesto",
+      "reason": "La V0.1 ofrece JSON y contexto copiable. No incluye un servidor MCP ni chat IA integrado."
+    },
+    {
+      "id": "SEG-007",
+      "priority": "P0",
+      "title": "Resolver catálogo de 34 roles frente a 38 entradas del documento",
+      "owner": null,
+      "status": "actualizado_por_contrato",
+      "reason": "Se toma como referencia el contrato v1.3 publicado: 40 roles en 11 módulos. No se realizaron altas de roles."
+    },
+    {
+      "id": "SEG-008",
+      "priority": "P0",
+      "title": "Validar SSO y cierre de sesión central con consumidores",
+      "owner": null,
+      "status": "revisado",
+      "reason": "SSO y cierre central añadidos. Refresh_token no está previsto en v1.3; verificar alcance real de revocación de JWT externos."
+    },
+    {
+      "id": "SEG-009",
+      "priority": "P0",
+      "title": "Integrar recolección de bitácora de Quirófano",
+      "owner": null,
+      "status": "pendiente",
+      "reason": "El README declara GET /api/externa/v1/bitacora-accesos en Quirófano y consumidor en WebJobs todavía pendiente; validar con el equipo."
+    },
+    {
+      "id": "SEG-010",
+      "priority": "P0",
+      "title": "Probar flujo SSO entre Seguridad y un módulo consumidor",
+      "owner": null,
+      "status": "pendiente",
+      "reason": "Registrar aplicación y URIs exactas; verificar autorización de módulo, PKCE, cierre y resultado con datos de prueba."
+    }
+  ],
+  "contracts": [
+    {
+      "id": "INT-01",
+      "from": "Seguridad",
+      "to": "Módulos consumidores",
+      "topic": "SSO, JWT RS256 y claves públicas",
+      "status": "contrato_publicado_prueba_integrada_pendiente"
+    },
+    {
+      "id": "INT-02",
+      "from": "Quirófano",
+      "to": "Seguridad / WebJobs",
+      "topic": "Consulta de bitácora de accesos",
+      "status": "consumidor_pendiente_segun_README"
+    },
+    {
+      "id": "INT-03",
+      "from": "Todos los módulos",
+      "to": "Seguridad",
+      "topic": "Recursos, acciones y permisos por rol",
+      "status": "por_acordar"
+    }
+  ]
+}

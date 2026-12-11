@@ -1,0 +1,44 @@
+name: Actualizar Spider
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'
+  push:
+    branches: [main]
+    paths: ['config/**', 'scripts/**', 'test/**', 'docs/app.js', 'docs/index.html', 'docs/styles.css', 'package.json', '.github/workflows/spider.yml']
+permissions:
+  contents: write
+concurrency:
+  group: hospital-spider-main
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm test
+      - run: npm run validate
+      - name: Consultar repos registradas (solo lectura)
+        id: scan
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.SOURCE_READ_TOKEN || github.token }}
+        run: npm run scan
+      - name: Guardar índice y estado incluso si hubo errores de consulta
+        run: |
+          git config user.name 'hospital-index[bot]'
+          git config user.email 'hospital-index[bot]@users.noreply.github.com'
+          git add docs/data/index.json docs/STATUS.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: actualizar evidencia de Spider'
+            git push origin HEAD:main
+          fi
+      - name: Publicar diagnóstico del escaneo
+        if: steps.scan.outcome == 'failure'
+        run: |
+          echo 'Sincronización incompleta. Revisar docs/STATUS.md y Actions.' >> "$GITHUB_STEP_SUMMARY"
+          exit 1

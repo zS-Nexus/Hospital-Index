@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Coordinación de módulos, requisitos y evidencia del proyecto hospitalario SILERIO.">
+  <title>SILERIO · Spider</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="./"><span class="brand-icon">S</span><span>SPIDER<small>Hospital Index</small></span></a>
+    <p class="eyebrow">ESPACIO DE COORDINACIÓN</p>
+    <nav aria-label="Secciones">
+      <button data-view="overview" class="active">Panorama del hospital</button>
+      <button data-view="requirements">Requisitos de seguridad</button>
+      <button data-view="roles">Roles por departamento</button>
+      <button data-view="tasks">Pendientes y bloqueos</button>
+      <button data-view="contracts">Conexiones entre equipos</button>
+      <button data-view="sources">Fuentes y cobertura</button>
+    </nav>
+    <div class="sidebar-foot"><span class="dot"></span> Evidencia antes de avanzar<p>Una referencia común para los 10 equipos.</p><a href="STATUS.md">Resumen para lectura</a><a href="data/index.json">Índice JSON para herramientas</a></div>
+  </aside>
+  <main>
+    <header class="topbar"><span>SILERIO <span class="muted">/ Hospital Index</span></span><span class="version">V0.3 · Lectura</span></header>
+    <section class="heading"><div><p class="eyebrow">COORDINACIÓN DEL PROYECTO</p><h1 id="view-title">Panorama del hospital</h1><p class="subtitle">Consulta lo que existe, lo que falta y la evidencia que lo respalda.</p></div><div class="actions"><button id="copy" class="secondary">Copiar contexto para mi chat</button><button id="check" class="primary">Comprobar commits</button></div></section>
+    <div id="notice" class="notice" role="status" aria-live="polite">Cargando índice…</div>
+    <section class="metrics" id="metrics" aria-label="Resumen"></section>
+    <div class="toolbar"><label for="search">Buscar en esta vista</label><input id="search" type="search" placeholder="Módulo, requisito, tarea o responsable…"><span id="count" class="muted"></span></div>
+    <section id="content" aria-label="Contenido del índice"></section>
+    <footer>Spider registra evidencia y pendientes. Un commit o una prueba de plantilla no acreditan que un requisito esté terminado.</footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

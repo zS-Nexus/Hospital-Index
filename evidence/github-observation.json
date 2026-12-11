@@ -1,0 +1,489 @@
+{
+  "capturedAt": "2026-12-09T19:51:40.837Z",
+  "meta": {
+    "html_url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad",
+    "default_branch": "features/develop",
+    "visibility": "public"
+  },
+  "branches": [
+    {
+      "name": "features/develop",
+      "commit": {
+        "sha": "493bf27eb0d937846b6b14791c7143c9b0f8a842",
+        "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/commits/493bf27eb0d937846b6b14791c7143c9b0f8a842"
+      },
+      "protected": false
+    },
+    {
+      "name": "features/staging",
+      "commit": {
+        "sha": "dab695ded92e0eca32ab77c1fb8b100e5ff15584",
+        "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/commits/dab695ded92e0eca32ab77c1fb8b100e5ff15584"
+      },
+      "protected": false
+    },
+    {
+      "name": "main",
+      "commit": {
+        "sha": "dab695ded92e0eca32ab77c1fb8b100e5ff15584",
+        "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/commits/dab695ded92e0eca32ab77c1fb8b100e5ff15584"
+      },
+      "protected": false
+    }
+  ],
+  "trees": {
+    "493bf27eb0d937846b6b14791c7143c9b0f8a842": {
+      "sha": "493bf27eb0d937846b6b14791c7143c9b0f8a842",
+      "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/493bf27eb0d937846b6b14791c7143c9b0f8a842",
+      "tree": [
+        {
+          "path": ".github",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "4aa994b826650479882dbfa15cdb16f07184e2dc",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/4aa994b826650479882dbfa15cdb16f07184e2dc"
+        },
+        {
+          "path": ".github/workflows",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "9f282e6890e1201e0643ac165be11637d17c8d01",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/9f282e6890e1201e0643ac165be11637d17c8d01"
+        },
+        {
+          "path": ".github/workflows/actions.yml",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a058ee343eab42634363d95d2fc71adfae863daa",
+          "size": 2535,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/a058ee343eab42634363d95d2fc71adfae863daa"
+        },
+        {
+          "path": ".gitignore",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7282dbf28f33253323523edee3e68f3587b87574",
+          "size": 974,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/7282dbf28f33253323523edee3e68f3587b87574"
+        },
+        {
+          "path": "LICENSE",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "2c013e06eb5e574e90552850e2a7764bb57d5f94",
+          "size": 1090,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/2c013e06eb5e574e90552850e2a7764bb57d5f94"
+        },
+        {
+          "path": "README.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "68869461d2a3a50b883d8791c307abf405ae02ab",
+          "size": 76,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/68869461d2a3a50b883d8791c307abf405ae02ab"
+        },
+        {
+          "path": "TAIH.Seguridad.slnx",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0775e1336a1813d9f05228c7f5f9331e52be47d1",
+          "size": 887,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/0775e1336a1813d9f05228c7f5f9331e52be47d1"
+        },
+        {
+          "path": "src",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "13ff616ff6795453aaabe73ad87165ec8b58b524",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/13ff616ff6795453aaabe73ad87165ec8b58b524"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Api",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "e66592b7ff8a041a3f6751c15dbcf7fc82dd8dc4",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/e66592b7ff8a041a3f6751c15dbcf7fc82dd8dc4"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Api/Controllers",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "279282987439b2c1e1b9ecb0d3e9adcd9363168b",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/279282987439b2c1e1b9ecb0d3e9adcd9363168b"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Api/Controllers/WeatherForecastController.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "140dfe22605240bb9f67a60bbd3d73f01e0ae1fd",
+          "size": 759,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/140dfe22605240bb9f67a60bbd3d73f01e0ae1fd"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Api/Program.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "666a9c543cb32a303c4d44f4dea3189cd7ddd9e5",
+          "size": 445,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/666a9c543cb32a303c4d44f4dea3189cd7ddd9e5"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Api/Properties",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "661bb545e5c7b4791577fb1a39215c95414a957f",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/661bb545e5c7b4791577fb1a39215c95414a957f"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Api/Properties/launchSettings.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "661cabd430c89493a46a53de8fccbb50e9011945",
+          "size": 621,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/661cabd430c89493a46a53de8fccbb50e9011945"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9281b8b92fd10a65adb8728c80b1ace3ed9c6f37",
+          "size": 559,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/9281b8b92fd10a65adb8728c80b1ace3ed9c6f37"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.http",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "eceb90fa3cc50d449c2bc3e41d65654e1894d33d",
+          "size": 143,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/eceb90fa3cc50d449c2bc3e41d65654e1894d33d"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Api/WeatherForecast.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1b8e800efb4ad9f303d0403eded795c571a93e0f",
+          "size": 255,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/1b8e800efb4ad9f303d0403eded795c571a93e0f"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Api/appsettings.Development.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0c208ae9181e5e5717e47ec1bd59368aebc6066e",
+          "size": 119,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/0c208ae9181e5e5717e47ec1bd59368aebc6066e"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Api/appsettings.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "10f68b8c8b4f796baf8ddeee7551b6a52b9437cc",
+          "size": 142,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/10f68b8c8b4f796baf8ddeee7551b6a52b9437cc"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Application",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "50ba8f06262c2ddf740364a604903c53a707e91b",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/50ba8f06262c2ddf740364a604903c53a707e91b"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Application/Class1.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "24ccd7ba8f8b82377434c877be0bdbf87b58a9d2",
+          "size": 67,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/24ccd7ba8f8b82377434c877be0bdbf87b58a9d2"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Application/TAIH.Seguridad.Application.csproj",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "01db55202c03d3ed48621c33787ce056a2629397",
+          "size": 587,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/01db55202c03d3ed48621c33787ce056a2629397"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Domain",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "99e77d6f15d05811b4e2b52eede77bcae6e289e5",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/99e77d6f15d05811b4e2b52eede77bcae6e289e5"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Domain/Class1.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "6abf0396fe4c75c2b7ea0745d44df67469755ae3",
+          "size": 62,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/6abf0396fe4c75c2b7ea0745d44df67469755ae3"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Domain/TAIH.Seguridad.Domain.csproj",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b760144708e78e674952c02b6553b53e44be0e5b",
+          "size": 210,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/b760144708e78e674952c02b6553b53e44be0e5b"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Infraestructure",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "b4b1490cfe360a21c957612d463c850f72db29a5",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/b4b1490cfe360a21c957612d463c850f72db29a5"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Infraestructure/Class1.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "fdd86b5b258c4a1e488e28041f0f91cfd3d1a7b7",
+          "size": 71,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/fdd86b5b258c4a1e488e28041f0f91cfd3d1a7b7"
+        },
+        {
+          "path": "src/TAIH.Seguridad.Infraestructure/TAIH.Seguridad.Infraestructure.csproj",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c334d6a3f26bc1b03f3bc1dd9927991cfe3d763b",
+          "size": 428,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/c334d6a3f26bc1b03f3bc1dd9927991cfe3d763b"
+        },
+        {
+          "path": "src/TAIH.Seguridad.SecurityLibrary",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "43f62d59b319da8d5d17dea2d00a128628d5e783",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/43f62d59b319da8d5d17dea2d00a128628d5e783"
+        },
+        {
+          "path": "src/TAIH.Seguridad.SecurityLibrary/Class1.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ff7c4428d0ddc73854f11ba19295975a60587bcf",
+          "size": 71,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/ff7c4428d0ddc73854f11ba19295975a60587bcf"
+        },
+        {
+          "path": "src/TAIH.Seguridad.SecurityLibrary/TAIH.Seguridad.SecurityLibrary.csproj",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b760144708e78e674952c02b6553b53e44be0e5b",
+          "size": 210,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/b760144708e78e674952c02b6553b53e44be0e5b"
+        },
+        {
+          "path": "src/TAIH.Seguridad.UnitTests",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "b13b37b24ed9ebc333231015ad21aabbc992e917",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/b13b37b24ed9ebc333231015ad21aabbc992e917"
+        },
+        {
+          "path": "src/TAIH.Seguridad.UnitTests/TAIH.Seguridad.UnitTests.csproj",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "db296aa2a0f78e30a70199fdc3ad1a5db8a7bba3",
+          "size": 614,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/db296aa2a0f78e30a70199fdc3ad1a5db8a7bba3"
+        },
+        {
+          "path": "src/TAIH.Seguridad.UnitTests/UnitTest1.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d3e9748ffa4948e43a6cdd59402606114277ae47",
+          "size": 115,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/d3e9748ffa4948e43a6cdd59402606114277ae47"
+        },
+        {
+          "path": "src/TAIH.Seguridad.WebJobs",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "a4aa726ba4f71f8657960d0d69b8b12559fb1f80",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/a4aa726ba4f71f8657960d0d69b8b12559fb1f80"
+        },
+        {
+          "path": "src/TAIH.Seguridad.WebJobs/Program.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "e6f30e51e3c4307c9e48311f67f7add4bf03b876",
+          "size": 168,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/e6f30e51e3c4307c9e48311f67f7add4bf03b876"
+        },
+        {
+          "path": "src/TAIH.Seguridad.WebJobs/Properties",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "cde0559de4ac5e3346bc05c61834a749acc82784",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/cde0559de4ac5e3346bc05c61834a749acc82784"
+        },
+        {
+          "path": "src/TAIH.Seguridad.WebJobs/Properties/launchSettings.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b1ddac966029323180ea2e48772549b3b71ca11b",
+          "size": 279,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/b1ddac966029323180ea2e48772549b3b71ca11b"
+        },
+        {
+          "path": "src/TAIH.Seguridad.WebJobs/TAIH.Seguridad.WebJobs.csproj",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "6df9689dad2aef86d815f2355792c830e42ad5ed",
+          "size": 663,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/6df9689dad2aef86d815f2355792c830e42ad5ed"
+        },
+        {
+          "path": "src/TAIH.Seguridad.WebJobs/Worker.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "86fb4093be34bfa25d3a8f2da73b222c2400baf0",
+          "size": 493,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/86fb4093be34bfa25d3a8f2da73b222c2400baf0"
+        },
+        {
+          "path": "src/TAIH.Seguridad.WebJobs/appsettings.Development.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b2dcdb67421cdf46236defda1c6fbf1d9eead5ee",
+          "size": 129,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/b2dcdb67421cdf46236defda1c6fbf1d9eead5ee"
+        },
+        {
+          "path": "src/TAIH.Seguridad.WebJobs/appsettings.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b2dcdb67421cdf46236defda1c6fbf1d9eead5ee",
+          "size": 129,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/b2dcdb67421cdf46236defda1c6fbf1d9eead5ee"
+        },
+        {
+          "path": "tests",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "d300be17ee8965e68ea5e8062dcc446654572bd5",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/d300be17ee8965e68ea5e8062dcc446654572bd5"
+        },
+        {
+          "path": "tests/TAIH.Seguridad.IntegrationTests",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "83031e7a611abafc9f0a9874450d68f16b146559",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/83031e7a611abafc9f0a9874450d68f16b146559"
+        },
+        {
+          "path": "tests/TAIH.Seguridad.IntegrationTests/TAIH.Seguridad.IntegrationTests.csproj",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9acfd80357eef28b4e8ee317ccb3529ffd3c457b",
+          "size": 848,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/9acfd80357eef28b4e8ee317ccb3529ffd3c457b"
+        },
+        {
+          "path": "tests/TAIH.Seguridad.IntegrationTests/UnitTest1.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "daeb374b7b9f2e7a86c7836da56ced7a74d30e1f",
+          "size": 122,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/daeb374b7b9f2e7a86c7836da56ced7a74d30e1f"
+        },
+        {
+          "path": "tests/TAIH.Seguridad.SecurityTests",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "68be554815731247f22fe6a8830617d417046d28",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/68be554815731247f22fe6a8830617d417046d28"
+        },
+        {
+          "path": "tests/TAIH.Seguridad.SecurityTests/TAIH.Seguridad.SecurityTests.csproj",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ff3b7eb72f224cfa0e7fae4fae5fef970379d48e",
+          "size": 848,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/ff3b7eb72f224cfa0e7fae4fae5fef970379d48e"
+        },
+        {
+          "path": "tests/TAIH.Seguridad.SecurityTests/UnitTest1.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "593a1d081c5d3934558e796aea6d71b2d6b364aa",
+          "size": 119,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/593a1d081c5d3934558e796aea6d71b2d6b364aa"
+        },
+        {
+          "path": "tests/TAIH.Seguridad.UnitTests",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "7cebb0490f93545246cffa92b888bbd700e5c665",
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/7cebb0490f93545246cffa92b888bbd700e5c665"
+        },
+        {
+          "path": "tests/TAIH.Seguridad.UnitTests/TAIH.Seguridad.UnitTests.csproj",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "510efc4c878bd298300a73b055470826f3e5a292",
+          "size": 846,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/510efc4c878bd298300a73b055470826f3e5a292"
+        },
+        {
+          "path": "tests/TAIH.Seguridad.UnitTests/UnitTest1.cs",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d3e9748ffa4948e43a6cdd59402606114277ae47",
+          "size": 115,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/d3e9748ffa4948e43a6cdd59402606114277ae47"
+        }
+      ],
+      "truncated": false
+    },
+    "dab695ded92e0eca32ab77c1fb8b100e5ff15584": {
+      "sha": "dab695ded92e0eca32ab77c1fb8b100e5ff15584",
+      "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/trees/dab695ded92e0eca32ab77c1fb8b100e5ff15584",
+      "tree": [
+        {
+          "path": ".gitignore",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7282dbf28f33253323523edee3e68f3587b87574",
+          "size": 974,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/7282dbf28f33253323523edee3e68f3587b87574"
+        },
+        {
+          "path": "LICENSE",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "2c013e06eb5e574e90552850e2a7764bb57d5f94",
+          "size": 1090,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/2c013e06eb5e574e90552850e2a7764bb57d5f94"
+        },
+        {
+          "path": "README.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "68869461d2a3a50b883d8791c307abf405ae02ab",
+          "size": 76,
+          "url": "https://api.github.com/repos/ITD-CoordinacionCC/TAIH_Seguridad/git/blobs/68869461d2a3a50b883d8791c307abf405ae02ab"
+        }
+      ],
+      "truncated": false
+    }
+  },
+  "issues": [],
+  "pulls": [],
+  "runs": {
+    "workflow_runs": [
+      {
+        "id": 47590942313,
+        "name": ".NET CI/CD Pipeline",
+        "head_branch": "features/develop",
+        "head_sha": "3a3d01b861cbcc43ac4281f9f0a3e57a6269f764",
+        "status": "completed",
+        "conclusion": "failure",
+        "html_url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/actions/runs/47590942313",
+        "updated_at": "2026-12-06T01:02:14Z"
+      }
+    ]
+  }
+}

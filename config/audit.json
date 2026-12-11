@@ -1,0 +1,51 @@
+[
+  {
+    "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+    "sha": "493bf27eb0d937846b6b14791c7143c9b0f8a842",
+    "classification": "observado",
+    "text": "La API visible contiene WeatherForecastController y el arranque de plantilla. Esto no acredita autenticación, emisión JWT ni contratos de seguridad implementados.",
+    "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/493bf27eb0d937846b6b14791c7143c9b0f8a842/src/TAIH.Seguridad.Api/Program.cs"
+  },
+  {
+    "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+    "sha": "493bf27eb0d937846b6b14791c7143c9b0f8a842",
+    "classification": "observado",
+    "text": "UnitTest1 del proyecto de pruebas de seguridad tiene el cuerpo vacío. Su existencia no acredita pruebas de vulnerabilidades ni aceptación de casos de uso.",
+    "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/493bf27eb0d937846b6b14791c7143c9b0f8a842/tests/TAIH.Seguridad.SecurityTests/UnitTest1.cs"
+  },
+  {
+    "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+    "sha": "493bf27eb0d937846b6b14791c7143c9b0f8a842",
+    "classification": "observado",
+    "text": "El workflow declara jobs separados; test utiliza --no-build sin descargar artefactos ni compilar en ese job. El deploy contiene mensajes echo. Requiere revisión; no se determinó que esto causara el fallo histórico ni que exista un despliegue operativo.",
+    "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/493bf27eb0d937846b6b14791c7143c9b0f8a842/.github/workflows/actions.yml"
+  },
+  {
+    "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+    "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+    "classification": "observado",
+    "text": "La rama develop ya contiene login, administración de roles/usuarios, firma RS256 y validación JWT. No confundir el catálogo documentado con una integración aceptada por todos los equipos.",
+    "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
+  },
+  {
+    "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+    "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+    "classification": "observado",
+    "text": "El controlador de autenticación observado tiene login y me. El ciclo completo de refresh/logout/revocación sigue pendiente de implementación o evidencia.",
+    "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/AuthController.cs"
+  },
+  {
+    "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+    "sha": "640758daf0fbe2b11150272d57c1c40ffeff76df",
+    "classification": "observado",
+    "text": "Se observó CI exitoso para este commit. Las observaciones de plantilla y fallo de CI en commits anteriores son históricas.",
+    "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/.github/workflows/actions.yml"
+  },
+  {
+    "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+    "sha": "69fd1b2f2342249f807adb0ddc89a5e52ea045ea",
+    "classification": "observado",
+    "text": "El contrato y README actuales incorporan SSO, tokens de servicio, sesión central y bitácora. Refresh_token queda fuera del alcance actual. No se ha certificado aquí la integración de todos los consumidores.",
+    "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/docs/INTEGRACION_SEGURIDAD.md"
+  }
+]

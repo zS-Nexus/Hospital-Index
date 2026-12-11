@@ -1,0 +1,10 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const html=await readFile('docs/index.html','utf8');
+const css=await readFile('docs/styles.css','utf8');
+let js=await readFile('docs/app.js','utf8');
+const data=await readFile('docs/data/index.json','utf8');
+js=js.replace("const response=await fetch('data/index.json',{cache:'no-store'});if(!response.ok)throw new Error();snapshot=await response.json();",'snapshot=structuredClone(globalThis.SPIDER_PREVIEW);');
+js=js.replace('setInterval(load,60000);','');
+const output=html.replace('<link rel="stylesheet" href="styles.css">',`<style>${css}</style>`).replace('<script type="module" src="app.js"></script>',`<script>globalThis.SPIDER_PREVIEW=${data.replace(/</g,'\\u003c')};</script><script type="module">${js.replace(/<\/script/gi,'<\\/script')}</script>`).replace('V0.2 · Lectura','V0.2 · Captura de revisión');
+await writeFile('REVIEW.html',output);
+console.log('REVIEW.html generado');
