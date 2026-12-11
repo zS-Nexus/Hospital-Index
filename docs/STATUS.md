@@ -1,21 +1,21 @@
 # Estado observado de SILERIO
 
-Generado: 2026-12-11T13:00:26.578Z. Cada repo conserva su fecha de consulta.
+Generado: 2026-12-11T14:48:11.147Z. Cada repo conserva su fecha de consulta.
 
 ## Repositorios
 
 | Módulo | Consulta | Estado | Ramas |
 | --- | --- | --- | --- |
-| Seguridad informática | 2026-12-11T13:00:26.578Z | ok | features/develop: 69fd1b2; features/staging: dab695d; main: dab695d |
-| Almacén | 2026-12-11T13:00:26.578Z | ok | develop: 3a7c990; feature/frontend-bandejas-almacen: 3a7c990; feature/recepcion-inventario-fisico: 63ba6f3; features/base-datos-almacen: bf64c33; features/estructura-almacen: 285673a; features/solicitudes-surtimiento-farmacia: 38be6f3; integration/recepcion-surtimiento-v2: 4178ee6; main: 8b7ed52; reabasto-auditoria-y-capacidad: e5319a0; stagging: 8b7ed52; workflows: fa70962 |
-| Consulta externa | 2026-12-11T13:00:26.578Z | ok | develop: 56e4f08; main: 838e419; staging: 56e4f08 |
-| Expediente clínico | 2026-12-11T13:00:26.578Z | ok | develop: 0b3c2f7; features/expediente-clinico: 9c61260; features/workflows: d24b718; main: dafc102; staging: 0b3c2f7 |
-| Farmacia | 2026-12-11T13:00:26.578Z | ok | chore/pruebas-pantallas-web: 46c8cf6; develop: 2d72193; feature/angelornelas16: 77a7cf2; feature/bolstalex: 00309ba; feature/22041153ems: 9d58eef; fix/existencias-alternativas: 5b2008b; fix/formato-errores-contrato: 0b6a7a2; main: 45705aa; staging: ddf0d28; workflows: 667e2d3 |
-| Imagenología | 2026-12-11T13:00:26.578Z | ok | develop: 866252a; features/workflows: fd9f87d; main: 55c6469; staging: 55c6469 |
-| Piso hospitalario | 2026-12-11T13:00:26.578Z | ok | develop: aa6751c; feature/agenda-medico: d407134; feature/almacen-fallas: 06bf01b; feature/atencion-clinica: a40b78c; feature/banco-sangre-openapi: 7bf80e6; feature/base-de-datos: cd90e14; feature/clave-origen-quirofano: ac0179f; feature/codigo-hos-expediente: 7e5b0ad; feature/endpoints-ph: fa02dba; feature/estructura-base: dffc906; feature/farmacia-unidosis: 35067c1; feature/formato-almacen: 06a665e; feature/formato-farmacia: f5e1a64; feature/interfaz-angular: c8772c9; feature/pedidos-modulos: 24991f9; feature/pedidos-todos-modulos: 015820a; feature/pruebas: 857783a; feature/recepcion-sangre: 9e27a3c; feature/token-seguridad: 68a48a7; main: a653be9; staging: a653be9; workflows: 64a2eb4 |
-| Quirófano | 2026-12-11T13:00:26.578Z | ok | develop: 7534793; features/workflows: c6ec487; main: 15a0a11; staging: 15a0a11 |
-| Trabajo social | 2026-12-11T13:00:26.578Z | ok | develop: 6b9076c; feature/api-base: 681670c; feature/atencion-egreso: 0c34469; feature/base-datos: fdba1ff; feature/frontend-trabajo-social: 0f262d2; feature/integracion-piso-seguridad: 6fd578c; feature/recursos-humanos-integracion: 13804ba; main: 05c8035; stagging: 05c8035; workflows: 46b56c3 |
-| Urgencias | 2026-12-11T13:00:26.578Z | ok | develop: c1e14b9; features/workflows: 8b24c00; main: 8b24c00; staging: 8b24c00; workflows: 8b24c00 |
+| Seguridad informática | 2026-12-11T14:48:11.147Z | ok | features/develop: 69fd1b2; features/staging: dab695d; main: dab695d |
+| Almacén | 2026-12-11T14:48:11.147Z | ok | develop: 8f09c17; feature/frontend-bandejas-almacen: 8f09c17; feature/recepcion-inventario-fisico: 63ba6f3; features/base-datos-almacen: bf64c33; features/estructura-almacen: 285673a; features/solicitudes-surtimiento-farmacia: 79d5afd; integration/recepcion-surtimiento-v2: 4178ee6; main: 8b7ed52; reabasto-auditoria-y-capacidad: e5319a0; stagging: 8b7ed52; workflows: fa70962 |
+| Consulta externa | 2026-12-11T14:48:11.147Z | ok | develop: 56e4f08; main: 838e419; staging: 56e4f08 |
+| Expediente clínico | 2026-12-11T14:48:11.147Z | ok | develop: 0b3c2f7; features/expediente-clinico: 9c61260; features/workflows: d24b718; main: dafc102; staging: 0b3c2f7 |
+| Farmacia | 2026-12-11T14:48:11.147Z | ok | chore/pruebas-pantallas-web: 46c8cf6; develop: 7ed48e8; feature/angelornelas16: 77a7cf2; feature/bolstalex: 00309ba; feature/22041153ems: 9d58eef; fix/existencias-alternativas: 5b2008b; fix/formato-errores-contrato: 0b6a7a2; main: 45705aa; staging: ddf0d28; workflows: 667e2d3 |
+| Imagenología | 2026-12-11T14:48:11.147Z | ok | develop: 866252a; features/workflows: fd9f87d; main: 55c6469; staging: 55c6469 |
+| Piso hospitalario | 2026-12-11T14:48:11.147Z | ok | develop: aa6751c; feature/agenda-medico: d407134; feature/almacen-fallas: 06bf01b; feature/atencion-clinica: a40b78c; feature/banco-sangre-openapi: 7bf80e6; feature/base-de-datos: cd90e14; feature/clave-origen-quirofano: ac0179f; feature/codigo-hos-expediente: 7e5b0ad; feature/endpoints-ph: fa02dba; feature/estructura-base: dffc906; feature/farmacia-unidosis: 35067c1; feature/formato-almacen: 06a665e; feature/formato-farmacia: f5e1a64; feature/interfaz-angular: c8772c9; feature/pedidos-modulos: 24991f9; feature/pedidos-todos-modulos: 015820a; feature/pruebas: 857783a; feature/recepcion-sangre: 9e27a3c; feature/token-seguridad: 68a48a7; main: a653be9; staging: a653be9; workflows: 64a2eb4 |
+| Quirófano | 2026-12-11T14:48:11.147Z | ok | develop: 7534793; features/workflows: c6ec487; main: 15a0a11; staging: 15a0a11 |
+| Trabajo social | 2026-12-11T14:48:11.147Z | ok | develop: 6b9076c; feature/api-base: 681670c; feature/atencion-egreso: 0c34469; feature/base-datos: fdba1ff; feature/frontend-trabajo-social: 0f262d2; feature/integracion-piso-seguridad: 6fd578c; feature/recursos-humanos-integracion: 13804ba; main: 05c8035; stagging: 05c8035; workflows: 46b56c3 |
+| Urgencias | 2026-12-11T14:48:11.147Z | ok | develop: c1e14b9; features/workflows: 8b24c00; main: 8b24c00; staging: 8b24c00; workflows: 8b24c00 |
 
 Repos registradas: 10/10 equipos esperados. No se infiere el avance de equipos no registrados.
 
