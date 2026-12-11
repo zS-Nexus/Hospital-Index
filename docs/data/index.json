@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T08:26:48.638Z",
+  "generatedAt": "2026-12-11T08:34:10.561Z",
   "collectionMethod": "github-rest",
   "project": {
     "name": "SILERIO · Hospital Index",
@@ -180,8 +180,8 @@
       "integrationBranch": "features/develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-11T08:26:48.638Z",
-      "lastAttemptAt": "2026-12-11T08:26:48.638Z",
+      "indexedAt": "2026-12-11T08:34:10.561Z",
+      "lastAttemptAt": "2026-12-11T08:34:10.561Z",
       "branches": [
         {
           "name": "features/develop",
@@ -1547,8 +1547,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-11T08:26:48.638Z",
-      "lastAttemptAt": "2026-12-11T08:26:48.638Z",
+      "indexedAt": "2026-12-11T08:34:10.561Z",
+      "lastAttemptAt": "2026-12-11T08:34:10.561Z",
       "branches": [
         {
           "name": "develop",
@@ -11544,8 +11544,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-11T08:26:48.638Z",
-      "lastAttemptAt": "2026-12-11T08:26:48.638Z",
+      "indexedAt": "2026-12-11T08:34:10.561Z",
+      "lastAttemptAt": "2026-12-11T08:34:10.561Z",
       "branches": [
         {
           "name": "develop",
@@ -16685,8 +16685,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-11T08:26:48.638Z",
-      "lastAttemptAt": "2026-12-11T08:26:48.638Z",
+      "indexedAt": "2026-12-11T08:34:10.561Z",
+      "lastAttemptAt": "2026-12-11T08:34:10.561Z",
       "branches": [
         {
           "name": "develop",
@@ -18015,8 +18015,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-11T08:26:48.638Z",
-      "lastAttemptAt": "2026-12-11T08:26:48.638Z",
+      "indexedAt": "2026-12-11T08:34:10.561Z",
+      "lastAttemptAt": "2026-12-11T08:34:10.561Z",
       "branches": [
         {
           "name": "chore/angelornelas16-integracion-seguridad",
@@ -19841,6 +19841,16 @@
             "status": "observado",
             "runs": [
               {
+                "id": 48745916490,
+                "name": "Seguimiento de CDU",
+                "branch": "chore/angelornelas16-integracion-seguridad",
+                "sha": "d001e7d372368b699efaddfff11f8ecbfaadb57a",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745916490",
+                "updatedAt": "2026-12-11T08:33:44Z"
+              },
+              {
                 "id": 48742274123,
                 "name": "Validar flujo de ramas",
                 "branch": "chore/angelornelas16-integracion-seguridad",
@@ -19875,1859 +19885,1869 @@
         },
         {
           "name": "develop",
-          "sha": "00309badee0491f9cdd5558b6a01a4ffb2529d4f",
+          "sha": "07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab",
           "files": [
             {
               "path": ".github/CODEOWNERS",
               "sha": "3b093843114981bb3690e1b2b067e8a14728359c",
               "size": 2423,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/.github/CODEOWNERS"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/.github/CODEOWNERS"
             },
             {
               "path": ".github/ISSUE_TEMPLATE/bug.yml",
               "sha": "3b62dc452662f94ce63d6ac6ef47399faf4c34bb",
               "size": 411,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/.github/ISSUE_TEMPLATE/bug.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/.github/ISSUE_TEMPLATE/bug.yml"
             },
             {
               "path": ".github/ISSUE_TEMPLATE/caso-de-uso.yml",
               "sha": "ddf21215ec44563000a2bcb3e0a1e618c7e98faa",
               "size": 1045,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/.github/ISSUE_TEMPLATE/caso-de-uso.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/.github/ISSUE_TEMPLATE/caso-de-uso.yml"
             },
             {
               "path": ".github/ISSUE_TEMPLATE/config.yml",
               "sha": "3ba13e0cec6cbbfd462e9ebf529dd2093148cd69",
               "size": 28,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/.github/ISSUE_TEMPLATE/config.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/.github/ISSUE_TEMPLATE/config.yml"
             },
             {
               "path": ".github/pull_request_template.md",
               "sha": "c4afcd3ce60b1cbb195712b626f0c2d77dafd534",
               "size": 332,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/.github/pull_request_template.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/.github/pull_request_template.md"
             },
             {
               "path": ".github/workflows/actions.yml",
               "sha": "f960cd9b596923b0a9267d5a953a8332d96f609e",
               "size": 1969,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/.github/workflows/actions.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/.github/workflows/actions.yml"
             },
             {
               "path": ".github/workflows/actionsvariables.yml",
               "sha": "1ea0c73e13c307184ff2b4fdc376ad11c5b17e8d",
               "size": 4996,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/.github/workflows/actionsvariables.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/.github/workflows/actionsvariables.yml"
             },
             {
               "path": ".github/workflows/seguimiento-cdu.yml",
               "sha": "9e8828118b12bcc6b940a753337e6e66de3e09d8",
               "size": 2786,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/.github/workflows/seguimiento-cdu.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/.github/workflows/seguimiento-cdu.yml"
             },
             {
               "path": ".github/workflows/validar-flujo-ramas.yml",
               "sha": "2735ed607fe3ea6bd0a8cdf8496843d2de179fa8",
               "size": 1642,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/.github/workflows/validar-flujo-ramas.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/.github/workflows/validar-flujo-ramas.yml"
             },
             {
               "path": ".gitignore",
-              "sha": "9c723f7bd31529e3941119463e7d4690ed39c3eb",
-              "size": 993,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/.gitignore"
+              "sha": "4a801e04b2c66b776747a7d4fe806280fa03d3d4",
+              "size": 1060,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/.gitignore"
             },
             {
               "path": "Hospitalin.sql",
               "sha": "becc7b5ee0d3a001d5719e5dfa0f54e334965b98",
               "size": 74858,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/Hospitalin.sql"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/Hospitalin.sql"
             },
             {
               "path": "LICENSE",
               "sha": "2c013e06eb5e574e90552850e2a7764bb57d5f94",
               "size": 1090,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/LICENSE"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/LICENSE"
             },
             {
               "path": "README.md",
-              "sha": "96d181a67febff3aaadab2682c04d4014241c11c",
-              "size": 6982,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/README.md"
+              "sha": "2a166a828cab4f0d79851774788597036c35ed0f",
+              "size": 7159,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/README.md"
             },
             {
               "path": "TAIH_Farmacias.sln",
               "sha": "a20053d4c20ad7ef4ab9414bbdd065151008c0a1",
               "size": 9572,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/TAIH_Farmacias.sln"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/TAIH_Farmacias.sln"
             },
             {
               "path": "docs/arquitectura.md",
               "sha": "1fb7a25930cbc104f4e88da97fdf87c92f3d7551",
               "size": 15650,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/arquitectura.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/arquitectura.md"
             },
             {
               "path": "docs/cargas/22041153ems.md",
               "sha": "de61cf1e9610a1c38a158391250af9f9603167cd",
               "size": 6420,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/cargas/22041153ems.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/cargas/22041153ems.md"
             },
             {
               "path": "docs/cargas/AngelOrnelas16.md",
               "sha": "b7e523661b92744f38f2876825b98e48a93145ce",
               "size": 2139,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/cargas/AngelOrnelas16.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/cargas/AngelOrnelas16.md"
             },
             {
               "path": "docs/cargas/BolstAlex.md",
               "sha": "13e52e142541103fd288d4ace784aaabe5bb33f8",
               "size": 2129,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/cargas/BolstAlex.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/cargas/BolstAlex.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-01-validar-vigencia-derechos.md",
               "sha": "e388e68d303bddd99f5e3f0e1f1a3df561cfb19e",
               "size": 1485,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-01-validar-vigencia-derechos.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-01-validar-vigencia-derechos.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-02-validar-receta.md",
               "sha": "7fa00c918e1dbf84922bb8ae93a9dfbaad2901fd",
               "size": 1238,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-02-validar-receta.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-02-validar-receta.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-03-receta-resurtible.md",
               "sha": "c71876c85fb92fe1d74205e919d61567c1d806c0",
               "size": 1481,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-03-receta-resurtible.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-03-receta-resurtible.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-04-dispensacion-completa.md",
               "sha": "28555cf9eba082db846f7d38dcdaccf93ca56a1d",
               "size": 1726,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-04-dispensacion-completa.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-04-dispensacion-completa.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-05-vale-desabasto.md",
               "sha": "05da9cc4db2a7c17d5d0fe9d61867773b998fcab",
               "size": 1194,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-05-vale-desabasto.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-05-vale-desabasto.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-06-canje-vale.md",
               "sha": "1c9a7c285c15cb263a07fc01e0cebd8e1bab7d53",
               "size": 1135,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-06-canje-vale.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-06-canje-vale.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-07-carro-de-paro.md",
               "sha": "73e37f423e9f5ce30f682c44c757cf2c3c4dd576",
               "size": 1196,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-07-carro-de-paro.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-07-carro-de-paro.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-08-dosis-unitaria.md",
               "sha": "205e9fef24ea73236aed231521b40d3888a2fbd2",
               "size": 1553,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-08-dosis-unitaria.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-08-dosis-unitaria.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-09-devolucion-medicacion.md",
               "sha": "9c192f2b539eea36ce1ec80ac4cd2115fd2286c8",
               "size": 1215,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-09-devolucion-medicacion.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-09-devolucion-medicacion.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-10-interacciones-duplicidades.md",
               "sha": "87b6a0e97036a7965dc8d399855582395fbc9a49",
               "size": 2346,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-10-interacciones-duplicidades.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-10-interacciones-duplicidades.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-11-validacion-dosis.md",
               "sha": "71b2a374f6f9d97462fe31aeeb496dac77f8bd5d",
               "size": 3365,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-11-validacion-dosis.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-11-validacion-dosis.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-12-ajuste-posologico.md",
               "sha": "b5cb42c388fa1e49af8a23815f84521afd2972bf",
               "size": 3617,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-12-ajuste-posologico.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-12-ajuste-posologico.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-13-libro-narcoticos.md",
               "sha": "20bf068302ca5dc2f01eb5c891fe157fc16a03f1",
               "size": 2267,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-13-libro-narcoticos.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-13-libro-narcoticos.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-14-registro-sram.md",
               "sha": "c968a127605bee0147d09e56a0450659523ff8e7",
               "size": 2469,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-14-registro-sram.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-14-registro-sram.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-15-bloqueo-lote.md",
               "sha": "92ba1dabdc66d4fd9287162795ea417000de9b18",
               "size": 2318,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-15-bloqueo-lote.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-15-bloqueo-lote.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-16-consulta-existencias.md",
               "sha": "be52e29f245f6f11294702099dc08ec48014f4ec",
               "size": 1427,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-16-consulta-existencias.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-16-consulta-existencias.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-17-cadena-frio.md",
               "sha": "a436cb2e224cb90a41c5f56656ad7ceb7a4e66eb",
               "size": 2353,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-17-cadena-frio.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-17-cadena-frio.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-18-control-condiciones.md",
               "sha": "6c8e7db57d6f23d8a0ea4d6f8a11db5bf8409365",
               "size": 3531,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-18-control-condiciones.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-18-control-condiciones.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-19-semaforo-caducidades.md",
               "sha": "baf8646ab83e5b7346eb5a62308652eb5f68d2c2",
               "size": 2012,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-19-semaforo-caducidades.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-19-semaforo-caducidades.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-20-baja-farmaco.md",
               "sha": "6dcf81ba4b18e49b83d4d873ba60b26767cf7f79",
               "size": 2576,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-20-baja-farmaco.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-20-baja-farmaco.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-21-bitacora-pedir.md",
               "sha": "be9ab7c6884881349116384f6b60b26c473de942",
               "size": 3518,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-21-bitacora-pedir.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-21-bitacora-pedir.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-22-bitacora-envios.md",
               "sha": "f56109c82baf674c23549ae8a455129f89bce09a",
               "size": 3011,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-22-bitacora-envios.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-22-bitacora-envios.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-23-soli-resurtido.md",
               "sha": "0291683a20492f241aa2fc76360754a8d9cfee8b",
               "size": 3038,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-23-soli-resurtido.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-23-soli-resurtido.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-24-seguimiento-solicitud.md",
               "sha": "c76dc9e488d34d88b0fd8ef5d827d70f25ab3b7f",
               "size": 3244,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-24-seguimiento-solicitud.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-24-seguimiento-solicitud.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-25-gestion-alternativa.md",
               "sha": "a2adf12b606ad41fa785f219e675e5241ae75f9d",
               "size": 3152,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-25-gestion-alternativa.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-25-gestion-alternativa.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-26-recepcion-lotes.md",
               "sha": "70822c5cc1981559b055eb4426494315784714dd",
               "size": 2969,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-26-recepcion-lotes.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-26-recepcion-lotes.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-27-despacho-medios-contraste-hemoderivados.md",
               "sha": "c0a28c105249c3039d95715b5d382d2d7251b4e6",
               "size": 1396,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-27-despacho-medios-contraste-hemoderivados.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-27-despacho-medios-contraste-hemoderivados.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-28-administracion-catalogo-medicamentos.md",
               "sha": "e8d74519168b44e53214b5f6eaee7e5b3048e751",
               "size": 2558,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-28-administracion-catalogo-medicamentos.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-28-administracion-catalogo-medicamentos.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-29-auditoria-inventario-fisico-ciclico.md",
               "sha": "52228b6675617b0c78b508ae42bb23bfbc4cf4d6",
               "size": 2630,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-29-auditoria-inventario-fisico-ciclico.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-29-auditoria-inventario-fisico-ciclico.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-30-administracion-reglas-interacciones-dosis.md",
               "sha": "84aa42247a7a16eb43132fbada8478272d67ac1f",
               "size": 2575,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-30-administracion-reglas-interacciones-dosis.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-30-administracion-reglas-interacciones-dosis.md"
             },
             {
               "path": "docs/casos-de-uso/CDU-31-reposicion-carros-rojos-traspasos.md",
               "sha": "052618e00f7cba08db78880e8c5a72d914d7f1f6",
               "size": 2918,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/CDU-31-reposicion-carros-rojos-traspasos.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/CDU-31-reposicion-carros-rojos-traspasos.md"
             },
             {
               "path": "docs/casos-de-uso/README.md",
               "sha": "91538bed4f37ecab494a1ea0a307b5c5acc37e3e",
               "size": 6319,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/README.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/README.md"
             },
             {
               "path": "docs/casos-de-uso/historico/CDU-09-kits-quirurgicos.md",
               "sha": "94023cf4054433236234531dfdb478fbeb10e348",
               "size": 1137,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/historico/CDU-09-kits-quirurgicos.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/historico/CDU-09-kits-quirurgicos.md"
             },
             {
               "path": "docs/casos-de-uso/historico/CDU-12-validacion-alergias.md",
               "sha": "4c6f1d6319a695063bd07bd9740396b379fd5a48",
               "size": 1156,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/historico/CDU-12-validacion-alergias.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/historico/CDU-12-validacion-alergias.md"
             },
             {
               "path": "docs/casos-de-uso/historico/CDU-14-receta-especial-controlados.md",
               "sha": "a808d9bc5761794088b927b3063bef09f60a840e",
               "size": 1138,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/casos-de-uso/historico/CDU-14-receta-especial-controlados.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/casos-de-uso/historico/CDU-14-receta-especial-controlados.md"
             },
             {
               "path": "docs/flujo-de-ramas.md",
               "sha": "b4bc010536d84fbf77a52d960159063bf96a905e",
               "size": 4081,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/docs/flujo-de-ramas.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/flujo-de-ramas.md"
+            },
+            {
+              "path": "docs/integracion.md",
+              "sha": "a5817fd3c424be7e95ece77ad667f1b92e58aac4",
+              "size": 7220,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/docs/integracion.md"
+            },
+            {
+              "path": "farmacia-integracion.env.example",
+              "sha": "96dd07f099ffe1f1a49209e1a6139e2473e22fbd",
+              "size": 1230,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/farmacia-integracion.env.example"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/BackgroundJobs/RequerimientosWorker.cs",
               "sha": "c6707a18d607ccd6d6f5b652c28f01ba859c543b",
               "size": 2693,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/BackgroundJobs/RequerimientosWorker.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/BackgroundJobs/RequerimientosWorker.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/BackgroundJobs/SemaforoCaducidadesWorker.cs",
               "sha": "c3c721261f4991b1d4b426a2c8bd6bbbf14528c7",
               "size": 2579,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/BackgroundJobs/SemaforoCaducidadesWorker.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/BackgroundJobs/SemaforoCaducidadesWorker.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/AjustePosologicoController.cs",
               "sha": "8deef8550d1fe536c9b421857ed1eb780e53e5d4",
               "size": 3620,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/AjustePosologicoController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/AjustePosologicoController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/AlternativasTerapeuticasController.cs",
               "sha": "b8fa4487af6535f48fc19c7ab3362414685f519c",
               "size": 5481,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/AlternativasTerapeuticasController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/AlternativasTerapeuticasController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/AuthController.cs",
               "sha": "905143507b760ec01fddf3cab79fc8c9fed45b44",
               "size": 3831,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/AuthController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/AuthController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/BajasTecnicasController.cs",
               "sha": "6f269445b1c8f8eb0a4ec6a4921a201da531be88",
               "size": 2261,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/BajasTecnicasController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/BajasTecnicasController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/CadenaFrioController.cs",
               "sha": "355e6148adbafa253738d53a09b1620ce0114748",
               "size": 2068,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/CadenaFrioController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/CadenaFrioController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/CaducidadesController.cs",
               "sha": "159fd1cda7f6f05f146f882a3b1b0e9dc5413f32",
               "size": 1235,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/CaducidadesController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/CaducidadesController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/CasosAsignadosInventarioController.cs",
               "sha": "872c2ef663ca20c7d7f05b1bceb5975e454a5bd3",
               "size": 10017,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/CasosAsignadosInventarioController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/CasosAsignadosInventarioController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/CondicionesAmbientalesController.cs",
               "sha": "2e7369fbffbaaeebf2c9fa85fe07b1bef27ece7b",
               "size": 3082,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/CondicionesAmbientalesController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/CondicionesAmbientalesController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/DerechosController.cs",
               "sha": "e0ad1a0e82e642cb0b0971f21f90f2aa7e11ca93",
               "size": 1282,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/DerechosController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/DerechosController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/DespachosController.cs",
               "sha": "beadb9f9ac8c2f9672bb72536c1330cbc1ef70a6",
               "size": 4977,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/DespachosController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/DespachosController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/DevolucionesController.cs",
               "sha": "9785fa2713b2d8abd89c068b84c2cd34964530f5",
               "size": 1680,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/DevolucionesController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/DevolucionesController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/ExistenciasController.cs",
               "sha": "74f293a4e7ddaaa3f3386a05909ba66421d95a59",
               "size": 1204,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/ExistenciasController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/ExistenciasController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/LibroControlController.cs",
               "sha": "2409d7f344ec5b6e9cee87bd9e55d4703c267857",
               "size": 2096,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/LibroControlController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/LibroControlController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/LotesController.cs",
               "sha": "27fd70e06fd214fff8840d56b60c64f34a7077e6",
               "size": 1719,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/LotesController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/LotesController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/MedicamentosController.cs",
               "sha": "c91af270c5d983f370f48cd792fc0cb502c4ebac",
               "size": 4469,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/MedicamentosController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/MedicamentosController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/ReaccionesAdversasController.cs",
               "sha": "5047aa68dda373f4ac722d36135a768b15cf39be",
               "size": 3400,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/ReaccionesAdversasController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/ReaccionesAdversasController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/RecepcionLotesController.cs",
               "sha": "13ce9a0236dc320f671988ad41e915ca6013f75e",
               "size": 2442,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/RecepcionLotesController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/RecepcionLotesController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/RecetasController.cs",
               "sha": "f8b04d7898ce8bdd8ac319268149c7d46ef07105",
               "size": 3495,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/RecetasController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/RecetasController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/RequerimientosController.cs",
               "sha": "78782f64f696ddc70d98404261df11928d165fb9",
               "size": 4921,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/RequerimientosController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/RequerimientosController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/ResguardosController.cs",
               "sha": "fbb38cb3727c47bf409d5a1ec91f6ab38574ea1f",
               "size": 3008,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/ResguardosController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/ResguardosController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/ResurtiblesController.cs",
               "sha": "b265ee7e09b81d6db67dbeed690d161d14d70b57",
               "size": 2467,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/ResurtiblesController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/ResurtiblesController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/SolicitudesUrgentesController.cs",
               "sha": "18ade438bb828ca54c00db33c61fe78f95cad00f",
               "size": 1620,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/SolicitudesUrgentesController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/SolicitudesUrgentesController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/ValesController.cs",
               "sha": "a578ea961c0e2205acb1662e589cc23dbb8abe1d",
               "size": 2193,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/ValesController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/ValesController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/ValidacionClinicaController.cs",
               "sha": "cbb78291f02cbc3d80c95e9f6745709e1a42c046",
               "size": 7095,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/ValidacionClinicaController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/ValidacionClinicaController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Controllers/ValidacionPrescripcionController.cs",
               "sha": "66a873e7acf2d703151633052ec14731d15f07a3",
               "size": 1515,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Controllers/ValidacionPrescripcionController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Controllers/ValidacionPrescripcionController.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Extensions/ContratoRequestReader.cs",
               "sha": "c37d94092220939c283ed0b6bd817a50dafa9cf7",
               "size": 1429,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Extensions/ContratoRequestReader.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Extensions/ContratoRequestReader.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Farmacia.Dispensacion.Api.csproj",
               "sha": "270b4ed205669053b967991674badaa4e172d7a0",
               "size": 758,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Farmacia.Dispensacion.Api.csproj"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Farmacia.Dispensacion.Api.csproj"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Farmacia.Dispensacion.Api.http",
               "sha": "9e2f34f0b16096a1a25b097e1781b3faae39b6dd",
               "size": 13241,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Farmacia.Dispensacion.Api.http"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Farmacia.Dispensacion.Api.http"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Middleware/GlobalExceptionHandler.cs",
               "sha": "37688902323b1356411064259e49994e22291916",
               "size": 3235,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Middleware/GlobalExceptionHandler.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Middleware/GlobalExceptionHandler.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Program.cs",
               "sha": "83d031588add074177efa219df7ca7247f71213b",
               "size": 2754,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Program.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Program.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Properties/launchSettings.json",
               "sha": "1320c479594a7a56dfe42676da83c7b3da85c9a8",
               "size": 344,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Properties/launchSettings.json"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Properties/launchSettings.json"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/README.md",
               "sha": "47705a6d14dad88c21cad02f349be3540a087589",
               "size": 865,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/README.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/README.md"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/Security/AutenticacionHospital.cs",
               "sha": "891f4e104c2eb9fb21b744706246aac930e9b07c",
               "size": 6521,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/Security/AutenticacionHospital.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/Security/AutenticacionHospital.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/appsettings.Development.json",
               "sha": "696f07d9134f738718fec160197330d4da1912b4",
               "size": 150,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/appsettings.Development.json"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/appsettings.Development.json"
             },
             {
               "path": "src/Farmacia.Dispensacion.Api/appsettings.json",
               "sha": "520c2157aac6f58d1ba2fb6405f942bfe2285d8b",
               "size": 1657,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Api/appsettings.json"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Api/appsettings.json"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Behaviors/LoggingBehavior.cs",
               "sha": "9e0584953a95d20a88d38d2003bea606f77b333d",
               "size": 1145,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Behaviors/LoggingBehavior.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Behaviors/LoggingBehavior.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Behaviors/ValidationBehavior.cs",
               "sha": "10a4fff8aadb48b938264a264b4cd2b193782f43",
               "size": 1341,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Behaviors/ValidationBehavior.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Behaviors/ValidationBehavior.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Interfaces/ICqrsMarkers.cs",
               "sha": "50dbe435df971f0578bfee7282162ec17807ad1f",
               "size": 473,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Interfaces/ICqrsMarkers.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Interfaces/ICqrsMarkers.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Interfaces/IDbContexts.cs",
               "sha": "e90989eec15f317304f8748c455a09b9e9067937",
               "size": 4043,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Interfaces/IDbContexts.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Interfaces/IDbContexts.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Interfaces/IExternalClients.cs",
               "sha": "c7403ed49abaf469bfe645951c3f857a9a2c60f6",
               "size": 4856,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Interfaces/IExternalClients.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Interfaces/IExternalClients.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Models/ContratoEnvelope.cs",
               "sha": "9bd12c26dc08aed5d815122cac9d3f98a4e8e453",
               "size": 678,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Models/ContratoEnvelope.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Models/ContratoEnvelope.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Models/ContratoNormalizer.cs",
               "sha": "e60a0631ee3ae80433978f4fc58092bd5fb54320",
               "size": 4288,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Models/ContratoNormalizer.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Models/ContratoNormalizer.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Services/AjustePosologicoHelper.cs",
               "sha": "ec2742341cb0fcd42327c67b394f4137ffce13fd",
               "size": 7765,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Services/AjustePosologicoHelper.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Services/AjustePosologicoHelper.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Services/BitacoraHelper.cs",
               "sha": "e04872de5dcc600db324186600aace0831ed0ebe",
               "size": 1189,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Services/BitacoraHelper.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Services/BitacoraHelper.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Services/InteraccionesClinicasHelper.cs",
               "sha": "b3c7db0595c332c34c6b84f327c3e556f0c5bf54",
               "size": 7306,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Services/InteraccionesClinicasHelper.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Services/InteraccionesClinicasHelper.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Services/InventarioPepsHelper.cs",
               "sha": "2d0d31649a2db91d9b8c527fc76d29093cf4311b",
               "size": 6195,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Services/InventarioPepsHelper.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Services/InventarioPepsHelper.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Services/LoteLookupHelper.cs",
               "sha": "2bf66befabe02dcabb67d43ad41a4436d67ada75",
               "size": 1429,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Services/LoteLookupHelper.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Services/LoteLookupHelper.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Services/RequerimientosHelper.cs",
               "sha": "e40464812d53ed52a5256f6560c1214db6288a04",
               "size": 6294,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Services/RequerimientosHelper.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Services/RequerimientosHelper.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Common/Services/ValidacionPrescripcionHelper.cs",
               "sha": "0be0f3df8768cd342f5259bb3e401d0be6e3e06a",
               "size": 10325,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Common/Services/ValidacionPrescripcionHelper.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Common/Services/ValidacionPrescripcionHelper.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/DependencyInjection.cs",
               "sha": "18aea0e9c395be46ee5f78ebca0e0f162d117825",
               "size": 793,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/DependencyInjection.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/DependencyInjection.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Farmacia.Dispensacion.Application.csproj",
               "sha": "9893c4965bcfc096e44769c0bd21078eda8050dd",
               "size": 685,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Farmacia.Dispensacion.Application.csproj"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Farmacia.Dispensacion.Application.csproj"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/BajasTecnicas/BajasTecnicasFeatures.cs",
               "sha": "5303f32d73dd24213ff3bccbc7b2b01959d3a00f",
               "size": 10811,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/BajasTecnicas/BajasTecnicasFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/BajasTecnicas/BajasTecnicasFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/CadenaFrio/CadenaFrioFeatures.cs",
               "sha": "f85aa3a670666c40a8356deb9e01ab9d9e7c94a2",
               "size": 10967,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/CadenaFrio/CadenaFrioFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/CadenaFrio/CadenaFrioFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Caducidades/SemaforoCaducidadesFeatures.cs",
               "sha": "51e6e738f5b4d54294b6e27ea886a1db83c565b1",
               "size": 6683,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Caducidades/SemaforoCaducidadesFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Caducidades/SemaforoCaducidadesFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/CasosAsignados/AdministracionClinicaFeatures.cs",
               "sha": "6302e4a42b4a693130131bec23aa89db82898f1a",
               "size": 30271,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/CasosAsignados/AdministracionClinicaFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/CasosAsignados/AdministracionClinicaFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/CasosAsignados/CatalogoMedicamentosFeatures.cs",
               "sha": "7190eed757be3b7af63052f6dae6b0b0106adb4f",
               "size": 7373,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/CasosAsignados/CatalogoMedicamentosFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/CasosAsignados/CatalogoMedicamentosFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/CasosAsignados/ClavesNaturalesFeatures.cs",
               "sha": "4bf64ed569c12bf67bb92a4026ce34821d153d1d",
               "size": 5538,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/CasosAsignados/ClavesNaturalesFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/CasosAsignados/ClavesNaturalesFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/CasosAsignados/InventarioOperativoFeatures.cs",
               "sha": "51aa59c508b881b5479f2282a07c73830c3156d4",
               "size": 42437,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/CasosAsignados/InventarioOperativoFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/CasosAsignados/InventarioOperativoFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/CasosAsignados/SeguimientoResurtidoFeatures.cs",
               "sha": "4d28c79bd8ac98e212881bd74abb6162de491553",
               "size": 8329,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/CasosAsignados/SeguimientoResurtidoFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/CasosAsignados/SeguimientoResurtidoFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/CondicionesAmbientales/CondicionesAmbientalesFeatures.cs",
               "sha": "09c2ae3aa94ef4dc9fb25b91c006f1fb3cbc14e4",
               "size": 14351,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/CondicionesAmbientales/CondicionesAmbientalesFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/CondicionesAmbientales/CondicionesAmbientalesFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/CondicionesAmbientales/ResguardoFeatures.cs",
               "sha": "2cf25ed6f1d31727efec206d096839b5edcd39cb",
               "size": 11291,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/CondicionesAmbientales/ResguardoFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/CondicionesAmbientales/ResguardoFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Derechos/Commands/ValidarDerecho/ValidarDerechoCommand.cs",
               "sha": "035ce06a699e31ced0b41d9d36a4ec48c2eaf6fd",
               "size": 687,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Derechos/Commands/ValidarDerecho/ValidarDerechoCommand.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Derechos/Commands/ValidarDerecho/ValidarDerechoCommand.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Derechos/Commands/ValidarDerecho/ValidarDerechoHandler.cs",
               "sha": "5fb8b34a17583251a010bea7f5de465f9b485dec",
               "size": 2531,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Derechos/Commands/ValidarDerecho/ValidarDerechoHandler.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Derechos/Commands/ValidarDerecho/ValidarDerechoHandler.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Derechos/Commands/ValidarDerecho/ValidarDerechoValidator.cs",
               "sha": "b7b2e42a046f7ca94efb9bcded4ebac88f4c4eec",
               "size": 423,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Derechos/Commands/ValidarDerecho/ValidarDerechoValidator.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Derechos/Commands/ValidarDerecho/ValidarDerechoValidator.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Despachos/DespachosFeatures.cs",
               "sha": "23b8ae1cb1762a5eb7b1421c1397cc7691afe13f",
               "size": 29483,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Despachos/DespachosFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Despachos/DespachosFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Devoluciones/DevolucionesFeatures.cs",
               "sha": "4645a650e0612deb45acf02606ecfe75850228df",
               "size": 11039,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Devoluciones/DevolucionesFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Devoluciones/DevolucionesFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Existencias/Queries/ConsultarExistencias/ConsultarExistenciasHandler.cs",
               "sha": "5ca820de11bfe95800d944ec80c0ad62c3883002",
               "size": 2701,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Existencias/Queries/ConsultarExistencias/ConsultarExistenciasHandler.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Existencias/Queries/ConsultarExistencias/ConsultarExistenciasHandler.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Existencias/Queries/ConsultarExistencias/ConsultarExistenciasQuery.cs",
               "sha": "32b3245f3436c0fd9da064100e504b2060504a35",
               "size": 722,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Existencias/Queries/ConsultarExistencias/ConsultarExistenciasQuery.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Existencias/Queries/ConsultarExistencias/ConsultarExistenciasQuery.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Existencias/Queries/ConsultarExistencias/ConsultarExistenciasValidator.cs",
               "sha": "15f0376bc38f84e0fe6c346f204e3c754e690d58",
               "size": 659,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Existencias/Queries/ConsultarExistencias/ConsultarExistenciasValidator.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Existencias/Queries/ConsultarExistencias/ConsultarExistenciasValidator.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/LibroControl/LibroControlFeatures.cs",
               "sha": "3701de3045c5c02d6944290e988cbf31427ceb9c",
               "size": 11709,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/LibroControl/LibroControlFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/LibroControl/LibroControlFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Lotes/BloqueoLotesFeatures.cs",
               "sha": "ad08566bb9081195e57af85deae70963b1e51c9d",
               "size": 7060,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Lotes/BloqueoLotesFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Lotes/BloqueoLotesFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Medicamentos/Queries/ListarMedicamentos/ListarMedicamentosQuery.cs",
               "sha": "1123339fb0899e4a3832780d382cc112fc08244c",
               "size": 3874,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Medicamentos/Queries/ListarMedicamentos/ListarMedicamentosQuery.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Medicamentos/Queries/ListarMedicamentos/ListarMedicamentosQuery.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/ReaccionesAdversas/ReaccionesAdversasFeatures.cs",
               "sha": "c2ad4506294b58753d4c0e167d4c0f04af1a70e5",
               "size": 15048,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/ReaccionesAdversas/ReaccionesAdversasFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/ReaccionesAdversas/ReaccionesAdversasFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/RecepcionLotes/RecepcionLotesFeatures.cs",
               "sha": "73f89631f288b5afbd83974b0dd9ce51abfbc667",
               "size": 20834,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/RecepcionLotes/RecepcionLotesFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/RecepcionLotes/RecepcionLotesFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/ConfirmarEntrega/ConfirmarEntregaCommand.cs",
               "sha": "91d1a71cc374b929770e06c9be05ac3e100c9c00",
               "size": 6050,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/ConfirmarEntrega/ConfirmarEntregaCommand.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/ConfirmarEntrega/ConfirmarEntregaCommand.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/RecibirReceta/RecibirRecetaCommand.cs",
               "sha": "5ca1ee0617c1d4bd7fee100f5482c1db204210ec",
               "size": 1151,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/RecibirReceta/RecibirRecetaCommand.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/RecibirReceta/RecibirRecetaCommand.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/RecibirReceta/RecibirRecetaHandler.cs",
               "sha": "b2dd08ccba627df86b7b1ca708140d2836b8427a",
               "size": 15405,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/RecibirReceta/RecibirRecetaHandler.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/RecibirReceta/RecibirRecetaHandler.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/RecibirReceta/RecibirRecetaValidator.cs",
               "sha": "75be9357a94c8df559397f54d9d2c30fa802caea",
               "size": 2324,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/RecibirReceta/RecibirRecetaValidator.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Recetas/Commands/RecibirReceta/RecibirRecetaValidator.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Recetas/Queries/ObtenerRecetaPorFolio/ObtenerRecetaPorFolioHandler.cs",
               "sha": "0c125bcbb675501a74036f6e2b3e1ddcf7f294b1",
               "size": 4827,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Recetas/Queries/ObtenerRecetaPorFolio/ObtenerRecetaPorFolioHandler.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Recetas/Queries/ObtenerRecetaPorFolio/ObtenerRecetaPorFolioHandler.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Requerimientos/RequerimientosFeatures.cs",
               "sha": "37221c4aa6804b39fcaa26ba5a211c34905ebf96",
               "size": 22321,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Requerimientos/RequerimientosFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Requerimientos/RequerimientosFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Resurtibles/ResurtiblesFeatures.cs",
               "sha": "c85b38db26fbaae09b91d87d679649b48410e9c1",
               "size": 12954,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Resurtibles/ResurtiblesFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Resurtibles/ResurtiblesFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Urgencias/SolicitudesUrgentesFeatures.cs",
               "sha": "39abf9550072280e27a5efba7c64876c40f0f0fc",
               "size": 9994,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Urgencias/SolicitudesUrgentesFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Urgencias/SolicitudesUrgentesFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/Vales/ValesFeatures.cs",
               "sha": "d09d54c11e0f4805312dada8bc01ea8883a17948",
               "size": 11108,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/Vales/ValesFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/Vales/ValesFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/ValidacionClinica/AjustePosologicoFeatures.cs",
               "sha": "396390dd36ce4a14154d0ae95a4e6fb401533cf1",
               "size": 13952,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/ValidacionClinica/AjustePosologicoFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/ValidacionClinica/AjustePosologicoFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/ValidacionClinica/InteraccionesFeatures.cs",
               "sha": "0c0c84434a62174ebb54496d262d92bfd61a619e",
               "size": 9724,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/ValidacionClinica/InteraccionesFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/ValidacionClinica/InteraccionesFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Application/Features/ValidacionClinica/ValidacionPrescripcionFeatures.cs",
               "sha": "198190a3256b5f4a249803769c4b6d8ba54fdab0",
               "size": 6109,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Application/Features/ValidacionClinica/ValidacionPrescripcionFeatures.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Application/Features/ValidacionClinica/ValidacionPrescripcionFeatures.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Entities/Controlados/Custodia.cs",
               "sha": "7272efe55c8214f3e075dfbad26eceb5054f01f1",
               "size": 665,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Entities/Controlados/Custodia.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Entities/Controlados/Custodia.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Entities/Controlados/LibroControlRegistro.cs",
               "sha": "864cc10ad470abcf3f93d5455cee32854ff64811",
               "size": 889,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Entities/Controlados/LibroControlRegistro.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Entities/Controlados/LibroControlRegistro.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Entities/Dispensacion/DespachoEntities.cs",
               "sha": "76f4e03705702313213b1c1dc06be2dc7668ef52",
               "size": 3183,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Entities/Dispensacion/DespachoEntities.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Entities/Dispensacion/DespachoEntities.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Entities/Dispensacion/RecetaEntities.cs",
               "sha": "9f2c7542a7e5d0897bca78c4172e142e1f1f64c6",
               "size": 4863,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Entities/Dispensacion/RecetaEntities.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Entities/Dispensacion/RecetaEntities.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Entities/Inventario/BitacoraIntermodular.cs",
               "sha": "a33487c40099de6009b4a5c9456221c42ff6f392",
               "size": 1054,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Entities/Inventario/BitacoraIntermodular.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Entities/Inventario/BitacoraIntermodular.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Entities/Inventario/CatalogoEntities.cs",
               "sha": "f42033845ec1cd5bb4a5aadc12eb2ca51c24221c",
               "size": 4881,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Entities/Inventario/CatalogoEntities.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Entities/Inventario/CatalogoEntities.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Entities/Inventario/CondicionAlmacenamiento.cs",
               "sha": "71e191eb1a1313017fbc5699ea16a7193f4f65df",
               "size": 678,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Entities/Inventario/CondicionAlmacenamiento.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Entities/Inventario/CondicionAlmacenamiento.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Entities/ValidacionClinica/InteraccionesEntities.cs",
               "sha": "1966a4e7514e697dac48853143657605db9cd95c",
               "size": 1441,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Entities/ValidacionClinica/InteraccionesEntities.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Entities/ValidacionClinica/InteraccionesEntities.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Entities/ValidacionClinica/ReaccionAdversa.cs",
               "sha": "80817fdbc408d7e9633500a159e89db695cb6390",
               "size": 989,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Entities/ValidacionClinica/ReaccionAdversa.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Entities/ValidacionClinica/ReaccionAdversa.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Entities/ValidacionClinica/ReglasClinicasEntities.cs",
               "sha": "e4812bf331dadfc6457fafd1ad525c6ebe3b9a1d",
               "size": 1908,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Entities/ValidacionClinica/ReglasClinicasEntities.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Entities/ValidacionClinica/ReglasClinicasEntities.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Enums/HospitalEnums.cs",
               "sha": "641f099a7c6b9840e236373efcc4288c194cab3f",
               "size": 19424,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Enums/HospitalEnums.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Enums/HospitalEnums.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Exceptions/DomainExceptions.cs",
               "sha": "fa566d72229115ba0d4aef9a1b27b64c0c311c34",
               "size": 1244,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Exceptions/DomainExceptions.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Exceptions/DomainExceptions.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Domain/Farmacia.Dispensacion.Domain.csproj",
               "sha": "b760144708e78e674952c02b6553b53e44be0e5b",
               "size": 210,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Domain/Farmacia.Dispensacion.Domain.csproj"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Domain/Farmacia.Dispensacion.Domain.csproj"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/DependencyInjection.cs",
               "sha": "f783d6a62b856de708ff2a206919fa7f9ed2c9cd",
               "size": 3588,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/DependencyInjection.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/DependencyInjection.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/ExternalClients/AlmacenClient.cs",
               "sha": "ef8bbcd6971397e8efb67b1a10962543d19e4eff",
               "size": 13714,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/ExternalClients/AlmacenClient.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/ExternalClients/AlmacenClient.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/ExternalClients/ExpedienteClient.cs",
               "sha": "2bc82477230df6089ff4d4416e7564ea64e44e11",
               "size": 6607,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/ExternalClients/ExpedienteClient.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/ExternalClients/ExpedienteClient.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/ExternalClients/ModuloIntegrationOptions.cs",
               "sha": "0a0ac137c51fe22d050af643061cbe2d48094db6",
               "size": 2611,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/ExternalClients/ModuloIntegrationOptions.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/ExternalClients/ModuloIntegrationOptions.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/ExternalClients/TrabajoSocialClient.cs",
-              "sha": "b870a0fd3da748e9ff9291ad6ae31fd8db2c9654",
-              "size": 10650,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/ExternalClients/TrabajoSocialClient.cs"
+              "sha": "186dbcf510f9e6921bd2e1add2883d765326d81a",
+              "size": 11275,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/ExternalClients/TrabajoSocialClient.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/Farmacia.Dispensacion.Infrastructure.csproj",
               "sha": "6cc4ee914bf79dd6ff1736adbe8fb9dc1c9c3ac1",
               "size": 725,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/Farmacia.Dispensacion.Infrastructure.csproj"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/Farmacia.Dispensacion.Infrastructure.csproj"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/ControladosConfigurations.cs",
               "sha": "06a8bd0a303dd413a12721f4548b1e9e92f8dd10",
               "size": 3057,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/ControladosConfigurations.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/ControladosConfigurations.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/DispensacionConfigurations.cs",
               "sha": "58017577c6d9b0e93496628f0c699932e3e0beb5",
               "size": 14395,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/DispensacionConfigurations.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/DispensacionConfigurations.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/InventoryConfigurations.cs",
               "sha": "bf27da1b20ec38b341146d6fd4557be8565d2898",
               "size": 11741,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/InventoryConfigurations.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/InventoryConfigurations.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/ValidacionClinicaConfigurations.cs",
               "sha": "0695c03a63850be0147d1e549e9ba027e76e33f1",
               "size": 8746,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/ValidacionClinicaConfigurations.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/Persistence/Configurations/ValidacionClinicaConfigurations.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/Persistence/DatabaseSeeder.cs",
               "sha": "041e4a17e53cff0001fb6c68d61395f5177bacc5",
               "size": 17165,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/Persistence/DatabaseSeeder.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/Persistence/DatabaseSeeder.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/Persistence/FarmaciaDbContexts.cs",
               "sha": "fa87850c34d840a47ac4b1ad92c810dddf6fb237",
               "size": 10372,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/Persistence/FarmaciaDbContexts.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/Persistence/FarmaciaDbContexts.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/Security/JwtTokenService.cs",
               "sha": "ff0c5ad49ffb68b028f9337fef70af3315b45850",
               "size": 2247,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/Security/JwtTokenService.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/Security/JwtTokenService.cs"
             },
             {
               "path": "src/Farmacia.Dispensacion.Infrastructure/Security/ProveedorTokenSeguridad.cs",
               "sha": "36b68173fe8d2441c0d993f2499f22f1624f152d",
               "size": 3844,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Dispensacion.Infrastructure/Security/ProveedorTokenSeguridad.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Dispensacion.Infrastructure/Security/ProveedorTokenSeguridad.cs"
             },
             {
               "path": "src/Farmacia.Web/Configuracion/Opciones.cs",
-              "sha": "a4bd98e689347970c84b1587530088b4f149a6a7",
-              "size": 1845,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Configuracion/Opciones.cs"
+              "sha": "c9f3ee1d4d2878586c67936892ccde913a42f6da",
+              "size": 1810,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Configuracion/Opciones.cs"
             },
             {
               "path": "src/Farmacia.Web/Farmacia.Web.csproj",
-              "sha": "5a9eb070b1c8e6400b89e7e1b56ed027b28766f6",
-              "size": 597,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Farmacia.Web.csproj"
+              "sha": "af1950921f1b0ded60c129c8c4bfd66a8b3b9e60",
+              "size": 729,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Farmacia.Web.csproj"
             },
             {
               "path": "src/Farmacia.Web/Modelos/ModelosApi.cs",
               "sha": "9be5da27f7c7f31f607ff54d8559ad792b4a3839",
               "size": 5950,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Modelos/ModelosApi.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Modelos/ModelosApi.cs"
             },
             {
               "path": "src/Farmacia.Web/Modelos/ModelosApiAdministracion.cs",
               "sha": "9c4e85980d3228b0c55a0f4e458f87c25e3734d7",
               "size": 3965,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Modelos/ModelosApiAdministracion.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Modelos/ModelosApiAdministracion.cs"
             },
             {
               "path": "src/Farmacia.Web/Modelos/ModelosApiDispensacion.cs",
               "sha": "657c9f4f87a44f8a0d6a1a4b39a996d88a146f9e",
               "size": 4999,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Modelos/ModelosApiDispensacion.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Modelos/ModelosApiDispensacion.cs"
             },
             {
               "path": "src/Farmacia.Web/Navegacion/Menu.cs",
               "sha": "9130bc1c496d13aea1d9f96cc2b63191276902f1",
               "size": 6175,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Navegacion/Menu.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Navegacion/Menu.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Abasto/BitacoraEnvios.cshtml",
               "sha": "080adadfe4f0b8eb95e73090c182cbf9f0dc0b03",
               "size": 4841,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Abasto/BitacoraEnvios.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Abasto/BitacoraEnvios.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Abasto/BitacoraEnvios.cshtml.cs",
               "sha": "56e7b351e942c5a9cd221f81ce920a90007297d6",
               "size": 3439,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Abasto/BitacoraEnvios.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Abasto/BitacoraEnvios.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Abasto/RecepcionLotes.cshtml",
               "sha": "1c3a37b425e453a6b6b713004729605f2c93874f",
               "size": 5010,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Abasto/RecepcionLotes.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Abasto/RecepcionLotes.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Abasto/RecepcionLotes.cshtml.cs",
               "sha": "ecd7148e7afd72e155d4e421e86344ac8d3c4885",
               "size": 4693,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Abasto/RecepcionLotes.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Abasto/RecepcionLotes.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Abasto/Requerimiento.cshtml",
               "sha": "6e6179a9ed421ae82904ca0d1ad0ee9a37f5a209",
               "size": 5952,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Abasto/Requerimiento.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Abasto/Requerimiento.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Abasto/Requerimiento.cshtml.cs",
               "sha": "0a2678b1568bf5dea2d116c21751a74965b4a282",
               "size": 4810,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Abasto/Requerimiento.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Abasto/Requerimiento.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Abasto/Requerimientos.cshtml",
               "sha": "daacf2794ec9a2e57111e384de663a713b73149d",
               "size": 2988,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Abasto/Requerimientos.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Abasto/Requerimientos.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Abasto/Requerimientos.cshtml.cs",
               "sha": "4dd1a94c4b9382d0b186a0f8173baebb6c864e26",
               "size": 1838,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Abasto/Requerimientos.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Abasto/Requerimientos.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/AccesoDenegado.cshtml",
               "sha": "2938accdb24b6cd5c42d2bd53e47e2415ec23bc2",
               "size": 278,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/AccesoDenegado.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/AccesoDenegado.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Controlados/LibroControl.cshtml",
               "sha": "aee15385ca4573261b3e791b9a02d0bf5c2f6ec6",
               "size": 5642,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Controlados/LibroControl.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Controlados/LibroControl.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Controlados/LibroControl.cshtml.cs",
               "sha": "6c6da8c5029873bfe72fdb7955b2e0a6eb7548c6",
               "size": 4714,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Controlados/LibroControl.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Controlados/LibroControl.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Controlados/Resguardos.cshtml",
               "sha": "98db4a7fa9ff00125b01154400d6d1d8afbe7247",
               "size": 5065,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Controlados/Resguardos.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Controlados/Resguardos.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Controlados/Resguardos.cshtml.cs",
               "sha": "b0789b96b64f7ace945347359eea20a290f438a9",
               "size": 5674,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Controlados/Resguardos.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Controlados/Resguardos.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Dispensacion/Derechos.cshtml",
               "sha": "52e511b13bbf63dde79b277e09b7aa3c41ad57ea",
               "size": 4416,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Dispensacion/Derechos.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Dispensacion/Derechos.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Dispensacion/Derechos.cshtml.cs",
               "sha": "3b39c78144dc82e91772cdcf4bf3b3496962ce4a",
               "size": 2203,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Dispensacion/Derechos.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Dispensacion/Derechos.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Dispensacion/Resurtibles.cshtml",
               "sha": "66cdd02a458274a0a33db94c525f3e9bac0e6773",
               "size": 3232,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Dispensacion/Resurtibles.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Dispensacion/Resurtibles.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Dispensacion/Resurtibles.cshtml.cs",
               "sha": "52f3054b85a85355c4d65a2ca02b7661d7bf0760",
               "size": 2282,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Dispensacion/Resurtibles.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Dispensacion/Resurtibles.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Dispensacion/Vales.cshtml",
               "sha": "7fa001ab592c1be213586f73bb7deddd2f777fde",
               "size": 2996,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Dispensacion/Vales.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Dispensacion/Vales.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Dispensacion/Vales.cshtml.cs",
               "sha": "e98c9bbd90adf7a3b62a037e43f9ff45f37bd96e",
               "size": 2848,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Dispensacion/Vales.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Dispensacion/Vales.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Dispensacion/Ventanilla.cshtml",
               "sha": "cda37805d2f1e091cc191c0891e2bf75a9393680",
               "size": 9932,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Dispensacion/Ventanilla.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Dispensacion/Ventanilla.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Dispensacion/Ventanilla.cshtml.cs",
               "sha": "87d6144e50fed8ab429b39f441bb9972e57bdc1e",
               "size": 9213,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Dispensacion/Ventanilla.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Dispensacion/Ventanilla.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Error.cshtml",
               "sha": "fcd77d1efca85209d4767afc597e6e7a470b1f36",
               "size": 436,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Error.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Error.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Error.cshtml.cs",
               "sha": "f386adb4f5385967487cdf91910ec9532519aa71",
               "size": 571,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Error.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Error.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Farmacovigilancia/ReaccionesAdversas.cshtml",
               "sha": "8169dc9e332bf3efaff8417afd07886978918eff",
               "size": 4887,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Farmacovigilancia/ReaccionesAdversas.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Farmacovigilancia/ReaccionesAdversas.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Farmacovigilancia/ReaccionesAdversas.cshtml.cs",
               "sha": "9db1828462ae78b304079b4cd67995779fb12cd9",
               "size": 5722,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Farmacovigilancia/ReaccionesAdversas.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Farmacovigilancia/ReaccionesAdversas.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Hospitalizacion/DespachosEspecializados.cshtml",
               "sha": "f387fac63c74bf6bead6f1187acf5210feca401a",
               "size": 4624,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Hospitalizacion/DespachosEspecializados.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Hospitalizacion/DespachosEspecializados.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Hospitalizacion/DespachosEspecializados.cshtml.cs",
               "sha": "777ab4314628c97371cc39d688ec490bf5d01a70",
               "size": 5622,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Hospitalizacion/DespachosEspecializados.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Hospitalizacion/DespachosEspecializados.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Hospitalizacion/DespachosHospitalarios.cshtml",
               "sha": "50ae64e228b27dc23f69bb796559642099cf20d6",
               "size": 5810,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Hospitalizacion/DespachosHospitalarios.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Hospitalizacion/DespachosHospitalarios.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Hospitalizacion/DespachosHospitalarios.cshtml.cs",
               "sha": "08604c92dc1d90941b816f67d0d90948554859ff",
               "size": 6968,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Hospitalizacion/DespachosHospitalarios.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Hospitalizacion/DespachosHospitalarios.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Hospitalizacion/Devoluciones.cshtml",
               "sha": "fc89eeb16c549b35777e43fa78f8840b7610eb25",
               "size": 4878,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Hospitalizacion/Devoluciones.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Hospitalizacion/Devoluciones.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Hospitalizacion/Devoluciones.cshtml.cs",
               "sha": "1bde587cfd6272d007f82617eeead29fd2a9cc8a",
               "size": 4953,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Hospitalizacion/Devoluciones.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Hospitalizacion/Devoluciones.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Hospitalizacion/UrgenciasStat.cshtml",
               "sha": "53173bc67fe32a7a5612d9d24e4a3abee4333697",
               "size": 4779,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Hospitalizacion/UrgenciasStat.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Hospitalizacion/UrgenciasStat.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Hospitalizacion/UrgenciasStat.cshtml.cs",
               "sha": "24830787af6b54ead3b4b5eb44535926525866d7",
               "size": 5035,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Hospitalizacion/UrgenciasStat.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Hospitalizacion/UrgenciasStat.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Index.cshtml",
               "sha": "bf5d8b6f66f30ff162f709a8731379bd3f82b0c6",
               "size": 1096,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Index.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Index.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Index.cshtml.cs",
               "sha": "859d9b4242e2b8725e915e6be2bda43eb087effc",
               "size": 329,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Index.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Index.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/AdministrarCatalogo.cshtml",
               "sha": "a6078ded0b76514cefdf841411785849fd9fa834",
               "size": 6344,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/AdministrarCatalogo.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/AdministrarCatalogo.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/AdministrarCatalogo.cshtml.cs",
               "sha": "dd15c01bb9578ce30958c5f1ebb5e3275e54c992",
               "size": 6294,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/AdministrarCatalogo.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/AdministrarCatalogo.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/Auditorias.cshtml",
               "sha": "606ddcbb9922ade7ac233352f27f6c2ad404e705",
               "size": 4706,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/Auditorias.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/Auditorias.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/Auditorias.cshtml.cs",
               "sha": "d9f2bf62ba2ce203dcf3bf14b91fad875a21a103",
               "size": 4441,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/Auditorias.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/Auditorias.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/BajasTecnicas.cshtml",
               "sha": "0a3da1abd60397253be723beb33519db3071f123",
               "size": 4314,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/BajasTecnicas.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/BajasTecnicas.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/BajasTecnicas.cshtml.cs",
               "sha": "0fea4182f36d0025504a029a3bab1b7241499711",
               "size": 3604,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/BajasTecnicas.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/BajasTecnicas.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/BloqueoLotes.cshtml",
               "sha": "18d6b45b9cba1d5818d37e414142a352ff44b032",
               "size": 4041,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/BloqueoLotes.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/BloqueoLotes.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/BloqueoLotes.cshtml.cs",
               "sha": "2e66c6a5f077bcea9a76247f852aed38434f04f8",
               "size": 2832,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/BloqueoLotes.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/BloqueoLotes.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/CadenaFrio.cshtml",
               "sha": "b3734e439b6c63ea10fa990610929a532c93031c",
               "size": 4180,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/CadenaFrio.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/CadenaFrio.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/CadenaFrio.cshtml.cs",
               "sha": "89bcd4d8450b0f9b162ef38a201ba8efb0b0e414",
               "size": 3847,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/CadenaFrio.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/CadenaFrio.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/Caducidades.cshtml",
               "sha": "db2864475d22a15ae452d128ba67936dbc679028",
               "size": 2796,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/Caducidades.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/Caducidades.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/Caducidades.cshtml.cs",
               "sha": "fd096d94922a2c7caa9ec668104068a99b2550b4",
               "size": 1753,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/Caducidades.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/Caducidades.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/Catalogo.cshtml",
               "sha": "2d6559a68353cb67897b2e7007689d1893346243",
               "size": 4782,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/Catalogo.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/Catalogo.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/Catalogo.cshtml.cs",
               "sha": "1c9ed0878b740b6e51dcc10fc02c8fd1ec667af6",
               "size": 2250,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/Catalogo.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/Catalogo.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/CondicionesAmbientales.cshtml",
               "sha": "5e1ba09c4255e1c856f2e0f757b6832607e236ab",
               "size": 6293,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/CondicionesAmbientales.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/CondicionesAmbientales.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/CondicionesAmbientales.cshtml.cs",
               "sha": "9d89626a0e05c78eb5c518a20079e137fe496032",
               "size": 5654,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/CondicionesAmbientales.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/CondicionesAmbientales.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/Traspasos.cshtml",
               "sha": "009dff83618de634f41408095e5aed54e0e8a1f0",
               "size": 5706,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/Traspasos.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/Traspasos.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Inventario/Traspasos.cshtml.cs",
               "sha": "dc559a079d7ba6a3f391a92cffabfa6cbf11a685",
               "size": 6451,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Inventario/Traspasos.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Inventario/Traspasos.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Login.cshtml",
-              "sha": "3f069b7c12c8b68c87f6a9043ac27e18ebe2b367",
-              "size": 1447,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Login.cshtml"
+              "sha": "c6a1d8ed98d85206b9bc5e63da5eed7e86e52cb3",
+              "size": 1736,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Login.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Login.cshtml.cs",
-              "sha": "035ff3074bf026da36d6d43783688e4331d59dd7",
-              "size": 2054,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Login.cshtml.cs"
+              "sha": "7f0ebb36d4ef6c2bb50fa390f367be3647141f05",
+              "size": 3414,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Login.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/Shared/_Encabezado.cshtml",
               "sha": "93b8c66d1707f53c236d63f077e68f7f381b2ef4",
               "size": 303,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Shared/_Encabezado.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Shared/_Encabezado.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Shared/_FiltroLecturas.cshtml",
               "sha": "f90c3335d0fe33e08ec6b7d950401d9d09945b4c",
               "size": 1638,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Shared/_FiltroLecturas.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Shared/_FiltroLecturas.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Shared/_Layout.cshtml",
               "sha": "cf176f12f7657dea94287167040b838f9300d798",
               "size": 3236,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Shared/_Layout.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Shared/_Layout.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Shared/_Mensajes.cshtml",
               "sha": "cd4d700675285db7c7ca670e32e748403a40c626",
               "size": 554,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Shared/_Mensajes.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Shared/_Mensajes.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/Shared/_ValidationScriptsPartial.cshtml",
               "sha": "6a26adecdb3cc192be001a48d7cdbe8558f15075",
               "size": 181,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/Shared/_ValidationScriptsPartial.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/Shared/_ValidationScriptsPartial.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/ValidacionClinica/AjustePosologico.cshtml",
               "sha": "e82acf5a1c7c5c843c03f2b93e8548ef3c894eef",
               "size": 7710,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/ValidacionClinica/AjustePosologico.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/ValidacionClinica/AjustePosologico.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/ValidacionClinica/AjustePosologico.cshtml.cs",
               "sha": "68a40be79c8b11643a6948bb055bdb34bbdc4b31",
               "size": 4961,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/ValidacionClinica/AjustePosologico.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/ValidacionClinica/AjustePosologico.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/ValidacionClinica/Alternativas.cshtml",
               "sha": "f4bf2e09f13ae94bff6362737e4466fbe8958a3a",
               "size": 6578,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/ValidacionClinica/Alternativas.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/ValidacionClinica/Alternativas.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/ValidacionClinica/Alternativas.cshtml.cs",
               "sha": "3443d4f1891bde057c7867e40eb6bbc0f2a46cd6",
               "size": 6708,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/ValidacionClinica/Alternativas.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/ValidacionClinica/Alternativas.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/ValidacionClinica/Interacciones.cshtml",
               "sha": "47e05af2996f78c7a5ad5ff71ec6981f9eb3ab26",
               "size": 5946,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/ValidacionClinica/Interacciones.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/ValidacionClinica/Interacciones.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/ValidacionClinica/Interacciones.cshtml.cs",
               "sha": "c76231eb2de0707b951ea162f07b8a7d11a355c5",
               "size": 4139,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/ValidacionClinica/Interacciones.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/ValidacionClinica/Interacciones.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/ValidacionClinica/Prescripcion.cshtml",
               "sha": "a96827045ff0b3f2f33d66a6a12913bc892f8922",
               "size": 5308,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/ValidacionClinica/Prescripcion.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/ValidacionClinica/Prescripcion.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/ValidacionClinica/Prescripcion.cshtml.cs",
               "sha": "ef2e13a51bc225350a7ea121577ff97a8039b86d",
               "size": 3464,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/ValidacionClinica/Prescripcion.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/ValidacionClinica/Prescripcion.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/ValidacionClinica/ReglasClinicas.cshtml",
               "sha": "6ef2b66888bde90602fa99919c8e1c21e73b96b5",
               "size": 10630,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/ValidacionClinica/ReglasClinicas.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/ValidacionClinica/ReglasClinicas.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/ValidacionClinica/ReglasClinicas.cshtml.cs",
               "sha": "3211cc14020e9986e3b0c4edf1b21ac3d76da90d",
               "size": 10064,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/ValidacionClinica/ReglasClinicas.cshtml.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/ValidacionClinica/ReglasClinicas.cshtml.cs"
             },
             {
               "path": "src/Farmacia.Web/Pages/_ViewImports.cshtml",
               "sha": "d3e504b22f0d430bc532685553aab61b07f00475",
               "size": 264,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/_ViewImports.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/_ViewImports.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Pages/_ViewStart.cshtml",
               "sha": "820a2f6e02f108554a7392e866561bf791a3d360",
               "size": 29,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Pages/_ViewStart.cshtml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Pages/_ViewStart.cshtml"
             },
             {
               "path": "src/Farmacia.Web/Paginas/PaginaFarmacia.cs",
               "sha": "fafa2ccba32ab19f050428a261e1d8ad70c444c1",
               "size": 3156,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Paginas/PaginaFarmacia.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Paginas/PaginaFarmacia.cs"
             },
             {
               "path": "src/Farmacia.Web/Program.cs",
-              "sha": "047ab81a02bfc2c704d3987bc773efab358b1970",
-              "size": 3250,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Program.cs"
+              "sha": "24df5de7ce8ce4b1fb570a806cf61c426cb8dd9c",
+              "size": 2795,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Program.cs"
             },
             {
               "path": "src/Farmacia.Web/Properties/launchSettings.json",
               "sha": "9577acb4794adcfa20cfe810ef1bca0c86bbc588",
               "size": 340,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Properties/launchSettings.json"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Properties/launchSettings.json"
             },
             {
               "path": "src/Farmacia.Web/README.md",
-              "sha": "5f5264ba1ec5a644188b290ed8831e56b8c40990",
-              "size": 3026,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/README.md"
+              "sha": "5f27cc51766d50a0e9f140b6d95b1b8dfa2da82a",
+              "size": 3768,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/README.md"
             },
             {
               "path": "src/Farmacia.Web/Seguridad/AutenticacionService.cs",
-              "sha": "bb430e8cbccbc4f27330dfbf4234bc82ac6a013e",
-              "size": 5191,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Seguridad/AutenticacionService.cs"
+              "sha": "93008d08f050ebb02ef224cf682fa2ab92239b9c",
+              "size": 5271,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Seguridad/AutenticacionService.cs"
             },
             {
               "path": "src/Farmacia.Web/Seguridad/HashContrasena.cs",
               "sha": "9ce823728292c96097511c20bc903c0b50285715",
               "size": 1625,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Seguridad/HashContrasena.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Seguridad/HashContrasena.cs"
             },
             {
               "path": "src/Farmacia.Web/Seguridad/RolesWeb.cs",
               "sha": "0bde95c7c85b22e42307920358e66f509fa060f4",
               "size": 3118,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Seguridad/RolesWeb.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Seguridad/RolesWeb.cs"
+            },
+            {
+              "path": "src/Farmacia.Web/Seguridad/SsoAuthentication.cs",
+              "sha": "9310e5fbb0d2e030bcaa8c904ee584c487e968b0",
+              "size": 10917,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Seguridad/SsoAuthentication.cs"
             },
             {
               "path": "src/Farmacia.Web/Servicios/CatalogoService.cs",
               "sha": "61c88275f7ffd1a510a62c61319b475b44634800",
               "size": 3315,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Servicios/CatalogoService.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Servicios/CatalogoService.cs"
             },
             {
               "path": "src/Farmacia.Web/Servicios/FarmaciaApiClient.cs",
               "sha": "60646c44e902b38dbcea49e7f57dfbebeb6d0ada",
               "size": 7429,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Servicios/FarmaciaApiClient.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Servicios/FarmaciaApiClient.cs"
             },
             {
               "path": "src/Farmacia.Web/Servicios/Formato.cs",
               "sha": "78da93b8d0d93b852029847e2a6a0343988c56af",
               "size": 4429,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/Servicios/Formato.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/Servicios/Formato.cs"
             },
             {
               "path": "src/Farmacia.Web/appsettings.Development.json",
               "sha": "8d8cd0912eda4adca614f1af5fe641ea60175fd4",
               "size": 1478,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/appsettings.Development.json"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/appsettings.Development.json"
             },
             {
               "path": "src/Farmacia.Web/appsettings.json",
-              "sha": "c7e7cf6b80954b9d7514c61898f54d17c135f850",
-              "size": 460,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/appsettings.json"
+              "sha": "06b1ae38d1f7a68888904c99c7dfa2c57f487892",
+              "size": 692,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/appsettings.json"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/css/site.css",
               "sha": "d52ffb695b3e5a1ca106da49a3de6ee9e30ebfb9",
               "size": 1100,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/css/site.css"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/css/site.css"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/favicon.ico",
               "sha": "63e859b476eff5055e0e557aaa151ca8223fbeef",
               "size": 5430,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/favicon.ico"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/favicon.ico"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/js/site.js",
               "sha": "508fa79e5ebd34448b3822980a01539be80f1cbf",
               "size": 51,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/js/site.js"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/js/site.js"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/lib/bootstrap/LICENSE",
               "sha": "1f4dd661e0639190d92e2262a1ea3e2972465625",
               "size": 1153,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/lib/bootstrap/LICENSE"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/lib/bootstrap/LICENSE"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
               "sha": "39934146ffdc3af1e17b83657576b2d21f3cbecd",
               "size": 232803,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
               "sha": "04e9185bd638bb11ef576be7b8439f2a7bdcb05e",
               "size": 80721,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
               "sha": "fa3121dfaf73735faa1de75487de977993c40d0b",
               "size": 1139,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js",
               "sha": "d8d803c65e634d47d44b59d113b78f5bc12d29ff",
               "size": 5824,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/lib/jquery-validation/LICENSE.md",
               "sha": "bd38e93368c9fff94069925466358ede9efb3111",
               "size": 1117,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/lib/jquery-validation/LICENSE.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/lib/jquery-validation/LICENSE.md"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
               "sha": "14340cc9c9aa096b33729417ccff0fca36264a05",
               "size": 25308,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/lib/jquery/LICENSE.txt",
               "sha": "c8e2c3cc27ea1e44fc57e8aacd457cb4422dc97f",
               "size": 1117,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/lib/jquery/LICENSE.txt"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/lib/jquery/LICENSE.txt"
             },
             {
               "path": "src/Farmacia.Web/wwwroot/lib/jquery/dist/jquery.min.js",
               "sha": "7f37b5d99122b4928505d1e0ac5ca7279edd56ed",
               "size": 87533,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/src/Farmacia.Web/wwwroot/lib/jquery/dist/jquery.min.js"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/src/Farmacia.Web/wwwroot/lib/jquery/dist/jquery.min.js"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/AjustePosologicoTests.cs",
               "sha": "96f547ee49ffdffdb8a5bf0924f7fb1b3265174d",
               "size": 23411,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/AjustePosologicoTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/AjustePosologicoTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/AlmacenCadenaFrioRecepcionTests.cs",
               "sha": "103b573f81eeeed597473ac81ed784107e0fa400",
               "size": 31062,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/AlmacenCadenaFrioRecepcionTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/AlmacenCadenaFrioRecepcionTests.cs"
+            },
+            {
+              "path": "tests/Farmacia.Dispensacion.UnitTests/AlmacenIntegracionSeguridadTests.cs",
+              "sha": "d49f405ba0329f1f10bdc82e159960584f81eae5",
+              "size": 4409,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/AlmacenIntegracionSeguridadTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/ApiContratoTests.cs",
               "sha": "71a6da84200df218e46ca03f1e8498cc0bfa2632",
               "size": 18687,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/ApiContratoTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/ApiContratoTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/AutenticacionSeguridadTests.cs",
               "sha": "c1cc81abb98c87d9257683ebcb8150aab28987a8",
               "size": 4767,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/AutenticacionSeguridadTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/AutenticacionSeguridadTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/Bloque2CqrsTests.cs",
               "sha": "a23228ce087288e1425248debaf168559c7d9fb3",
               "size": 20312,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/Bloque2CqrsTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/Bloque2CqrsTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/CasosAsignadosTests.cs",
               "sha": "ce836b8693eea8d247cd2500001b0add519d99d3",
               "size": 14705,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/CasosAsignadosTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/CasosAsignadosTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/ClavesNaturalesTests.cs",
               "sha": "e21767c9291aa5ba3acc2175db4f896a47787680",
               "size": 8325,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/ClavesNaturalesTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/ClavesNaturalesTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/CondicionesAmbientalesTests.cs",
               "sha": "644c8273104d3f30f80bc8c408a4f7c520df7318",
               "size": 15608,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/CondicionesAmbientalesTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/CondicionesAmbientalesTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/DispensacionCqrsTests.cs",
               "sha": "6fef72a02adf103fed2228ece0e886f128928bb6",
               "size": 9052,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/DispensacionCqrsTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/DispensacionCqrsTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/Farmacia.Dispensacion.UnitTests.csproj",
               "sha": "c1ffedc9ca43c6c7ee4957c6631341fb048798f2",
               "size": 1280,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/Farmacia.Dispensacion.UnitTests.csproj"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/Farmacia.Dispensacion.UnitTests.csproj"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/InteraccionesDuplicidadesTests.cs",
               "sha": "9fa887430edadc31b5f985d44ee297ddafb1ba27",
               "size": 9823,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/InteraccionesDuplicidadesTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/InteraccionesDuplicidadesTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/InventarioControladosTests.cs",
               "sha": "b2b3d91e547d7aaeebe27707d6e9e8247ce1484c",
               "size": 26554,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/InventarioControladosTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/InventarioControladosTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/ReaccionesAdversasTests.cs",
               "sha": "0f2b4db2437b7963cb520da10973c02ab3e97948",
               "size": 16561,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/ReaccionesAdversasTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/ReaccionesAdversasTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/RequerimientosTests.cs",
               "sha": "52832452c36eff44275317a7999088f7204049ce",
               "size": 20606,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/RequerimientosTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/RequerimientosTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/SeguridadFalsa.cs",
               "sha": "c34096dc4e316d438bd87adba6bbc0d89a80ab53",
               "size": 3266,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/SeguridadFalsa.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/SeguridadFalsa.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/TokenServicioSeguridadTests.cs",
               "sha": "34d6638dc00336188f6c6b90075682a6ad94584e",
               "size": 5311,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/TokenServicioSeguridadTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/TokenServicioSeguridadTests.cs"
+            },
+            {
+              "path": "tests/Farmacia.Dispensacion.UnitTests/TrabajoSocialTokenSeguridadTests.cs",
+              "sha": "4b4c3f091839ee68e2fa82d81fc004d3475f11ae",
+              "size": 4912,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/TrabajoSocialTokenSeguridadTests.cs"
             },
             {
               "path": "tests/Farmacia.Dispensacion.UnitTests/ValidacionPrescripcionTests.cs",
               "sha": "ea35db25ee89a86db0908c63ea003c2c79e19efc",
               "size": 13913,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Dispensacion.UnitTests/ValidacionPrescripcionTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Dispensacion.UnitTests/ValidacionPrescripcionTests.cs"
             },
             {
               "path": "tests/Farmacia.Web.Tests/AutenticacionTests.cs",
               "sha": "7881a0f51b16a60bb744e32058eb6acfdabaad16",
               "size": 3801,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Web.Tests/AutenticacionTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Web.Tests/AutenticacionTests.cs"
             },
             {
               "path": "tests/Farmacia.Web.Tests/Farmacia.Web.Tests.csproj",
               "sha": "b5e58a2684099cfc005e84fe312763c1b4dba287",
               "size": 805,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Web.Tests/Farmacia.Web.Tests.csproj"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Web.Tests/Farmacia.Web.Tests.csproj"
             },
             {
               "path": "tests/Farmacia.Web.Tests/Infraestructura/ApiFalsa.cs",
               "sha": "6d2672e15d75ce9cbe72674837100420a6ad0c49",
               "size": 2809,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Web.Tests/Infraestructura/ApiFalsa.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Web.Tests/Infraestructura/ApiFalsa.cs"
             },
             {
               "path": "tests/Farmacia.Web.Tests/Infraestructura/FabricaWeb.cs",
-              "sha": "10e3ecb30694687e96e4a7755e73bcd4408c6ca4",
-              "size": 2993,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Web.Tests/Infraestructura/FabricaWeb.cs"
+              "sha": "23bde66a0bd75f874bd5517bd6ff5e771ac0f167",
+              "size": 3379,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Web.Tests/Infraestructura/FabricaWeb.cs"
             },
             {
               "path": "tests/Farmacia.Web.Tests/PantallasAdministracionTests.cs",
               "sha": "31f2f0a0b19725b4e5efa7794d04e0ef116c0e8c",
               "size": 10291,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Web.Tests/PantallasAdministracionTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Web.Tests/PantallasAdministracionTests.cs"
             },
             {
               "path": "tests/Farmacia.Web.Tests/PantallasDispensacionTests.cs",
               "sha": "162938c9fb6bcc31872fa97255eaf87f709a1484",
               "size": 23469,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Web.Tests/PantallasDispensacionTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Web.Tests/PantallasDispensacionTests.cs"
             },
             {
               "path": "tests/Farmacia.Web.Tests/PantallasTests.cs",
               "sha": "b1d0196d19f1c87e629922a7e358899c90da26cd",
               "size": 9130,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Web.Tests/PantallasTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Web.Tests/PantallasTests.cs"
             },
             {
               "path": "tests/Farmacia.Web.Tests/ServiciosTests.cs",
               "sha": "09a29691bb8f00fe910f8f066afc0356a5487bdf",
               "size": 2984,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/00309badee0491f9cdd5558b6a01a4ffb2529d4f/tests/Farmacia.Web.Tests/ServiciosTests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Web.Tests/ServiciosTests.cs"
+            },
+            {
+              "path": "tests/Farmacia.Web.Tests/SsoAuthenticationTests.cs",
+              "sha": "74d41c90630cfcacc71588af27038970323978fd",
+              "size": 2914,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab/tests/Farmacia.Web.Tests/SsoAuthenticationTests.cs"
             }
           ],
-          "changes": null,
-          "lastChangeDetectedAt": "2026-12-11T08:26:48.638Z",
+          "changes": {
+            "added": [
+              "docs/integracion.md",
+              "farmacia-integracion.env.example",
+              "src/Farmacia.Web/Seguridad/SsoAuthentication.cs",
+              "tests/Farmacia.Dispensacion.UnitTests/AlmacenIntegracionSeguridadTests.cs",
+              "tests/Farmacia.Dispensacion.UnitTests/TrabajoSocialTokenSeguridadTests.cs",
+              "tests/Farmacia.Web.Tests/SsoAuthenticationTests.cs"
+            ],
+            "modified": [
+              ".gitignore",
+              "README.md",
+              "src/Farmacia.Dispensacion.Infrastructure/ExternalClients/TrabajoSocialClient.cs",
+              "src/Farmacia.Web/Configuracion/Opciones.cs",
+              "src/Farmacia.Web/Farmacia.Web.csproj",
+              "src/Farmacia.Web/Pages/Login.cshtml",
+              "src/Farmacia.Web/Pages/Login.cshtml.cs",
+              "src/Farmacia.Web/Program.cs",
+              "src/Farmacia.Web/README.md",
+              "src/Farmacia.Web/Seguridad/AutenticacionService.cs",
+              "src/Farmacia.Web/appsettings.json",
+              "tests/Farmacia.Web.Tests/Infraestructura/FabricaWeb.cs"
+            ],
+            "deleted": []
+          },
+          "lastChangeDetectedAt": "2026-12-11T08:34:10.561Z",
           "ci": {
             "status": "observado",
             "runs": [
               {
-                "id": 48731564787,
-                "name": "CI .NET",
-                "branch": "feature/bolstalex",
-                "sha": "00309badee0491f9cdd5558b6a01a4ffb2529d4f",
-                "status": "completed",
-                "conclusion": "success",
-                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48731564787",
-                "updatedAt": "2026-12-11T06:52:27Z"
-              },
-              {
-                "id": 48724989412,
-                "name": "Seguimiento de CDU",
-                "branch": "develop",
-                "sha": "00309badee0491f9cdd5558b6a01a4ffb2529d4f",
-                "status": "completed",
-                "conclusion": "success",
-                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48724989412",
-                "updatedAt": "2026-12-11T06:01:05Z"
-              },
-              {
-                "id": 48724655812,
-                "name": "Seguimiento de CDU",
-                "branch": "develop",
-                "sha": "00309badee0491f9cdd5558b6a01a4ffb2529d4f",
-                "status": "completed",
-                "conclusion": "success",
-                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48724655812",
-                "updatedAt": "2026-12-11T05:58:30Z"
-              },
-              {
-                "id": 48724655382,
-                "name": "CI .NET",
-                "branch": "develop",
-                "sha": "00309badee0491f9cdd5558b6a01a4ffb2529d4f",
-                "status": "completed",
-                "conclusion": "success",
-                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48724655382",
-                "updatedAt": "2026-12-11T05:59:23Z"
-              },
-              {
-                "id": 48724655344,
-                "name": "Validar flujo de ramas",
-                "branch": "develop",
-                "sha": "00309badee0491f9cdd5558b6a01a4ffb2529d4f",
-                "status": "completed",
-                "conclusion": "success",
-                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48724655344",
-                "updatedAt": "2026-12-11T05:58:24Z"
-              },
-              {
-                "id": 48724377454,
+                "id": 48745915868,
                 "name": "Artefacto de despliegue",
                 "branch": "develop",
-                "sha": "00309badee0491f9cdd5558b6a01a4ffb2529d4f",
-                "status": "completed",
-                "conclusion": "success",
-                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48724377454",
-                "updatedAt": "2026-12-11T05:57:03Z"
+                "sha": "07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab",
+                "status": "in_progress",
+                "conclusion": null,
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745915868",
+                "updatedAt": "2026-12-11T08:33:40Z"
               },
               {
-                "id": 48724377435,
+                "id": 48745915833,
                 "name": "CI .NET",
                 "branch": "develop",
-                "sha": "00309badee0491f9cdd5558b6a01a4ffb2529d4f",
-                "status": "completed",
-                "conclusion": "success",
-                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48724377435",
-                "updatedAt": "2026-12-11T05:57:15Z"
+                "sha": "07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab",
+                "status": "in_progress",
+                "conclusion": null,
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745915833",
+                "updatedAt": "2026-12-11T08:33:47Z"
               }
             ]
           }
@@ -34120,16 +34140,6 @@
                 "conclusion": "success",
                 "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48719811773",
                 "updatedAt": "2026-12-11T05:20:21Z"
-              },
-              {
-                "id": 48719811690,
-                "name": "CI .NET",
-                "branch": "main",
-                "sha": "64b7852b36d50d3a759db0cf5a9f10414aa8ba00",
-                "status": "completed",
-                "conclusion": "success",
-                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48719811690",
-                "updatedAt": "2026-12-11T05:20:40Z"
               }
             ]
           }
@@ -35920,6 +35930,36 @@
           "ci": {
             "status": "observado",
             "runs": [
+              {
+                "id": 48745533313,
+                "name": "Seguimiento de CDU",
+                "branch": "staging",
+                "sha": "1162ed0131d57d22ab4895c27a9ba9ab42e1a58c",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745533313",
+                "updatedAt": "2026-12-11T08:31:13Z"
+              },
+              {
+                "id": 48745533246,
+                "name": "CI .NET",
+                "branch": "staging",
+                "sha": "1162ed0131d57d22ab4895c27a9ba9ab42e1a58c",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745533246",
+                "updatedAt": "2026-12-11T08:32:06Z"
+              },
+              {
+                "id": 48745533199,
+                "name": "Validar flujo de ramas",
+                "branch": "staging",
+                "sha": "1162ed0131d57d22ab4895c27a9ba9ab42e1a58c",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745533199",
+                "updatedAt": "2026-12-11T08:31:10Z"
+              },
               {
                 "id": 48724988398,
                 "name": "Artefacto de despliegue",
@@ -38274,14 +38314,26 @@
       ],
       "pulls": [
         {
-          "number": 66,
-          "title": "Integra SSO de Seguridad y token para Trabajo Social",
+          "number": 67,
+          "title": "Promoción de staging a main",
           "state": "open",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/66",
-          "updatedAt": "2026-12-11T08:09:02Z",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/67",
+          "updatedAt": "2026-12-11T08:31:01Z",
           "labels": [],
           "assignees": [],
           "mergedAt": null,
+          "headSha": "1162ed0131d57d22ab4895c27a9ba9ab42e1a58c",
+          "base": "main"
+        },
+        {
+          "number": 66,
+          "title": "Integra SSO de Seguridad y token para Trabajo Social",
+          "state": "closed",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/66",
+          "updatedAt": "2026-12-11T08:33:33Z",
+          "labels": [],
+          "assignees": [],
+          "mergedAt": "2026-12-11T08:33:33Z",
           "headSha": "d001e7d372368b699efaddfff11f8ecbfaadb57a",
           "base": "develop"
         },
@@ -38636,6 +38688,66 @@
       ],
       "recentRuns": [
         {
+          "id": 48745916490,
+          "name": "Seguimiento de CDU",
+          "branch": "chore/angelornelas16-integracion-seguridad",
+          "sha": "d001e7d372368b699efaddfff11f8ecbfaadb57a",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745916490",
+          "updatedAt": "2026-12-11T08:33:44Z"
+        },
+        {
+          "id": 48745915868,
+          "name": "Artefacto de despliegue",
+          "branch": "develop",
+          "sha": "07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab",
+          "status": "in_progress",
+          "conclusion": null,
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745915868",
+          "updatedAt": "2026-12-11T08:33:40Z"
+        },
+        {
+          "id": 48745915833,
+          "name": "CI .NET",
+          "branch": "develop",
+          "sha": "07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab",
+          "status": "in_progress",
+          "conclusion": null,
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745915833",
+          "updatedAt": "2026-12-11T08:33:47Z"
+        },
+        {
+          "id": 48745533313,
+          "name": "Seguimiento de CDU",
+          "branch": "staging",
+          "sha": "1162ed0131d57d22ab4895c27a9ba9ab42e1a58c",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745533313",
+          "updatedAt": "2026-12-11T08:31:13Z"
+        },
+        {
+          "id": 48745533246,
+          "name": "CI .NET",
+          "branch": "staging",
+          "sha": "1162ed0131d57d22ab4895c27a9ba9ab42e1a58c",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745533246",
+          "updatedAt": "2026-12-11T08:32:06Z"
+        },
+        {
+          "id": 48745533199,
+          "name": "Validar flujo de ramas",
+          "branch": "staging",
+          "sha": "1162ed0131d57d22ab4895c27a9ba9ab42e1a58c",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48745533199",
+          "updatedAt": "2026-12-11T08:31:10Z"
+        },
+        {
           "id": 48742274123,
           "name": "Validar flujo de ramas",
           "branch": "chore/angelornelas16-integracion-seguridad",
@@ -38874,66 +38986,6 @@
           "conclusion": "success",
           "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48719811773",
           "updatedAt": "2026-12-11T05:20:21Z"
-        },
-        {
-          "id": 48719811690,
-          "name": "CI .NET",
-          "branch": "main",
-          "sha": "64b7852b36d50d3a759db0cf5a9f10414aa8ba00",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48719811690",
-          "updatedAt": "2026-12-11T05:20:40Z"
-        },
-        {
-          "id": 48719579706,
-          "name": "Validar flujo de ramas",
-          "branch": "staging",
-          "sha": "041c1a036b11e8bcc714537cba508cc952e52298",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48719579706",
-          "updatedAt": "2026-12-11T05:17:45Z"
-        },
-        {
-          "id": 48719579702,
-          "name": "Seguimiento de CDU",
-          "branch": "staging",
-          "sha": "041c1a036b11e8bcc714537cba508cc952e52298",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48719579702",
-          "updatedAt": "2026-12-11T05:17:47Z"
-        },
-        {
-          "id": 48719579648,
-          "name": "CI .NET",
-          "branch": "staging",
-          "sha": "041c1a036b11e8bcc714537cba508cc952e52298",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48719579648",
-          "updatedAt": "2026-12-11T05:18:59Z"
-        },
-        {
-          "id": 48719482376,
-          "name": "CI .NET",
-          "branch": "staging",
-          "sha": "041c1a036b11e8bcc714537cba508cc952e52298",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48719482376",
-          "updatedAt": "2026-12-11T05:18:07Z"
-        },
-        {
-          "id": 48719482289,
-          "name": "Artefacto de despliegue",
-          "branch": "staging",
-          "sha": "041c1a036b11e8bcc714537cba508cc952e52298",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/actions/runs/48719482289",
-          "updatedAt": "2026-12-11T05:17:48Z"
         }
       ],
       "components": {
@@ -38960,8 +39012,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-11T08:26:48.638Z",
-      "lastAttemptAt": "2026-12-11T08:26:48.638Z",
+      "indexedAt": "2026-12-11T08:34:10.561Z",
+      "lastAttemptAt": "2026-12-11T08:34:10.561Z",
       "branches": [
         {
           "name": "develop",
@@ -39857,8 +39909,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-11T08:26:48.638Z",
-      "lastAttemptAt": "2026-12-11T08:26:48.638Z",
+      "indexedAt": "2026-12-11T08:34:10.561Z",
+      "lastAttemptAt": "2026-12-11T08:34:10.561Z",
       "branches": [
         {
           "name": "develop",
@@ -52241,8 +52293,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-11T08:26:48.638Z",
-      "lastAttemptAt": "2026-12-11T08:26:48.638Z",
+      "indexedAt": "2026-12-11T08:34:10.561Z",
+      "lastAttemptAt": "2026-12-11T08:34:10.561Z",
       "branches": [
         {
           "name": "develop",
@@ -58065,8 +58117,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-11T08:26:48.638Z",
-      "lastAttemptAt": "2026-12-11T08:26:48.638Z",
+      "indexedAt": "2026-12-11T08:34:10.561Z",
+      "lastAttemptAt": "2026-12-11T08:34:10.561Z",
       "branches": [
         {
           "name": "develop",
@@ -69682,8 +69734,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-11T08:26:48.638Z",
-      "lastAttemptAt": "2026-12-11T08:26:48.638Z",
+      "indexedAt": "2026-12-11T08:34:10.561Z",
+      "lastAttemptAt": "2026-12-11T08:34:10.561Z",
       "branches": [
         {
           "name": "develop",
@@ -73795,16 +73847,16 @@
         "priority": "P0",
         "title": "Activar sincronización de 10 minutos y revisar primera ejecución",
         "owner": null,
-        "status": "pendiente",
-        "reason": "Requiere subir el workflow y permitir Actions; el horario puede retrasarse."
+        "status": "resuelto",
+        "reason": "Primera ejecución 48744880270 completada: diez fuentes con estado ok. Cron cada diez minutos configurado; GitHub puede retrasarlo."
       },
       {
         "id": "SP-004",
         "priority": "P1",
         "title": "Activar GitHub Pages para el tablero de lectura",
         "owner": null,
-        "status": "pendiente",
-        "reason": "La aplicación estática queda preparada; el despliegue requiere configuración de la repo."
+        "status": "resuelto",
+        "reason": "Pages configurado con GitHub Actions. Despliegue 48745000379 completado y tablero verificado en https://zs-nexus.github.io/Hospital-Index/."
       },
       {
         "id": "SP-005",
@@ -73849,7 +73901,7 @@
       {
         "id": "SEG-005",
         "priority": "P1",
-        "title": "Precisar los 21 casos de uso con criterios de aceptación",
+        "title": "Precisar los 32 requisitos actuales con criterios de aceptación",
         "owner": null,
         "status": "propuesto",
         "reason": "El Google Doc actual contiene 32 entradas, dos CU6 y ningún CU24; se conservan 21 casos del PDF como referencia histórica."
@@ -73873,7 +73925,7 @@
       {
         "id": "SEG-007",
         "priority": "P0",
-        "title": "Resolver catálogo de 34 roles frente a 38 entradas del documento",
+        "title": "Consolidar catálogo de roles con el contrato actual",
         "owner": null,
         "status": "actualizado_por_contrato",
         "reason": "Se toma como referencia el contrato v1.3 publicado: 40 roles en 11 módulos. No se realizaron altas de roles."

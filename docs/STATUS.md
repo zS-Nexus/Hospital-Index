@@ -1,21 +1,21 @@
 # Estado observado de SILERIO
 
-Generado: 2026-12-11T08:26:48.638Z. Cada repo conserva su fecha de consulta.
+Generado: 2026-12-11T08:34:10.561Z. Cada repo conserva su fecha de consulta.
 
 ## Repositorios
 
 | Módulo | Consulta | Estado | Ramas |
 | --- | --- | --- | --- |
-| Seguridad informática | 2026-12-11T08:26:48.638Z | ok | features/develop: 69fd1b2; features/staging: dab695d; main: dab695d |
-| Almacén | 2026-12-11T08:26:48.638Z | ok | develop: 63ba6f3; feature/recepcion-inventario-fisico: 63ba6f3; features/base-datos-almacen: bf64c33; features/estructura-almacen: 285673a; features/solicitudes-surtimiento-farmacia: 38be6f3; integration/recepcion-surtimiento-v2: 4178ee6; main: 8b7ed52; reabasto-auditoria-y-capacidad: e5319a0; stagging: 8b7ed52; workflows: fa70962 |
-| Consulta externa | 2026-12-11T08:26:48.638Z | ok | develop: 56e4f08; main: 5896946; staging: 56e4f08 |
-| Expediente clínico | 2026-12-11T08:26:48.638Z | ok | develop: 0b3c2f7; features/expediente-clinico: 9c61260; features/workflows: d24b718; main: dafc102; staging: 0b3c2f7 |
-| Farmacia | 2026-12-11T08:26:48.638Z | ok | chore/angelornelas16-integracion-seguridad: d001e7d; develop: 00309ba; docs/integracion-expediente: 1f2c8e5; docs/readme: ee7057e; feature/angelornelas16: 77a7cf2; feature/bolstalex: 00309ba; feature/22041153ems: 667e2d3; fix/integracion-modulos: 2dea87e; main: 64b7852; staging: 1162ed0; workflows: 667e2d3 |
-| Imagenología | 2026-12-11T08:26:48.638Z | ok | develop: 866252a; features/workflows: fd9f87d; main: 55c6469; staging: 55c6469 |
-| Piso hospitalario | 2026-12-11T08:26:48.638Z | ok | develop: 140d1bf; feature/agenda-medico: d407134; feature/atencion-clinica: a40b78c; feature/base-de-datos: cd90e14; feature/clave-origen-quirofano: ac0179f; feature/endpoints-ph: fa02dba; feature/estructura-base: dffc906; feature/formato-almacen: 06a665e; feature/formato-farmacia: f5e1a64; feature/interfaz-angular: c8772c9; feature/pedidos-modulos: 24991f9; feature/pedidos-todos-modulos: 015820a; feature/pruebas: 857783a; feature/recepcion-sangre: 9e27a3c; main: a653be9; staging: a653be9; workflows: 64a2eb4 |
-| Quirófano | 2026-12-11T08:26:48.638Z | ok | develop: 7534793; features/workflows: c6ec487; main: 15a0a11; staging: 15a0a11 |
-| Trabajo social | 2026-12-11T08:26:48.638Z | ok | develop: 4e6c1ff; feature/api-base: 681670c; feature/atencion-egreso: 0c34469; feature/base-datos: fdba1ff; feature/frontend-trabajo-social: 0f262d2; feature/integracion-piso-seguridad: b1b016f; feature/recursos-humanos-integracion: 13804ba; main: 05c8035; stagging: 05c8035; workflows: 46b56c3 |
-| Urgencias | 2026-12-11T08:26:48.638Z | ok | develop: ee878b5; features/workflows: 8b24c00; main: 8b24c00; staging: 8b24c00; workflows: 8b24c00 |
+| Seguridad informática | 2026-12-11T08:34:10.561Z | ok | features/develop: 69fd1b2; features/staging: dab695d; main: dab695d |
+| Almacén | 2026-12-11T08:34:10.561Z | ok | develop: 63ba6f3; feature/recepcion-inventario-fisico: 63ba6f3; features/base-datos-almacen: bf64c33; features/estructura-almacen: 285673a; features/solicitudes-surtimiento-farmacia: 38be6f3; integration/recepcion-surtimiento-v2: 4178ee6; main: 8b7ed52; reabasto-auditoria-y-capacidad: e5319a0; stagging: 8b7ed52; workflows: fa70962 |
+| Consulta externa | 2026-12-11T08:34:10.561Z | ok | develop: 56e4f08; main: 5896946; staging: 56e4f08 |
+| Expediente clínico | 2026-12-11T08:34:10.561Z | ok | develop: 0b3c2f7; features/expediente-clinico: 9c61260; features/workflows: d24b718; main: dafc102; staging: 0b3c2f7 |
+| Farmacia | 2026-12-11T08:34:10.561Z | ok | chore/angelornelas16-integracion-seguridad: d001e7d; develop: 07b3809; docs/integracion-expediente: 1f2c8e5; docs/readme: ee7057e; feature/angelornelas16: 77a7cf2; feature/bolstalex: 00309ba; feature/22041153ems: 667e2d3; fix/integracion-modulos: 2dea87e; main: 64b7852; staging: 1162ed0; workflows: 667e2d3 |
+| Imagenología | 2026-12-11T08:34:10.561Z | ok | develop: 866252a; features/workflows: fd9f87d; main: 55c6469; staging: 55c6469 |
+| Piso hospitalario | 2026-12-11T08:34:10.561Z | ok | develop: 140d1bf; feature/agenda-medico: d407134; feature/atencion-clinica: a40b78c; feature/base-de-datos: cd90e14; feature/clave-origen-quirofano: ac0179f; feature/endpoints-ph: fa02dba; feature/estructura-base: dffc906; feature/formato-almacen: 06a665e; feature/formato-farmacia: f5e1a64; feature/interfaz-angular: c8772c9; feature/pedidos-modulos: 24991f9; feature/pedidos-todos-modulos: 015820a; feature/pruebas: 857783a; feature/recepcion-sangre: 9e27a3c; main: a653be9; staging: a653be9; workflows: 64a2eb4 |
+| Quirófano | 2026-12-11T08:34:10.561Z | ok | develop: 7534793; features/workflows: c6ec487; main: 15a0a11; staging: 15a0a11 |
+| Trabajo social | 2026-12-11T08:34:10.561Z | ok | develop: 4e6c1ff; feature/api-base: 681670c; feature/atencion-egreso: 0c34469; feature/base-datos: fdba1ff; feature/frontend-trabajo-social: 0f262d2; feature/integracion-piso-seguridad: b1b016f; feature/recursos-humanos-integracion: 13804ba; main: 05c8035; stagging: 05c8035; workflows: 46b56c3 |
+| Urgencias | 2026-12-11T08:34:10.561Z | ok | develop: ee878b5; features/workflows: 8b24c00; main: 8b24c00; staging: 8b24c00; workflows: 8b24c00 |
 
 Repos registradas: 10/10 equipos esperados. No se infiere el avance de equipos no registrados.
 
@@ -58,17 +58,17 @@ Repos registradas: 10/10 equipos esperados. No se infiere el avance de equipos n
 
 - SP-001 [P0; resuelto] Habilitar escritura en Hospital-Index y publicar la base probada. Responsable: por asignar. Se confirmó push=true con la conexión zS-Nexus. Solo Hospital-Index admite escritura; fuentes ITD de solo lectura.
 - SP-002 [P0; parcial] Confirmar responsables y localizar la repo de Banco de Sangre. Responsable: por asignar. Diez repos públicas registradas; responsables por confirmar. El contrato enumera once módulos.
-- SP-003 [P0; pendiente] Activar sincronización de 10 minutos y revisar primera ejecución. Responsable: por asignar. Requiere subir el workflow y permitir Actions; el horario puede retrasarse.
-- SP-004 [P1; pendiente] Activar GitHub Pages para el tablero de lectura. Responsable: por asignar. La aplicación estática queda preparada; el despliegue requiere configuración de la repo.
+- SP-003 [P0; resuelto] Activar sincronización de 10 minutos y revisar primera ejecución. Responsable: por asignar. Primera ejecución 48744880270 completada: diez fuentes con estado ok. Cron cada diez minutos configurado; GitHub puede retrasarlo.
+- SP-004 [P1; resuelto] Activar GitHub Pages para el tablero de lectura. Responsable: por asignar. Pages configurado con GitHub Actions. Despliegue 48745000379 completado y tablero verificado en https://zs-nexus.github.io/Hospital-Index/.
 - SP-005 [P0; resuelto] Leer el Google Doc y extraer los dos ZIP. Responsable: por asignar. Se leyeron el documento exportado y los dos ZIP. Se excluyeron datos personales de las conversaciones.
 - SEG-001 [P0; propuesto] Acordar contrato de identidad, sesión y errores con todos los equipos. Responsable: por asignar. Definir emisor, audiencia, claves, roles, departamentos, renovación, revocación y códigos de respuesta.
 - SEG-002 [P0; propuesto] Acordar matriz de roles, permisos y recursos por módulo. Responsable: por asignar. Cada equipo confirma sus recursos y acciones; seguridad consolida las reglas.
 - SEG-003 [P0; revisado] Investigar CI fallido y ejecutar pruebas sobre el commit actual. Responsable: por asignar. Hay versiones nuevas posteriores a 640758d; el indexador consulta CI por SHA sin heredar resultados de commits anteriores.
 - SEG-004 [P1; propuesto] Definir contrato de eventos de auditoría y tratamiento de fallos. Responsable: por asignar. Acordar campos mínimos y cómo evitar que auditoría interrumpa módulos clínicos; nunca almacenar tokens o datos de pacientes en Spider.
-- SEG-005 [P1; propuesto] Precisar los 21 casos de uso con criterios de aceptación. Responsable: por asignar. El Google Doc actual contiene 32 entradas, dos CU6 y ningún CU24; se conservan 21 casos del PDF como referencia histórica.
+- SEG-005 [P1; propuesto] Precisar los 32 requisitos actuales con criterios de aceptación. Responsable: por asignar. El Google Doc actual contiene 32 entradas, dos CU6 y ningún CU24; se conservan 21 casos del PDF como referencia histórica.
 - SEG-006 [P1; propuesto] Crear plan de pruebas de seguridad en entorno autorizado. Responsable: por asignar. SQL injection, XSS, CSRF, permisos, expiración de sesión y límites de peticiones; no ejecutar carga ni ataques desde Spider.
 - SP-006 [P2; propuesto] Añadir API autenticada o MCP para consultas desde chats. Responsable: por asignar. La V0.1 ofrece JSON y contexto copiable. No incluye un servidor MCP ni chat IA integrado.
-- SEG-007 [P0; actualizado_por_contrato] Resolver catálogo de 34 roles frente a 38 entradas del documento. Responsable: por asignar. Se toma como referencia el contrato v1.3 publicado: 40 roles en 11 módulos. No se realizaron altas de roles.
+- SEG-007 [P0; actualizado_por_contrato] Consolidar catálogo de roles con el contrato actual. Responsable: por asignar. Se toma como referencia el contrato v1.3 publicado: 40 roles en 11 módulos. No se realizaron altas de roles.
 - SEG-008 [P0; revisado] Validar SSO y cierre de sesión central con consumidores. Responsable: por asignar. SSO y cierre central añadidos. Refresh_token no está previsto en v1.3; verificar alcance real de revocación de JWT externos.
 - SEG-009 [P0; pendiente] Integrar recolección de bitácora de Quirófano. Responsable: por asignar. El README declara GET /api/externa/v1/bitacora-accesos en Quirófano y consumidor en WebJobs todavía pendiente; validar con el equipo.
 - SEG-010 [P0; pendiente] Probar flujo SSO entre Seguridad y un módulo consumidor. Responsable: por asignar. Registrar aplicación y URIs exactas; verificar autorización de módulo, PKCE, cierre y resultado con datos de prueba.
