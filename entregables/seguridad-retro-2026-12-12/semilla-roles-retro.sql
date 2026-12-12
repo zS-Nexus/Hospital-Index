@@ -1,0 +1,47 @@
+\set ON_ERROR_STOP on
+-- Solo catálogo de 40 roles; NO asigna roles a usuarios ni concede permisos.
+-- Referencia documental: contrato v1.3, commit 69fd1b2f2342249f807adb0ddc89a5e52ea045ea.
+BEGIN;
+INSERT INTO seguridad.rol (id, modulo, codigo, nombre) VALUES
+(gen_random_uuid(), 'SEG', 'ADMIN', 'ADMIN'),
+(gen_random_uuid(), 'TS', 'TRABAJADOR_SOCIAL', 'TRABAJADOR SOCIAL'),
+(gen_random_uuid(), 'TS', 'ADMIN', 'ADMIN'),
+(gen_random_uuid(), 'EXP', 'REGISTRO', 'REGISTRO'),
+(gen_random_uuid(), 'EXP', 'MEDICO', 'MEDICO'),
+(gen_random_uuid(), 'EXP', 'ENFERMERIA', 'ENFERMERIA'),
+(gen_random_uuid(), 'EXP', 'RESPONSABLE', 'RESPONSABLE'),
+(gen_random_uuid(), 'EXP', 'ADMIN', 'ADMIN'),
+(gen_random_uuid(), 'ALM', 'ALMACENISTA', 'ALMACENISTA'),
+(gen_random_uuid(), 'ALM', 'SUPERVISOR_ALMACEN', 'SUPERVISOR ALMACEN'),
+(gen_random_uuid(), 'ALM', 'RESPONSABLE_INVENTARIO', 'RESPONSABLE INVENTARIO'),
+(gen_random_uuid(), 'ALM', 'CALIDAD', 'CALIDAD'),
+(gen_random_uuid(), 'ALM', 'RESPONSABLE_DISPOSICION', 'RESPONSABLE DISPOSICION'),
+(gen_random_uuid(), 'QX', 'JEFE', 'JEFE'),
+(gen_random_uuid(), 'QX', 'CIRUJANO', 'CIRUJANO'),
+(gen_random_uuid(), 'QX', 'ANESTESIOLOGO', 'ANESTESIOLOGO'),
+(gen_random_uuid(), 'QX', 'ENFERMERIA', 'ENFERMERIA'),
+(gen_random_uuid(), 'QX', 'APOYO', 'APOYO'),
+(gen_random_uuid(), 'QX', 'LIMPIEZA', 'LIMPIEZA'),
+(gen_random_uuid(), 'FAR', 'FARMACEUTICO', 'FARMACEUTICO'),
+(gen_random_uuid(), 'FAR', 'AUXILIAR_FARMACIA', 'AUXILIAR FARMACIA'),
+(gen_random_uuid(), 'FAR', 'SUPERVISOR_FARMACIA', 'SUPERVISOR FARMACIA'),
+(gen_random_uuid(), 'FAR', 'RESPONSABLE_SANITARIO', 'RESPONSABLE SANITARIO'),
+(gen_random_uuid(), 'URG', 'RECEPCIONISTA', 'RECEPCIONISTA'),
+(gen_random_uuid(), 'URG', 'ENFERMERO', 'ENFERMERO'),
+(gen_random_uuid(), 'URG', 'MEDICO', 'MEDICO'),
+(gen_random_uuid(), 'URG', 'ADMIN', 'ADMIN'),
+(gen_random_uuid(), 'BS', 'MEDICO', 'MEDICO'),
+(gen_random_uuid(), 'BS', 'ADMIN', 'ADMIN'),
+(gen_random_uuid(), 'BS', 'PERSONAL_BANCO', 'PERSONAL BANCO'),
+(gen_random_uuid(), 'CE', 'RECEPCION', 'RECEPCION'),
+(gen_random_uuid(), 'CE', 'MEDICO', 'MEDICO'),
+(gen_random_uuid(), 'CE', 'ADMIN', 'ADMIN'),
+(gen_random_uuid(), 'IMG', 'MEDICO_SOLICITANTE', 'MEDICO SOLICITANTE'),
+(gen_random_uuid(), 'IMG', 'PERSONAL_IMAGENOLOGIA', 'PERSONAL IMAGENOLOGIA'),
+(gen_random_uuid(), 'IMG', 'ADMIN', 'ADMIN'),
+(gen_random_uuid(), 'HOS', 'ENFERMERO', 'ENFERMERO'),
+(gen_random_uuid(), 'HOS', 'MEDICO', 'MEDICO'),
+(gen_random_uuid(), 'HOS', 'JEFE_PISO', 'JEFE PISO'),
+(gen_random_uuid(), 'HOS', 'ADMIN', 'ADMIN')
+ON CONFLICT (modulo, codigo) DO NOTHING;
+COMMIT;

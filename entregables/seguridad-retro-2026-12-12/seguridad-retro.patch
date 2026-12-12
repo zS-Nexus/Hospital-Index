@@ -1,0 +1,1976 @@
+diff --git a/.gitattributes b/.gitattributes
+index 8d479943596ca29a806f978e02ba2ce39c9e6201..8adabed70ebbe48713e49020a0500b097f9b049a 100644
+--- a/.gitattributes
++++ b/.gitattributes
+@@ -1,3 +1,6 @@
+-# Los scripts de shell corren dentro de contenedores Linux: con CRLF fallan.
++# Docker ejecuta scripts Linux incluso cuando el clone se realiza en Windows.
+ *.sh text eol=lf
++*.sql text eol=lf
++*.ps1 text eol=lf
+ Dockerfile text eol=lf
++docker-compose*.yml text eol=lf
+diff --git a/Dockerfile b/Dockerfile
+index e51aa4e178f67b602d0ff4cbb7f7d0d888db4d6d..8611dc6fb7220f4fc8718a95aab3b2b55fa17173 100644
+--- a/Dockerfile
++++ b/Dockerfile
+@@ -17,12 +17,14 @@ RUN dotnet restore src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj
+ COPY src/ src/
+ RUN dotnet publish src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj \
+     --configuration Release --no-restore --output /app/publish /p:UseAppHost=false
++RUN mkdir -p /app/keyring && chmod 700 /app/keyring
+ 
+ # --- Ejecución: imagen "chiseled" de Ubuntu ---
+ # Sin shell, sin gestor de paquetes y sin usuario root: menos paquetes con CVE y menos superficie de ataque.
+ FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled AS final
+ WORKDIR /app
+ COPY --from=build /app/publish .
++COPY --chown=1654:1654 --from=build /app/keyring /var/lib/taih-dp/
+ 
+ ENV ASPNETCORE_HTTP_PORTS=8080 \
+     ASPNETCORE_ENVIRONMENT=Production \
+diff --git a/docker-compose.tests.yml b/docker-compose.tests.yml
+new file mode 100644
+index 0000000000000000000000000000000000000000..03f3098c65406f7b47b6871eed4f9741851fb282
+--- /dev/null
++++ b/docker-compose.tests.yml
+@@ -0,0 +1,31 @@
++name: silerio-seguridad-retro-tests
++services:
++  db-test:
++    image: postgres:16-alpine
++    environment:
++      POSTGRES_DB: hospital_seguridad_retro_test
++      POSTGRES_USER: seguridad_test
++      POSTGRES_PASSWORD: ${TEST_DB_PASSWORD:?Defina TEST_DB_PASSWORD}
++    tmpfs:
++      - /var/lib/postgresql/data
++    healthcheck:
++      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "seguridad_test", "-d", "hospital_seguridad_retro_test"]
++      interval: 3s
++      timeout: 3s
++      retries: 30
++  tests:
++    image: mcr.microsoft.com/dotnet/sdk:10.0
++    depends_on:
++      db-test:
++        condition: service_healthy
++    working_dir: /work
++    environment:
++      ConnectionStrings__Seguridad_Test: "Host=db-test;Database=hospital_seguridad_retro_test;Username=seguridad_test;Password=${TEST_DB_PASSWORD}"
++      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
++    volumes:
++      - ./:/source:ro
++      - nuget-test:/root/.nuget/packages
++    # Compila en el contenedor, sin escribir bin/obj del host ni ejecutar su .env.
++    command: ["sh", "-ec", "tar --exclude=.git --exclude=secretos --exclude=.env --exclude=bin --exclude=obj --exclude=TestResults -cf - -C /source . | tar -xf - -C /work; dotnet test TAIH.Seguridad.slnx --logger trx --results-directory /work/TestResults"]
++volumes:
++  nuget-test:
+diff --git a/docker-compose.yml b/docker-compose.yml
+index e5a8ef28eca43967e6eb1302c776f4cd946720e9..5a0605574084dfbca2b54f21288ae3bb860ca646 100644
+--- a/docker-compose.yml
++++ b/docker-compose.yml
+@@ -27,6 +27,7 @@ services:
+       - primaria-datos:/var/lib/postgresql/data
+       - ./docker/postgres/primaria:/docker-entrypoint-initdb.d:ro
+       - ./scripts:/esquema:ro
++      - ./sql:/catalogos:ro
+     ports:
+       - "127.0.0.1:5433:5432"
+     healthcheck:
+@@ -73,11 +74,14 @@ services:
+       Jwt__Issuer: hospital-seguridad
+       Jwt__Audience: hospital-api
+       Jwt__ExpiresInSeconds: "3600"
++      DataProtection__KeyRingPath: /var/lib/taih-dp
+       BootstrapAdmin__NombreUsuario: ${BOOTSTRAP_ADMIN_USUARIO:-}
+       BootstrapAdmin__PersonalUuid: ${BOOTSTRAP_ADMIN_PERSONAL_UUID:-}
+       BootstrapAdmin__Password: ${BOOTSTRAP_ADMIN_PASSWORD:-}
+     secrets:
+       - jwt_privada
++    volumes:
++      - sso-claves:/var/lib/taih-dp
+     ports:
+       - "127.0.0.1:8080:8080"
+     # Contenedor endurecido: sistema de archivos de solo lectura, sin capacidades de Linux.
+@@ -95,6 +99,7 @@ services:
+ volumes:
+   primaria-datos:
+   replica-datos:
++  sso-claves:
+ 
+ # Llave privada RS256 (genérela con el comando del README). Nunca se sube al repositorio.
+ secrets:
+diff --git a/docker/postgres/primaria/03-catalogo-roles.sh b/docker/postgres/primaria/03-catalogo-roles.sh
+new file mode 100644
+index 0000000000000000000000000000000000000000..58c2a848c4f8d8916dbaa2bdb8603e6dc1962728
+--- /dev/null
++++ b/docker/postgres/primaria/03-catalogo-roles.sh
+@@ -0,0 +1,5 @@
++#!/bin/sh
++set -e
++# Corre solo en un volumen vacío. Roles de catálogo; no asigna permisos ni usuarios.
++psql -v ON_ERROR_STOP=1 --username "$POSTGRES_USER" --dbname "$POSTGRES_DB" \
++  -f /catalogos/semilla-roles-retro.sql
+diff --git a/docs/RETRO_SILERIO_2026-12-12.md b/docs/RETRO_SILERIO_2026-12-12.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..9789e23117ba060bded334839293ddf06611b69f
+--- /dev/null
++++ b/docs/RETRO_SILERIO_2026-12-12.md
+@@ -0,0 +1,84 @@
++# Retro de Silerio: ejecución local y estándares de Seguridad
++
++Base de lectura: `ITD-CoordinacionCC/TAIH_Seguridad`, rama `features/develop`, commit `6d83c5f070c0d973a207b75400f3b4b4a6f486fb`.
++Esta es una propuesta implementada en una rama local separada. No modifica la repo del profesor.
++
++## Lectura de la retro
++
++La captura pide ejecución local desde clones, UUID por módulo, tabla con nombre y UUID de módulo y estandarizar BD, solicitudes, cuerpos, respuestas, JWT y SSO. Menciona revisión el lunes a las 09:00; falta confirmar la fecha calendario y zona horaria con el equipo. No se publican números telefónicos ni conversaciones completas.
++
++«ID para consultas oculto» es ambiguo: esta propuesta usa UUID como identificador público y conserva códigos de módulo. No agrega un ID numérico sin confirmación. UUID no sustituye autorización: el nuevo endpoint filtra según los claims del usuario.
++
++## Cambios implementados
++
++| Elemento | Comportamiento |
++| --- | --- |
++| `seguridad.modulo` | UUID PK, código único y nombre; once módulos con UUID estables propuestos |
++| Roles, permisos y aplicaciones | FK de su código de módulo hacia el catálogo; borrado restringido |
++| `GET /api/catalogos/modulos` | Autenticado; SEG_ADMIN ve todos, otros usuarios ven solo sus módulos |
++| Contrato nuevo | `data[]` con `type=modulos`, `id` UUID y `attributes.codigo/nombre` |
++| Rutas y JWT actuales | Se preservan `/api/modulos/{modulo}`, claims, audiencia, emisor y firma |
++| BD local | Se reutilizan migraciones, primaria, réplica y Dockerfile de la fuente |
++| Semilla | 40 roles de catálogo, idempotente; no asigna permisos ni roles a personas |
++| Cookies SSO en Docker | Directorio de claves Data Protection en volumen dedicado, fuera del filesystem de solo lectura |
++| Pruebas Docker | PostgreSQL 16 aislado, sin puertos publicados y sin datos reales |
++
++Los once UUID iniciales son propuesta de coordinación. Deben ratificarse antes de adoptarse entre módulos. No se crean pacientes, empleados reales ni clientes SSO externos; el bootstrap de la demo usa identidad sintética.
++
++## Reglas de BD
++
++- Nombres `snake_case`, esquema `seguridad`, UUID para identidades, UTC para instantes y claves foráneas para relaciones.
++- El código SEG/URG/etc. sigue siendo el valor del claim `modulo`. No se cambia a UUID en tokens existentes.
++- Catálogo: `uuid uuid NOT NULL`, `codigo varchar(10) NOT NULL UNIQUE`, `nombre varchar(120) NOT NULL`.
++- Ninguna migración elimina o reasigna usuarios/roles existentes. Si hay un módulo fuera del catálogo, la FK bloquea la migración; resolver con el equipo antes de aplicarla.
++- No enlazar físicamente bases externas con FKs entre módulos. Mantener referencias por UUID y validarlas mediante contratos.
++- La migración completa y el snapshot EF deben corresponder al mismo modelo; no ejecutar solo `sql/hospital_seguridad.sql`, que en la fuente cubre únicamente el inicio histórico.
++- Las migraciones se ejecutan con cuenta de despliegue. `seguridad_app` conserva su rol de ejecución; no darle permisos DDL.
++
++## Contratos HTTP
++
++| Caso | Regla |
++| --- | --- |
++| Catálogo nuevo | JSON UTF-8; UUID público en `data[].id`, código/nombre en `attributes` |
++| Errores API propios | Se conserva `errors[]` con `code`, `title`, `detail`, `status` |
++| OAuth `/connect/token` | Se preserva formato OAuth y formulario `application/x-www-form-urlencoded`; no envolverlo como una respuesta API normal |
++| JWT | RS256, issuer `hospital-seguridad`, audience `hospital-api`, 3600 s; validar firma, exp y permisos |
++| SSO | Authorization Code + PKCE S256, redirect URI exacta, códigos de un solo uso |
++| Sesión | Logout central no acredita revocación inmediata de todo JWT emitido a consumidores |
++| Bitácora | No registrar contraseñas, secretos, JWT ni datos clínicos; mantener origen derivado del servicio autenticado |
++
++La documentación y las pruebas del upstream siguen siendo la referencia para login, SSO y bitácora. No se anuncia conformidad OIDC completa ni integración de otros equipos por compilar o detectar un commit.
++
++## Preparar y arrancar Docker
++
++Desde esta copia, PowerShell 7:
++
++```powershell
++./scripts/preparar-retro-local.ps1
++./scripts/preparar-retro-local.ps1 -Iniciar
++```
++
++La primera orden crea `.env` y la llave privada local si faltan, y valida Compose sin imprimir secretos. La segunda comprueba acceso al motor, arranca el proyecto aislado `silerio-seguridad-retro` y verifica BD y salud API. Con `-SoloBD` arranca primaria y réplica.
++
++Puertos de la fuente: API `127.0.0.1:8080`, primaria `127.0.0.1:5433`, réplica `127.0.0.1:5434`. Si están ocupados, detener el arranque y coordinar puertos; no detener contenedores ajenos. Credenciales únicamente en `.env`, no en chats ni archivos versionados.
++
++```powershell
++./scripts/probar-retro-docker.ps1
++docker compose -p silerio-seguridad-retro ps
++docker compose -p silerio-seguridad-retro exec -T db-primaria psql -U postgres -d hospital_seguridad -c 'SELECT uuid,codigo,nombre FROM seguridad.modulo ORDER BY codigo;'
++docker compose -p silerio-seguridad-retro exec -T db-replica psql -U postgres -d hospital_seguridad -c 'SELECT pg_is_in_recovery();'
++```
++
++No usar `down -v`: eliminaría datos. Los scripts `docker-entrypoint-initdb.d` solo corren con volumen vacío; con volumen existente aplicar el script idempotente como migración antes de arrancar la API. Hacer respaldo y revisar códigos no catalogados previamente.
++
++La semilla `sql/semilla-roles-retro.sql` puede repetirse: conserva los UUID y nombres de roles que ya existan. El catálogo de módulos sí mantiene los UUID de la migración. Las claves de cookie del volumen `sso-claves` deben conservarse entre reinicios. Este volumen local no sustituye cifrado en reposo y gestión de claves de un despliegue productivo; coordinar certificado/KMS y respaldo antes de exponerlo fuera del equipo.
++
++## Qué falta acordar
++
++1. Ratificar UUID por módulo y significado exacto de «ID oculto».
++2. Confirmar responsables, direcciones locales, URIs SSO y clientes de servicio.
++3. Ejecutar pruebas entre Seguridad y al menos un consumidor real con usuarios de prueba.
++4. Completar permisos por recurso/acción; un rol existente no demuestra su autorización efectiva.
++5. Revisar consumidor de bitácora de Quirófano, HTTPS del entorno compartido y estrategia de revocación.
++
++Referencias técnicas: https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/applying y https://docs.docker.com/compose/how-tos/startup-order/ .
+diff --git a/scripts/hospital_seguridad_migrations.sql b/scripts/hospital_seguridad_migrations.sql
+index 4e2c2f97b73d1613d8504b03104c60b379397d7a..a9a84e39967785d72da8627e92825b1212103064 100644
+--- a/scripts/hospital_seguridad_migrations.sql
++++ b/scripts/hospital_seguridad_migrations.sql
+@@ -437,3 +437,84 @@ BEGIN
+ END $EF$;
+ COMMIT;
+ 
++START TRANSACTION;
++
++DO $EF$
++BEGIN
++    IF NOT EXISTS(SELECT 1 FROM "__EFMigrationsHistory" WHERE "MigrationId" = '20261212072658_CatalogoModulosHospital') THEN
++    CREATE TABLE seguridad.modulo (
++        uuid uuid NOT NULL,
++        codigo character varying(10) NOT NULL,
++        nombre character varying(120) NOT NULL,
++        CONSTRAINT "PK_modulo" PRIMARY KEY (uuid),
++        CONSTRAINT "AK_modulo_codigo" UNIQUE (codigo),
++        CONSTRAINT ck_modulo_codigo CHECK (codigo ~ '^[A-Z][A-Z0-9]{1,9}$')
++    );
++    END IF;
++END $EF$;
++
++DO $EF$
++BEGIN
++    IF NOT EXISTS(SELECT 1 FROM "__EFMigrationsHistory" WHERE "MigrationId" = '20261212072658_CatalogoModulosHospital') THEN
++    INSERT INTO seguridad.modulo (uuid, codigo, nombre)
++    VALUES ('ae5f9022-0a87-4a72-962e-1f0d53526001', 'SEG', 'Seguridad informática');
++    INSERT INTO seguridad.modulo (uuid, codigo, nombre)
++    VALUES ('ae5f9022-0a87-4a72-962e-1f0d53526002', 'URG', 'Urgencias');
++    INSERT INTO seguridad.modulo (uuid, codigo, nombre)
++    VALUES ('ae5f9022-0a87-4a72-962e-1f0d53526003', 'ALM', 'Almacén');
++    INSERT INTO seguridad.modulo (uuid, codigo, nombre)
++    VALUES ('ae5f9022-0a87-4a72-962e-1f0d53526004', 'BS', 'Banco de sangre');
++    INSERT INTO seguridad.modulo (uuid, codigo, nombre)
++    VALUES ('ae5f9022-0a87-4a72-962e-1f0d53526005', 'CE', 'Consulta externa');
++    INSERT INTO seguridad.modulo (uuid, codigo, nombre)
++    VALUES ('ae5f9022-0a87-4a72-962e-1f0d53526006', 'EXP', 'Expediente clínico');
++    INSERT INTO seguridad.modulo (uuid, codigo, nombre)
++    VALUES ('ae5f9022-0a87-4a72-962e-1f0d53526007', 'IMG', 'Imagenología');
++    INSERT INTO seguridad.modulo (uuid, codigo, nombre)
++    VALUES ('ae5f9022-0a87-4a72-962e-1f0d53526008', 'HOS', 'Piso hospitalario');
++    INSERT INTO seguridad.modulo (uuid, codigo, nombre)
++    VALUES ('ae5f9022-0a87-4a72-962e-1f0d53526009', 'QX', 'Quirófano');
++    INSERT INTO seguridad.modulo (uuid, codigo, nombre)
++    VALUES ('ae5f9022-0a87-4a72-962e-1f0d53526010', 'FAR', 'Farmacia');
++    INSERT INTO seguridad.modulo (uuid, codigo, nombre)
++    VALUES ('ae5f9022-0a87-4a72-962e-1f0d53526011', 'TS', 'Trabajo social');
++    END IF;
++END $EF$;
++
++DO $EF$
++BEGIN
++    IF NOT EXISTS(SELECT 1 FROM "__EFMigrationsHistory" WHERE "MigrationId" = '20261212072658_CatalogoModulosHospital') THEN
++    CREATE INDEX "IX_aplicacion_cliente_modulo" ON seguridad.aplicacion_cliente (modulo);
++    END IF;
++END $EF$;
++
++DO $EF$
++BEGIN
++    IF NOT EXISTS(SELECT 1 FROM "__EFMigrationsHistory" WHERE "MigrationId" = '20261212072658_CatalogoModulosHospital') THEN
++    ALTER TABLE seguridad.aplicacion_cliente ADD CONSTRAINT "FK_aplicacion_cliente_modulo_modulo" FOREIGN KEY (modulo) REFERENCES seguridad.modulo (codigo) ON DELETE RESTRICT;
++    END IF;
++END $EF$;
++
++DO $EF$
++BEGIN
++    IF NOT EXISTS(SELECT 1 FROM "__EFMigrationsHistory" WHERE "MigrationId" = '20261212072658_CatalogoModulosHospital') THEN
++    ALTER TABLE seguridad.permiso ADD CONSTRAINT "FK_permiso_modulo_modulo" FOREIGN KEY (modulo) REFERENCES seguridad.modulo (codigo) ON DELETE RESTRICT;
++    END IF;
++END $EF$;
++
++DO $EF$
++BEGIN
++    IF NOT EXISTS(SELECT 1 FROM "__EFMigrationsHistory" WHERE "MigrationId" = '20261212072658_CatalogoModulosHospital') THEN
++    ALTER TABLE seguridad.rol ADD CONSTRAINT "FK_rol_modulo_modulo" FOREIGN KEY (modulo) REFERENCES seguridad.modulo (codigo) ON DELETE RESTRICT;
++    END IF;
++END $EF$;
++
++DO $EF$
++BEGIN
++    IF NOT EXISTS(SELECT 1 FROM "__EFMigrationsHistory" WHERE "MigrationId" = '20261212072658_CatalogoModulosHospital') THEN
++    INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
++    VALUES ('20261212072658_CatalogoModulosHospital', '10.0.16');
++    END IF;
++END $EF$;
++COMMIT;
++
+diff --git a/scripts/preparar-retro-local.ps1 b/scripts/preparar-retro-local.ps1
+new file mode 100644
+index 0000000000000000000000000000000000000000..837b3efa5ea3b23ae030cbdfea3c4be4eef70c80
+--- /dev/null
++++ b/scripts/preparar-retro-local.ps1
+@@ -0,0 +1,50 @@
++#Requires -Version 7
++param([switch]$Iniciar, [switch]$SoloBD)
++$ErrorActionPreference = 'Stop'
++$raizProyecto = Split-Path $PSScriptRoot -Parent
++Push-Location $raizProyecto
++try {
++    New-Item -ItemType Directory -Force secretos | Out-Null
++    if (-not (Test-Path -LiteralPath '.env')) {
++        function NuevoSecreto { [Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(32)) }
++        $config = @(
++            "POSTGRES_PASSWORD=$(NuevoSecreto)",
++            "REPLICACION_PASSWORD=$(NuevoSecreto)",
++            "APP_DB_PASSWORD=$(NuevoSecreto)",
++            "BOOTSTRAP_ADMIN_USUARIO=admin.retro.local",
++            "BOOTSTRAP_ADMIN_PERSONAL_UUID=$([Guid]::NewGuid())",
++            "BOOTSTRAP_ADMIN_PASSWORD=$(NuevoSecreto)"
++        )
++        [IO.File]::WriteAllLines((Join-Path $raizProyecto '.env'), $config)
++        Write-Host 'Creado .env local. La identidad bootstrap es SINTÉTICA, solo para esta demo.'
++    }
++    if (-not (Test-Path -LiteralPath 'secretos/jwt-privada.pem')) {
++        $rsaLocal = [Security.Cryptography.RSA]::Create(3072)
++        try { [IO.File]::WriteAllText((Join-Path $raizProyecto 'secretos/jwt-privada.pem'), $rsaLocal.ExportPkcs8PrivateKeyPem()) }
++        finally { $rsaLocal.Dispose() }
++    }
++    & docker compose -p silerio-seguridad-retro config --quiet
++    if ($LASTEXITCODE -ne 0) { throw 'Compose no es válido. No se inició ningún servicio.' }
++    if (-not $Iniciar) {
++        Write-Host 'Preparación terminada. Para iniciar: ./scripts/preparar-retro-local.ps1 -Iniciar'
++        return
++    }
++    & docker info --format '{{.ServerVersion}}'
++    if ($LASTEXITCODE -ne 0) { throw 'Motor Docker inaccesible desde esta sesión. La base NO se inició.' }
++    if ($SoloBD) { & docker compose -p silerio-seguridad-retro up -d --wait db-primaria db-replica }
++    else { & docker compose -p silerio-seguridad-retro up -d --build --wait }
++    if ($LASTEXITCODE -ne 0) { throw 'Compose no terminó correctamente. Consulte docker compose -p silerio-seguridad-retro logs.' }
++    & docker compose -p silerio-seguridad-retro exec -T db-primaria psql -U postgres -d hospital_seguridad -v ON_ERROR_STOP=1 -c 'SELECT count(*) AS modulos FROM seguridad.modulo;'
++    if ($LASTEXITCODE -ne 0) { throw 'No se verificó el catálogo. Si el volumen ya existía, aplique migraciones; no borre datos.' }
++    if (-not $SoloBD) {
++        $salud = $null
++        foreach ($intento in 1..30) {
++            try { $salud = Invoke-WebRequest 'http://127.0.0.1:8080/api/health' -SkipHttpErrorCheck -TimeoutSec 3 } catch { $salud = $null }
++            if ($salud -and $salud.StatusCode -eq 200) { break }
++            Start-Sleep -Seconds 2
++        }
++        if (-not $salud -or $salud.StatusCode -ne 200) { throw 'La API no alcanzó estado saludable.' }
++        Write-Host 'API y catálogo comprobados: http://127.0.0.1:8080'
++    }
++}
++finally { Pop-Location }
+diff --git a/scripts/probar-demo-retro.ps1 b/scripts/probar-demo-retro.ps1
+new file mode 100644
+index 0000000000000000000000000000000000000000..2257a4f37000adfb8014edb9ba8174d6f11696fa
+--- /dev/null
++++ b/scripts/probar-demo-retro.ps1
+@@ -0,0 +1,27 @@
++#Requires -Version 7
++$ErrorActionPreference = 'Stop'
++Push-Location (Split-Path $PSScriptRoot -Parent)
++try {
++    $valores = @{}
++    foreach ($linea in [IO.File]::ReadAllLines((Join-Path (Get-Location) '.env'))) {
++        if ($linea -match '^([A-Z_]+)=(.*)$') { $valores[$Matches[1]] = $Matches[2] }
++    }
++    $login = @{ nombreUsuario=$valores.BOOTSTRAP_ADMIN_USUARIO; password=$valores.BOOTSTRAP_ADMIN_PASSWORD } | ConvertTo-Json
++    $respuesta = Invoke-RestMethod 'http://127.0.0.1:8080/api/auth/login' -Method Post -ContentType 'application/json' -Body $login
++    $cabeceras = @{ Authorization="Bearer $($respuesta.data.attributes.accessToken)" }
++    # La réplica puede presentar retardo; esperar solo para verificar la demo.
++    $catalogo = $null
++    foreach ($intento in 1..20) {
++        try { $catalogo = Invoke-RestMethod 'http://127.0.0.1:8080/api/catalogos/modulos' -Headers $cabeceras } catch { $catalogo = $null }
++        if ($catalogo -and $catalogo.data.Count -eq 11) { break }
++        Start-Sleep -Seconds 1
++    }
++    if (-not $catalogo -or $catalogo.data.Count -ne 11) { throw 'El catálogo no devolvió once módulos.' }
++    foreach ($modulo in $catalogo.data) { if ([Guid]$modulo.id -eq [Guid]::Empty) { throw 'UUID público inválido.' } }
++    $sesion = Invoke-WebRequest 'http://127.0.0.1:8080/api/auth/sesion' -Method Post -ContentType 'application/json' -Body $login -SessionVariable navegadorRetro
++    if ($sesion.StatusCode -ne 200 -or ($sesion.Headers['Set-Cookie'] -join ';') -notmatch 'taih_seg_sesion=') { throw 'No se emitió cookie de sesión SSO.' }
++    Write-Host 'Demo Docker: login, catálogo de once UUID y cookie SSO comprobados. No se muestran secretos.'
++} finally {
++    $respuesta=$null; $cabeceras=$null; $login=$null; $valores=$null; $sesion=$null; $navegadorRetro=$null
++    Pop-Location
++}
+diff --git a/scripts/probar-retro-docker.ps1 b/scripts/probar-retro-docker.ps1
+new file mode 100644
+index 0000000000000000000000000000000000000000..dcd167a0d36b4790ad98477a3a5a296c04d24e67
+--- /dev/null
++++ b/scripts/probar-retro-docker.ps1
+@@ -0,0 +1,18 @@
++#Requires -Version 7
++$ErrorActionPreference = 'Stop'
++Push-Location (Split-Path $PSScriptRoot -Parent)
++$testAnterior = $env:TEST_DB_PASSWORD
++try {
++    $env:TEST_DB_PASSWORD = [Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(32))
++    & docker compose -f docker-compose.tests.yml config --quiet
++    if ($LASTEXITCODE -ne 0) { throw 'Compose de pruebas inválido.' }
++    & docker compose -f docker-compose.tests.yml up --abort-on-container-exit --exit-code-from tests
++    $resultado = $LASTEXITCODE
++    if ($resultado -ne 0) { throw "Las pruebas Docker fallaron: código $resultado." }
++}
++finally {
++    # Sin -v: no borra volúmenes de desarrollo ni datos del usuario.
++    & docker compose -f docker-compose.tests.yml down
++    $env:TEST_DB_PASSWORD = $testAnterior
++    Pop-Location
++}
+diff --git a/sql/semilla-roles-retro.sql b/sql/semilla-roles-retro.sql
+new file mode 100644
+index 0000000000000000000000000000000000000000..0fbec68b438fc25d86c762d8f62b1fd067d6052c
+--- /dev/null
++++ b/sql/semilla-roles-retro.sql
+@@ -0,0 +1,47 @@
++\set ON_ERROR_STOP on
++-- Solo catálogo de 40 roles; NO asigna roles a usuarios ni concede permisos.
++-- Referencia documental: contrato v1.3, commit 69fd1b2f2342249f807adb0ddc89a5e52ea045ea.
++BEGIN;
++INSERT INTO seguridad.rol (id, modulo, codigo, nombre) VALUES
++(gen_random_uuid(), 'SEG', 'ADMIN', 'ADMIN'),
++(gen_random_uuid(), 'TS', 'TRABAJADOR_SOCIAL', 'TRABAJADOR SOCIAL'),
++(gen_random_uuid(), 'TS', 'ADMIN', 'ADMIN'),
++(gen_random_uuid(), 'EXP', 'REGISTRO', 'REGISTRO'),
++(gen_random_uuid(), 'EXP', 'MEDICO', 'MEDICO'),
++(gen_random_uuid(), 'EXP', 'ENFERMERIA', 'ENFERMERIA'),
++(gen_random_uuid(), 'EXP', 'RESPONSABLE', 'RESPONSABLE'),
++(gen_random_uuid(), 'EXP', 'ADMIN', 'ADMIN'),
++(gen_random_uuid(), 'ALM', 'ALMACENISTA', 'ALMACENISTA'),
++(gen_random_uuid(), 'ALM', 'SUPERVISOR_ALMACEN', 'SUPERVISOR ALMACEN'),
++(gen_random_uuid(), 'ALM', 'RESPONSABLE_INVENTARIO', 'RESPONSABLE INVENTARIO'),
++(gen_random_uuid(), 'ALM', 'CALIDAD', 'CALIDAD'),
++(gen_random_uuid(), 'ALM', 'RESPONSABLE_DISPOSICION', 'RESPONSABLE DISPOSICION'),
++(gen_random_uuid(), 'QX', 'JEFE', 'JEFE'),
++(gen_random_uuid(), 'QX', 'CIRUJANO', 'CIRUJANO'),
++(gen_random_uuid(), 'QX', 'ANESTESIOLOGO', 'ANESTESIOLOGO'),
++(gen_random_uuid(), 'QX', 'ENFERMERIA', 'ENFERMERIA'),
++(gen_random_uuid(), 'QX', 'APOYO', 'APOYO'),
++(gen_random_uuid(), 'QX', 'LIMPIEZA', 'LIMPIEZA'),
++(gen_random_uuid(), 'FAR', 'FARMACEUTICO', 'FARMACEUTICO'),
++(gen_random_uuid(), 'FAR', 'AUXILIAR_FARMACIA', 'AUXILIAR FARMACIA'),
++(gen_random_uuid(), 'FAR', 'SUPERVISOR_FARMACIA', 'SUPERVISOR FARMACIA'),
++(gen_random_uuid(), 'FAR', 'RESPONSABLE_SANITARIO', 'RESPONSABLE SANITARIO'),
++(gen_random_uuid(), 'URG', 'RECEPCIONISTA', 'RECEPCIONISTA'),
++(gen_random_uuid(), 'URG', 'ENFERMERO', 'ENFERMERO'),
++(gen_random_uuid(), 'URG', 'MEDICO', 'MEDICO'),
++(gen_random_uuid(), 'URG', 'ADMIN', 'ADMIN'),
++(gen_random_uuid(), 'BS', 'MEDICO', 'MEDICO'),
++(gen_random_uuid(), 'BS', 'ADMIN', 'ADMIN'),
++(gen_random_uuid(), 'BS', 'PERSONAL_BANCO', 'PERSONAL BANCO'),
++(gen_random_uuid(), 'CE', 'RECEPCION', 'RECEPCION'),
++(gen_random_uuid(), 'CE', 'MEDICO', 'MEDICO'),
++(gen_random_uuid(), 'CE', 'ADMIN', 'ADMIN'),
++(gen_random_uuid(), 'IMG', 'MEDICO_SOLICITANTE', 'MEDICO SOLICITANTE'),
++(gen_random_uuid(), 'IMG', 'PERSONAL_IMAGENOLOGIA', 'PERSONAL IMAGENOLOGIA'),
++(gen_random_uuid(), 'IMG', 'ADMIN', 'ADMIN'),
++(gen_random_uuid(), 'HOS', 'ENFERMERO', 'ENFERMERO'),
++(gen_random_uuid(), 'HOS', 'MEDICO', 'MEDICO'),
++(gen_random_uuid(), 'HOS', 'JEFE_PISO', 'JEFE PISO'),
++(gen_random_uuid(), 'HOS', 'ADMIN', 'ADMIN')
++ON CONFLICT (modulo, codigo) DO NOTHING;
++COMMIT;
+diff --git a/sql/verificar-catalogo.sql b/sql/verificar-catalogo.sql
+new file mode 100644
+index 0000000000000000000000000000000000000000..6d2a501b070b21f9dfcaa3e3240e6a7264606cb5
+--- /dev/null
++++ b/sql/verificar-catalogo.sql
+@@ -0,0 +1,15 @@
++\set ON_ERROR_STOP on
++-- Solo lectura: valida las invariantes del catálogo sin mostrar usuarios ni secretos.
++SELECT uuid, codigo, nombre FROM seguridad.modulo ORDER BY codigo;
++DO $$
++BEGIN
++  IF (SELECT count(*) FROM seguridad.modulo) <> 11 THEN
++    RAISE EXCEPTION 'Se esperan once módulos en esta propuesta';
++  END IF;
++  IF EXISTS (SELECT 1 FROM seguridad.rol r LEFT JOIN seguridad.modulo m ON m.codigo=r.modulo WHERE m.uuid IS NULL)
++    OR EXISTS (SELECT 1 FROM seguridad.permiso p LEFT JOIN seguridad.modulo m ON m.codigo=p.modulo WHERE m.uuid IS NULL)
++    OR EXISTS (SELECT 1 FROM seguridad.aplicacion_cliente a LEFT JOIN seguridad.modulo m ON m.codigo=a.modulo WHERE m.uuid IS NULL) THEN
++    RAISE EXCEPTION 'Hay referencias de módulo huérfanas';
++  END IF;
++END $$;
++SELECT "MigrationId" FROM "__EFMigrationsHistory" ORDER BY "MigrationId";
+diff --git a/src/TAIH.Seguridad.Api/Controllers/CatalogoModulosController.cs b/src/TAIH.Seguridad.Api/Controllers/CatalogoModulosController.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..5d804a5ad9e7325518b8564aeb7a9c82ed2c1d99
+--- /dev/null
++++ b/src/TAIH.Seguridad.Api/Controllers/CatalogoModulosController.cs
+@@ -0,0 +1,32 @@
++using Microsoft.AspNetCore.Authorization;
++using Microsoft.AspNetCore.Mvc;
++using Microsoft.EntityFrameworkCore;
++using TAIH.Seguridad.Api.Contracts;
++using TAIH.Seguridad.Infrastructure.Persistence.Lectura;
++
++namespace TAIH.Seguridad.Api.Controllers;
++
++[ApiController]
++[Authorize]
++[Route("api/catalogos/modulos")]
++public sealed class CatalogoModulosController(SeguridadLecturaContextFactory factory) : ControllerBase
++{
++    [HttpGet]
++    public async Task<IActionResult> Listar(CancellationToken cancellationToken)
++    {
++        await using var db = factory.Crear();
++        var consulta = db.ModulosHospital.AsNoTracking();
++        if (!User.IsInRole("SEG_ADMIN"))
++        {
++            var permitidos = User.FindAll("modulo").Select(x => x.Value).ToArray();
++            consulta = consulta.Where(x => permitidos.Contains(x.Codigo));
++        }
++        var modulos = await consulta.OrderBy(x => x.Codigo)
++            .Select(x => new ModuloResource("modulos", x.Uuid, new ModuloAttributes(x.Codigo, x.Nombre)))
++            .ToListAsync(cancellationToken);
++        return Ok(new { data = modulos });
++    }
++}
++
++public sealed record ModuloAttributes(string Codigo, string Nombre);
++public sealed record ModuloResource(string Type, Guid Id, ModuloAttributes Attributes);
+diff --git a/src/TAIH.Seguridad.Api/Program.cs b/src/TAIH.Seguridad.Api/Program.cs
+index 86d89d7bc6b2fde7ab094b032e4326083545a0d3..995ea8f4ea81e70f1044b131fca510953f1b6f18 100644
+--- a/src/TAIH.Seguridad.Api/Program.cs
++++ b/src/TAIH.Seguridad.Api/Program.cs
+@@ -14,12 +14,19 @@ using TAIH.Seguridad.Api.Auth.Sso;
+ using TAIH.Seguridad.Api.Controllers;
+ using TAIH.Seguridad.Api.Auditoria;
+ using TAIH.Seguridad.Application.Auditoria;
++using Microsoft.AspNetCore.DataProtection;
+ 
+ var builder = WebApplication.CreateBuilder(args);
+ 
+ // Add services to the container.
+ 
+ builder.Services.AddControllers();
++// Cookies SSO: claves fuera del filesystem de solo lectura del contenedor.
++// En despliegues reales proteger además el volumen y las claves en reposo.
++var rutaClavesSso = builder.Configuration["DataProtection:KeyRingPath"];
++if (!string.IsNullOrWhiteSpace(rutaClavesSso))
++    builder.Services.AddDataProtection().SetApplicationName("TAIH.Seguridad")
++        .PersistKeysToFileSystem(new DirectoryInfo(rutaClavesSso));
+ builder.Services.Configure<Microsoft.AspNetCore.Mvc.ApiBehaviorOptions>(options =>
+ {
+     options.InvalidModelStateResponseFactory = context =>
+diff --git a/src/TAIH.Seguridad.Application/Aplicaciones/Aplicaciones.cs b/src/TAIH.Seguridad.Application/Aplicaciones/Aplicaciones.cs
+index ebc5bcea3fd4c02bd25e05f150a16673983f313d..1a4fee3b0bebe81eb93275977fa22815ae4b3d17 100644
+--- a/src/TAIH.Seguridad.Application/Aplicaciones/Aplicaciones.cs
++++ b/src/TAIH.Seguridad.Application/Aplicaciones/Aplicaciones.cs
+@@ -79,7 +79,9 @@ public sealed class RegistrarAplicacionValidator : AbstractValidator<RegistrarAp
+         RuleFor(x => x.ClientId).NotEmpty().Matches("^[a-z0-9][a-z0-9-]{2,59}$")
+             .WithMessage("client_id: 3 a 60 caracteres en minúsculas, números o guion (ej. expediente-web).");
+         RuleFor(x => x.Nombre).NotEmpty().MaximumLength(120);
+-        RuleFor(x => x.Modulo).NotEmpty().MaximumLength(10).Matches("^[A-Za-z0-9]+$");
++        RuleFor(x => x.Modulo).NotEmpty().MaximumLength(10).Matches("^[A-Za-z0-9]+$")
++            .Must(ModuloHospital.EsCodigoConocido)
++            .WithMessage("El módulo debe pertenecer al catálogo hospitalario.");
+         RuleFor(x => x.Tipo).Must(t => t is AplicacionCliente.TipoConfidencial or AplicacionCliente.TipoPublica)
+             .WithMessage("tipo debe ser CONFIDENCIAL o PUBLICA.");
+         RuleFor(x => x).Must(x => x.PermiteClientCredentials || x.PermiteAuthorizationCode)
+diff --git a/src/TAIH.Seguridad.Application/Auth/CreateRoleCommand.cs b/src/TAIH.Seguridad.Application/Auth/CreateRoleCommand.cs
+index c6f8ca2d9810ffac9a64b319c05a767a5afc7189..e43875b12926b4aca77df50992fc0ab3c2102159 100644
+--- a/src/TAIH.Seguridad.Application/Auth/CreateRoleCommand.cs
++++ b/src/TAIH.Seguridad.Application/Auth/CreateRoleCommand.cs
+@@ -9,7 +9,9 @@ public sealed class CreateRoleValidator : AbstractValidator<CreateRoleCommand>
+ {
+     public CreateRoleValidator()
+     {
+-        RuleFor(x => x.Modulo).NotEmpty().MaximumLength(10).Matches("^[A-Za-z0-9]+$");
++        RuleFor(x => x.Modulo).NotEmpty().MaximumLength(10).Matches("^[A-Za-z0-9]+$")
++            .Must(TAIH.Seguridad.Domain.Entities.ModuloHospital.EsCodigoConocido)
++            .WithMessage("El módulo debe pertenecer al catálogo hospitalario.");
+         RuleFor(x => x.Codigo).NotEmpty().MaximumLength(50).Matches("^[A-Za-z0-9_-]+$");
+         RuleFor(x => x.Nombre).NotEmpty().MaximumLength(100);
+     }
+diff --git a/src/TAIH.Seguridad.Domain/Entities/ModuloHospital.cs b/src/TAIH.Seguridad.Domain/Entities/ModuloHospital.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..c2b20d68a6ec95b1209cd8299a0b7ce171e0354a
+--- /dev/null
++++ b/src/TAIH.Seguridad.Domain/Entities/ModuloHospital.cs
+@@ -0,0 +1,33 @@
++namespace TAIH.Seguridad.Domain.Entities;
++
++/// <summary>Identidad pública estable del módulo; el código conserva el contrato JWT existente.</summary>
++public sealed class ModuloHospital
++{
++    private ModuloHospital() { }
++
++    public Guid Uuid { get; private set; }
++    public string Codigo { get; private set; } = string.Empty;
++    public string Nombre { get; private set; } = string.Empty;
++
++    public static bool EsCodigoConocido(string? codigo) =>
++        CatalogoInicial.Any(x => string.Equals(x.Codigo, codigo, StringComparison.OrdinalIgnoreCase));
++
++    // Propuesta local versionada. Antes de integrar, los equipos deben ratificar estos UUID.
++    public static IReadOnlyList<ModuloHospital> CatalogoInicial { get; } = Array.AsReadOnly(new[]
++    {
++        Crear("ae5f9022-0a87-4a72-962e-1f0d53526001", "SEG", "Seguridad informática"),
++        Crear("ae5f9022-0a87-4a72-962e-1f0d53526002", "URG", "Urgencias"),
++        Crear("ae5f9022-0a87-4a72-962e-1f0d53526003", "ALM", "Almacén"),
++        Crear("ae5f9022-0a87-4a72-962e-1f0d53526004", "BS", "Banco de sangre"),
++        Crear("ae5f9022-0a87-4a72-962e-1f0d53526005", "CE", "Consulta externa"),
++        Crear("ae5f9022-0a87-4a72-962e-1f0d53526006", "EXP", "Expediente clínico"),
++        Crear("ae5f9022-0a87-4a72-962e-1f0d53526007", "IMG", "Imagenología"),
++        Crear("ae5f9022-0a87-4a72-962e-1f0d53526008", "HOS", "Piso hospitalario"),
++        Crear("ae5f9022-0a87-4a72-962e-1f0d53526009", "QX", "Quirófano"),
++        Crear("ae5f9022-0a87-4a72-962e-1f0d53526010", "FAR", "Farmacia"),
++        Crear("ae5f9022-0a87-4a72-962e-1f0d53526011", "TS", "Trabajo social")
++    });
++
++    private static ModuloHospital Crear(string uuid, string codigo, string nombre) =>
++        new() { Uuid = Guid.Parse(uuid), Codigo = codigo, Nombre = nombre };
++}
+diff --git a/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.Designer.cs b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.Designer.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..4845e54c06f742333ca349e1d6b43d486f6cec1c
+--- /dev/null
++++ b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.Designer.cs
+@@ -0,0 +1,863 @@
++﻿// <auto-generated />
++using System;
++using System.Collections.Generic;
++using Microsoft.EntityFrameworkCore;
++using Microsoft.EntityFrameworkCore.Infrastructure;
++using Microsoft.EntityFrameworkCore.Migrations;
++using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
++using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
++using TAIH.Seguridad.Infrastructure.Persistence;
++
++#nullable disable
++
++namespace TAIH.Seguridad.Infrastructure.Persistence.Migrations
++{
++    [DbContext(typeof(SeguridadDbContext))]
++    [Migration("20261212072658_CatalogoModulosHospital")]
++    partial class CatalogoModulosHospital
++    {
++        /// <inheritdoc />
++        protected override void BuildTargetModel(ModelBuilder modelBuilder)
++        {
++#pragma warning disable 612, 618
++            modelBuilder
++                .HasDefaultSchema("seguridad")
++                .HasAnnotation("ProductVersion", "10.0.16")
++                .HasAnnotation("Relational:MaxIdentifierLength", 63);
++
++            NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.AlertaSeguridad", b =>
++                {
++                    b.Property<Guid>("Id")
++                        .HasColumnType("uuid")
++                        .HasColumnName("id");
++
++                    b.Property<DateTime?>("AtendidaUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("atendida_utc");
++
++                    b.Property<string>("Codigo")
++                        .IsRequired()
++                        .HasMaxLength(80)
++                        .HasColumnType("character varying(80)")
++                        .HasColumnName("codigo");
++
++                    b.Property<string>("Descripcion")
++                        .IsRequired()
++                        .HasMaxLength(4000)
++                        .HasColumnType("character varying(4000)")
++                        .HasColumnName("descripcion");
++
++                    b.Property<string>("Estado")
++                        .IsRequired()
++                        .HasMaxLength(30)
++                        .HasColumnType("character varying(30)")
++                        .HasColumnName("estado");
++
++                    b.Property<DateTime>("GeneradaUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("generada_utc");
++
++                    b.Property<Guid?>("IncidenteId")
++                        .HasColumnType("uuid")
++                        .HasColumnName("incidente_id");
++
++                    b.Property<string>("Origen")
++                        .IsRequired()
++                        .HasMaxLength(100)
++                        .HasColumnType("character varying(100)")
++                        .HasColumnName("origen");
++
++                    b.Property<string>("Severidad")
++                        .IsRequired()
++                        .HasMaxLength(30)
++                        .HasColumnType("character varying(30)")
++                        .HasColumnName("severidad");
++
++                    b.HasKey("Id");
++
++                    b.HasIndex("IncidenteId");
++
++                    b.HasIndex("Estado", "GeneradaUtc");
++
++                    b.ToTable("alerta_seguridad", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.AplicacionCliente", b =>
++                {
++                    b.Property<Guid>("Id")
++                        .HasColumnType("uuid")
++                        .HasColumnName("id");
++
++                    b.Property<bool>("Activo")
++                        .HasColumnType("boolean")
++                        .HasColumnName("activo");
++
++                    b.Property<string>("ClientId")
++                        .IsRequired()
++                        .HasMaxLength(60)
++                        .HasColumnType("character varying(60)")
++                        .HasColumnName("client_id");
++
++                    b.Property<DateTime>("CreadoUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("creado_utc");
++
++                    b.Property<string>("Modulo")
++                        .IsRequired()
++                        .HasMaxLength(10)
++                        .HasColumnType("character varying(10)")
++                        .HasColumnName("modulo");
++
++                    b.Property<string>("Nombre")
++                        .IsRequired()
++                        .HasMaxLength(120)
++                        .HasColumnType("character varying(120)")
++                        .HasColumnName("nombre");
++
++                    b.Property<bool>("PermiteAuthorizationCode")
++                        .HasColumnType("boolean")
++                        .HasColumnName("permite_authorization_code");
++
++                    b.Property<bool>("PermiteClientCredentials")
++                        .HasColumnType("boolean")
++                        .HasColumnName("permite_client_credentials");
++
++                    b.Property<string>("SecretoHash")
++                        .HasMaxLength(100)
++                        .HasColumnType("character varying(100)")
++                        .HasColumnName("secreto_hash");
++
++                    b.Property<DateTime?>("SecretoRotadoUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("secreto_rotado_utc");
++
++                    b.Property<string>("Tipo")
++                        .IsRequired()
++                        .HasMaxLength(15)
++                        .HasColumnType("character varying(15)")
++                        .HasColumnName("tipo");
++
++                    b.PrimitiveCollection<List<string>>("UrisCierreSesion")
++                        .IsRequired()
++                        .HasColumnType("text[]")
++                        .HasColumnName("uris_cierre_sesion");
++
++                    b.PrimitiveCollection<List<string>>("UrisRetorno")
++                        .IsRequired()
++                        .HasColumnType("text[]")
++                        .HasColumnName("uris_retorno");
++
++                    b.Property<string>("UrlInicio")
++                        .HasMaxLength(300)
++                        .HasColumnType("character varying(300)")
++                        .HasColumnName("url_inicio");
++
++                    b.HasKey("Id");
++
++                    b.HasIndex("ClientId")
++                        .IsUnique();
++
++                    b.HasIndex("Modulo");
++
++                    b.ToTable("aplicacion_cliente", "seguridad", t =>
++                        {
++                            t.HasCheckConstraint("ck_aplicacion_secreto", "(tipo = 'CONFIDENCIAL' AND secreto_hash IS NOT NULL) OR (tipo = 'PUBLICA' AND secreto_hash IS NULL AND NOT permite_client_credentials)");
++
++                            t.HasCheckConstraint("ck_aplicacion_tipo", "tipo IN ('CONFIDENCIAL','PUBLICA')");
++                        });
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.BitacoraActividad", b =>
++                {
++                    b.Property<Guid>("Id")
++                        .HasColumnType("uuid")
++                        .HasColumnName("id");
++
++                    b.Property<string>("Accion")
++                        .IsRequired()
++                        .HasMaxLength(120)
++                        .HasColumnType("character varying(120)")
++                        .HasColumnName("accion");
++
++                    b.Property<string>("ActorExternoId")
++                        .HasMaxLength(200)
++                        .HasColumnType("character varying(200)")
++                        .HasColumnName("actor_externo_id");
++
++                    b.Property<string>("DetallesJson")
++                        .HasColumnType("jsonb")
++                        .HasColumnName("detalles");
++
++                    b.Property<DateTime>("FechaUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("fecha_utc");
++
++                    b.Property<string>("ModuloOrigen")
++                        .IsRequired()
++                        .HasMaxLength(10)
++                        .HasColumnType("character varying(10)")
++                        .HasColumnName("modulo_origen");
++
++                    b.Property<string>("Recurso")
++                        .HasMaxLength(300)
++                        .HasColumnType("character varying(300)")
++                        .HasColumnName("recurso");
++
++                    b.Property<string>("Resultado")
++                        .IsRequired()
++                        .HasMaxLength(30)
++                        .HasColumnType("character varying(30)")
++                        .HasColumnName("resultado");
++
++                    b.Property<string>("TipoActor")
++                        .IsRequired()
++                        .HasMaxLength(20)
++                        .HasColumnType("character varying(20)")
++                        .HasColumnName("tipo_actor");
++
++                    b.Property<Guid?>("UsuarioId")
++                        .HasColumnType("uuid")
++                        .HasColumnName("usuario_id");
++
++                    b.HasKey("Id");
++
++                    b.HasIndex("FechaUtc");
++
++                    b.HasIndex("UsuarioId");
++
++                    b.HasIndex("ModuloOrigen", "FechaUtc");
++
++                    b.ToTable("bitacora_actividad", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.EventoSeguridad", b =>
++                {
++                    b.Property<Guid>("Id")
++                        .HasColumnType("uuid")
++                        .HasColumnName("id");
++
++                    b.Property<string>("DatosJson")
++                        .HasColumnType("jsonb")
++                        .HasColumnName("datos");
++
++                    b.Property<string>("EstadoProcesamiento")
++                        .IsRequired()
++                        .HasMaxLength(30)
++                        .HasColumnType("character varying(30)")
++                        .HasColumnName("estado_procesamiento");
++
++                    b.Property<string>("ModuloOrigen")
++                        .IsRequired()
++                        .HasMaxLength(10)
++                        .HasColumnType("character varying(10)")
++                        .HasColumnName("modulo_origen");
++
++                    b.Property<DateTime>("RecibidoUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("recibido_utc");
++
++                    b.Property<string>("ReferenciaExterna")
++                        .IsRequired()
++                        .HasMaxLength(200)
++                        .HasColumnType("character varying(200)")
++                        .HasColumnName("referencia_externa");
++
++                    b.Property<string>("Tipo")
++                        .IsRequired()
++                        .HasMaxLength(100)
++                        .HasColumnType("character varying(100)")
++                        .HasColumnName("tipo");
++
++                    b.HasKey("Id");
++
++                    b.HasIndex("EstadoProcesamiento", "RecibidoUtc");
++
++                    b.HasIndex("ModuloOrigen", "ReferenciaExterna")
++                        .IsUnique();
++
++                    b.ToTable("evento_seguridad", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.HallazgoSeguridad", b =>
++                {
++                    b.Property<Guid>("Id")
++                        .HasColumnType("uuid")
++                        .HasColumnName("id");
++
++                    b.Property<string>("DetallesJson")
++                        .HasColumnType("jsonb")
++                        .HasColumnName("detalles");
++
++                    b.Property<DateTime>("DetectadoUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("detectado_utc");
++
++                    b.Property<string>("Estado")
++                        .IsRequired()
++                        .HasMaxLength(30)
++                        .HasColumnType("character varying(30)")
++                        .HasColumnName("estado");
++
++                    b.Property<string>("Referencia")
++                        .IsRequired()
++                        .HasMaxLength(300)
++                        .HasColumnType("character varying(300)")
++                        .HasColumnName("referencia");
++
++                    b.Property<DateTime?>("ResueltoUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("resuelto_utc");
++
++                    b.Property<string>("Severidad")
++                        .IsRequired()
++                        .HasMaxLength(30)
++                        .HasColumnType("character varying(30)")
++                        .HasColumnName("severidad");
++
++                    b.Property<string>("Tipo")
++                        .IsRequired()
++                        .HasMaxLength(30)
++                        .HasColumnType("character varying(30)")
++                        .HasColumnName("tipo");
++
++                    b.Property<string>("Titulo")
++                        .IsRequired()
++                        .HasMaxLength(200)
++                        .HasColumnType("character varying(200)")
++                        .HasColumnName("titulo");
++
++                    b.HasKey("Id");
++
++                    b.HasIndex("Estado", "Severidad");
++
++                    b.HasIndex("Tipo", "Referencia")
++                        .IsUnique();
++
++                    b.ToTable("hallazgo_seguridad", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.IncidenteSeguridad", b =>
++                {
++                    b.Property<Guid>("Id")
++                        .HasColumnType("uuid")
++                        .HasColumnName("id");
++
++                    b.Property<DateTime?>("CerradoUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("cerrado_utc");
++
++                    b.Property<string>("Codigo")
++                        .IsRequired()
++                        .HasMaxLength(80)
++                        .HasColumnType("character varying(80)")
++                        .HasColumnName("codigo");
++
++                    b.Property<string>("Descripcion")
++                        .IsRequired()
++                        .HasMaxLength(4000)
++                        .HasColumnType("character varying(4000)")
++                        .HasColumnName("descripcion");
++
++                    b.Property<DateTime>("DetectadoUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("detectado_utc");
++
++                    b.Property<string>("Estado")
++                        .IsRequired()
++                        .HasMaxLength(30)
++                        .HasColumnType("character varying(30)")
++                        .HasColumnName("estado");
++
++                    b.Property<string>("Severidad")
++                        .IsRequired()
++                        .HasMaxLength(30)
++                        .HasColumnType("character varying(30)")
++                        .HasColumnName("severidad");
++
++                    b.Property<string>("Titulo")
++                        .IsRequired()
++                        .HasMaxLength(200)
++                        .HasColumnType("character varying(200)")
++                        .HasColumnName("titulo");
++
++                    b.HasKey("Id");
++
++                    b.HasIndex("Codigo")
++                        .IsUnique();
++
++                    b.HasIndex("Estado", "Severidad");
++
++                    b.ToTable("incidente_seguridad", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.ModuloHospital", b =>
++                {
++                    b.Property<Guid>("Uuid")
++                        .HasColumnType("uuid")
++                        .HasColumnName("uuid");
++
++                    b.Property<string>("Codigo")
++                        .IsRequired()
++                        .HasMaxLength(10)
++                        .HasColumnType("character varying(10)")
++                        .HasColumnName("codigo");
++
++                    b.Property<string>("Nombre")
++                        .IsRequired()
++                        .HasMaxLength(120)
++                        .HasColumnType("character varying(120)")
++                        .HasColumnName("nombre");
++
++                    b.HasKey("Uuid");
++
++                    b.ToTable("modulo", "seguridad", t =>
++                        {
++                            t.HasCheckConstraint("ck_modulo_codigo", "codigo ~ '^[A-Z][A-Z0-9]{1,9}$'");
++                        });
++
++                    b.HasData(
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526001"),
++                            Codigo = "SEG",
++                            Nombre = "Seguridad informática"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526002"),
++                            Codigo = "URG",
++                            Nombre = "Urgencias"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526003"),
++                            Codigo = "ALM",
++                            Nombre = "Almacén"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526004"),
++                            Codigo = "BS",
++                            Nombre = "Banco de sangre"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526005"),
++                            Codigo = "CE",
++                            Nombre = "Consulta externa"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526006"),
++                            Codigo = "EXP",
++                            Nombre = "Expediente clínico"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526007"),
++                            Codigo = "IMG",
++                            Nombre = "Imagenología"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526008"),
++                            Codigo = "HOS",
++                            Nombre = "Piso hospitalario"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526009"),
++                            Codigo = "QX",
++                            Nombre = "Quirófano"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526010"),
++                            Codigo = "FAR",
++                            Nombre = "Farmacia"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526011"),
++                            Codigo = "TS",
++                            Nombre = "Trabajo social"
++                        });
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.Permiso", b =>
++                {
++                    b.Property<Guid>("Id")
++                        .HasColumnType("uuid")
++                        .HasColumnName("id");
++
++                    b.Property<string>("Codigo")
++                        .IsRequired()
++                        .HasMaxLength(80)
++                        .HasColumnType("character varying(80)")
++                        .HasColumnName("codigo");
++
++                    b.Property<string>("Descripcion")
++                        .HasMaxLength(500)
++                        .HasColumnType("character varying(500)")
++                        .HasColumnName("descripcion");
++
++                    b.Property<string>("Modulo")
++                        .IsRequired()
++                        .HasMaxLength(10)
++                        .HasColumnType("character varying(10)")
++                        .HasColumnName("modulo");
++
++                    b.Property<string>("Nombre")
++                        .IsRequired()
++                        .HasMaxLength(120)
++                        .HasColumnType("character varying(120)")
++                        .HasColumnName("nombre");
++
++                    b.HasKey("Id");
++
++                    b.HasIndex("Modulo", "Codigo")
++                        .IsUnique();
++
++                    b.ToTable("permiso", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.ResultadoPruebaSeguridad", b =>
++                {
++                    b.Property<Guid>("Id")
++                        .HasColumnType("uuid")
++                        .HasColumnName("id");
++
++                    b.Property<string>("DetallesJson")
++                        .HasColumnType("jsonb")
++                        .HasColumnName("detalles");
++
++                    b.Property<DateTime>("EjecutadaUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("ejecutada_utc");
++
++                    b.Property<string>("IdentificadorPrueba")
++                        .IsRequired()
++                        .HasMaxLength(200)
++                        .HasColumnType("character varying(200)")
++                        .HasColumnName("identificador_prueba");
++
++                    b.Property<string>("Resultado")
++                        .IsRequired()
++                        .HasMaxLength(30)
++                        .HasColumnType("character varying(30)")
++                        .HasColumnName("resultado");
++
++                    b.Property<string>("Tipo")
++                        .IsRequired()
++                        .HasMaxLength(50)
++                        .HasColumnType("character varying(50)")
++                        .HasColumnName("tipo");
++
++                    b.HasKey("Id");
++
++                    b.HasIndex("EjecutadaUtc");
++
++                    b.ToTable("resultado_prueba_seguridad", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.Rol", b =>
++                {
++                    b.Property<Guid>("Id")
++                        .ValueGeneratedOnAdd()
++                        .HasColumnType("uuid")
++                        .HasColumnName("id");
++
++                    b.Property<string>("Codigo")
++                        .IsRequired()
++                        .HasMaxLength(50)
++                        .HasColumnType("character varying(50)")
++                        .HasColumnName("codigo");
++
++                    b.Property<string>("Modulo")
++                        .IsRequired()
++                        .HasMaxLength(10)
++                        .HasColumnType("character varying(10)")
++                        .HasColumnName("modulo");
++
++                    b.Property<string>("Nombre")
++                        .IsRequired()
++                        .HasMaxLength(100)
++                        .HasColumnType("character varying(100)")
++                        .HasColumnName("nombre");
++
++                    b.HasKey("Id");
++
++                    b.HasIndex("Modulo", "Codigo")
++                        .IsUnique();
++
++                    b.ToTable("rol", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.RolPermiso", b =>
++                {
++                    b.Property<Guid>("RolId")
++                        .HasColumnType("uuid")
++                        .HasColumnName("rol_id");
++
++                    b.Property<Guid>("PermisoId")
++                        .HasColumnType("uuid")
++                        .HasColumnName("permiso_id");
++
++                    b.HasKey("RolId", "PermisoId");
++
++                    b.HasIndex("PermisoId");
++
++                    b.ToTable("rol_permiso", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.SesionUsuario", b =>
++                {
++                    b.Property<Guid>("Id")
++                        .HasColumnType("uuid")
++                        .HasColumnName("id");
++
++                    b.Property<string>("AgenteUsuario")
++                        .HasMaxLength(500)
++                        .HasColumnType("character varying(500)")
++                        .HasColumnName("agente_usuario");
++
++                    b.Property<string>("DireccionIp")
++                        .HasMaxLength(64)
++                        .HasColumnType("character varying(64)")
++                        .HasColumnName("direccion_ip");
++
++                    b.Property<DateTime>("EmitidaUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("emitida_utc");
++
++                    b.Property<DateTime>("ExpiraUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("expira_utc");
++
++                    b.Property<DateTime?>("RevocadaUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("revocada_utc");
++
++                    b.Property<Guid>("UsuarioId")
++                        .HasColumnType("uuid")
++                        .HasColumnName("usuario_id");
++
++                    b.HasKey("Id");
++
++                    b.HasIndex("UsuarioId", "ExpiraUtc");
++
++                    b.ToTable("sesion_usuario", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.Usuario", b =>
++                {
++                    b.Property<Guid>("Id")
++                        .HasColumnType("uuid")
++                        .HasColumnName("id");
++
++                    b.Property<bool>("Activo")
++                        .HasColumnType("boolean")
++                        .HasColumnName("activo");
++
++                    b.Property<DateTime>("ActualizadoUtc")
++                        .ValueGeneratedOnAdd()
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("actualizado_utc")
++                        .HasDefaultValueSql("CURRENT_TIMESTAMP");
++
++                    b.Property<DateTime?>("BloqueadoHastaUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("bloqueado_hasta_utc");
++
++                    b.Property<DateTime>("CreadoUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("creado_utc");
++
++                    b.Property<int>("IntentosFallidos")
++                        .ValueGeneratedOnAdd()
++                        .HasColumnType("integer")
++                        .HasDefaultValue(0)
++                        .HasColumnName("intentos_fallidos");
++
++                    b.Property<string>("NombreUsuario")
++                        .IsRequired()
++                        .HasMaxLength(100)
++                        .HasColumnType("character varying(100)")
++                        .HasColumnName("nombre_usuario");
++
++                    b.Property<string>("PasswordHash")
++                        .IsRequired()
++                        .HasMaxLength(256)
++                        .HasColumnType("character varying(256)")
++                        .HasColumnName("password_hash");
++
++                    b.Property<Guid>("PersonalUuid")
++                        .HasColumnType("uuid")
++                        .HasColumnName("personal_uuid");
++
++                    b.HasKey("Id");
++
++                    b.HasIndex("NombreUsuario")
++                        .IsUnique();
++
++                    b.HasIndex("PersonalUuid")
++                        .IsUnique();
++
++                    b.ToTable("usuario", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.UsuarioRol", b =>
++                {
++                    b.Property<Guid>("UsuarioId")
++                        .HasColumnType("uuid")
++                        .HasColumnName("usuario_id");
++
++                    b.Property<Guid>("RolId")
++                        .HasColumnType("uuid")
++                        .HasColumnName("rol_id");
++
++                    b.Property<bool>("Activo")
++                        .ValueGeneratedOnAdd()
++                        .HasColumnType("boolean")
++                        .HasDefaultValue(true)
++                        .HasColumnName("activo");
++
++                    b.Property<DateTime>("AsignadoUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("asignado_utc");
++
++                    b.Property<DateTime?>("RevocadoUtc")
++                        .HasColumnType("timestamp with time zone")
++                        .HasColumnName("revocado_utc");
++
++                    b.HasKey("UsuarioId", "RolId");
++
++                    b.HasIndex("RolId");
++
++                    b.ToTable("usuario_rol", "seguridad");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.AlertaSeguridad", b =>
++                {
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.IncidenteSeguridad", "Incidente")
++                        .WithMany("Alertas")
++                        .HasForeignKey("IncidenteId")
++                        .OnDelete(DeleteBehavior.SetNull);
++
++                    b.Navigation("Incidente");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.AplicacionCliente", b =>
++                {
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.ModuloHospital", null)
++                        .WithMany()
++                        .HasForeignKey("Modulo")
++                        .HasPrincipalKey("Codigo")
++                        .OnDelete(DeleteBehavior.Restrict)
++                        .IsRequired();
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.BitacoraActividad", b =>
++                {
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.Usuario", "Usuario")
++                        .WithMany()
++                        .HasForeignKey("UsuarioId")
++                        .OnDelete(DeleteBehavior.SetNull);
++
++                    b.Navigation("Usuario");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.Permiso", b =>
++                {
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.ModuloHospital", null)
++                        .WithMany()
++                        .HasForeignKey("Modulo")
++                        .HasPrincipalKey("Codigo")
++                        .OnDelete(DeleteBehavior.Restrict)
++                        .IsRequired();
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.Rol", b =>
++                {
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.ModuloHospital", null)
++                        .WithMany()
++                        .HasForeignKey("Modulo")
++                        .HasPrincipalKey("Codigo")
++                        .OnDelete(DeleteBehavior.Restrict)
++                        .IsRequired();
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.RolPermiso", b =>
++                {
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.Permiso", "Permiso")
++                        .WithMany("Roles")
++                        .HasForeignKey("PermisoId")
++                        .OnDelete(DeleteBehavior.Restrict)
++                        .IsRequired();
++
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.Rol", "Rol")
++                        .WithMany()
++                        .HasForeignKey("RolId")
++                        .OnDelete(DeleteBehavior.Cascade)
++                        .IsRequired();
++
++                    b.Navigation("Permiso");
++
++                    b.Navigation("Rol");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.SesionUsuario", b =>
++                {
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.Usuario", "Usuario")
++                        .WithMany()
++                        .HasForeignKey("UsuarioId")
++                        .OnDelete(DeleteBehavior.Cascade)
++                        .IsRequired();
++
++                    b.Navigation("Usuario");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.UsuarioRol", b =>
++                {
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.Rol", "Rol")
++                        .WithMany("Usuarios")
++                        .HasForeignKey("RolId")
++                        .OnDelete(DeleteBehavior.Restrict)
++                        .IsRequired();
++
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.Usuario", "Usuario")
++                        .WithMany("Roles")
++                        .HasForeignKey("UsuarioId")
++                        .OnDelete(DeleteBehavior.Cascade)
++                        .IsRequired();
++
++                    b.Navigation("Rol");
++
++                    b.Navigation("Usuario");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.IncidenteSeguridad", b =>
++                {
++                    b.Navigation("Alertas");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.Permiso", b =>
++                {
++                    b.Navigation("Roles");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.Rol", b =>
++                {
++                    b.Navigation("Usuarios");
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.Usuario", b =>
++                {
++                    b.Navigation("Roles");
++                });
++#pragma warning restore 612, 618
++        }
++    }
++}
+diff --git a/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.cs b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..9cd2f346156e8c6ec7f04e9a1437b3eea02b9171
+--- /dev/null
++++ b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.cs
+@@ -0,0 +1,116 @@
++﻿using System;
++using Microsoft.EntityFrameworkCore.Migrations;
++
++#nullable disable
++
++#pragma warning disable CA1814 // Prefer jagged arrays over multidimensional
++
++namespace TAIH.Seguridad.Infrastructure.Persistence.Migrations
++{
++    /// <inheritdoc />
++    public partial class CatalogoModulosHospital : Migration
++    {
++        /// <inheritdoc />
++        protected override void Up(MigrationBuilder migrationBuilder)
++        {
++            migrationBuilder.CreateTable(
++                name: "modulo",
++                schema: "seguridad",
++                columns: table => new
++                {
++                    uuid = table.Column<Guid>(type: "uuid", nullable: false),
++                    codigo = table.Column<string>(type: "character varying(10)", maxLength: 10, nullable: false),
++                    nombre = table.Column<string>(type: "character varying(120)", maxLength: 120, nullable: false)
++                },
++                constraints: table =>
++                {
++                    table.PrimaryKey("PK_modulo", x => x.uuid);
++                    table.UniqueConstraint("AK_modulo_codigo", x => x.codigo);
++                    table.CheckConstraint("ck_modulo_codigo", "codigo ~ '^[A-Z][A-Z0-9]{1,9}$'");
++                });
++
++            migrationBuilder.InsertData(
++                schema: "seguridad",
++                table: "modulo",
++                columns: new[] { "uuid", "codigo", "nombre" },
++                values: new object[,]
++                {
++                    { new Guid("ae5f9022-0a87-4a72-962e-1f0d53526001"), "SEG", "Seguridad informática" },
++                    { new Guid("ae5f9022-0a87-4a72-962e-1f0d53526002"), "URG", "Urgencias" },
++                    { new Guid("ae5f9022-0a87-4a72-962e-1f0d53526003"), "ALM", "Almacén" },
++                    { new Guid("ae5f9022-0a87-4a72-962e-1f0d53526004"), "BS", "Banco de sangre" },
++                    { new Guid("ae5f9022-0a87-4a72-962e-1f0d53526005"), "CE", "Consulta externa" },
++                    { new Guid("ae5f9022-0a87-4a72-962e-1f0d53526006"), "EXP", "Expediente clínico" },
++                    { new Guid("ae5f9022-0a87-4a72-962e-1f0d53526007"), "IMG", "Imagenología" },
++                    { new Guid("ae5f9022-0a87-4a72-962e-1f0d53526008"), "HOS", "Piso hospitalario" },
++                    { new Guid("ae5f9022-0a87-4a72-962e-1f0d53526009"), "QX", "Quirófano" },
++                    { new Guid("ae5f9022-0a87-4a72-962e-1f0d53526010"), "FAR", "Farmacia" },
++                    { new Guid("ae5f9022-0a87-4a72-962e-1f0d53526011"), "TS", "Trabajo social" }
++                });
++
++            migrationBuilder.CreateIndex(
++                name: "IX_aplicacion_cliente_modulo",
++                schema: "seguridad",
++                table: "aplicacion_cliente",
++                column: "modulo");
++
++            migrationBuilder.AddForeignKey(
++                name: "FK_aplicacion_cliente_modulo_modulo",
++                schema: "seguridad",
++                table: "aplicacion_cliente",
++                column: "modulo",
++                principalSchema: "seguridad",
++                principalTable: "modulo",
++                principalColumn: "codigo",
++                onDelete: ReferentialAction.Restrict);
++
++            migrationBuilder.AddForeignKey(
++                name: "FK_permiso_modulo_modulo",
++                schema: "seguridad",
++                table: "permiso",
++                column: "modulo",
++                principalSchema: "seguridad",
++                principalTable: "modulo",
++                principalColumn: "codigo",
++                onDelete: ReferentialAction.Restrict);
++
++            migrationBuilder.AddForeignKey(
++                name: "FK_rol_modulo_modulo",
++                schema: "seguridad",
++                table: "rol",
++                column: "modulo",
++                principalSchema: "seguridad",
++                principalTable: "modulo",
++                principalColumn: "codigo",
++                onDelete: ReferentialAction.Restrict);
++        }
++
++        /// <inheritdoc />
++        protected override void Down(MigrationBuilder migrationBuilder)
++        {
++            migrationBuilder.DropForeignKey(
++                name: "FK_aplicacion_cliente_modulo_modulo",
++                schema: "seguridad",
++                table: "aplicacion_cliente");
++
++            migrationBuilder.DropForeignKey(
++                name: "FK_permiso_modulo_modulo",
++                schema: "seguridad",
++                table: "permiso");
++
++            migrationBuilder.DropForeignKey(
++                name: "FK_rol_modulo_modulo",
++                schema: "seguridad",
++                table: "rol");
++
++            migrationBuilder.DropTable(
++                name: "modulo",
++                schema: "seguridad");
++
++            migrationBuilder.DropIndex(
++                name: "IX_aplicacion_cliente_modulo",
++                schema: "seguridad",
++                table: "aplicacion_cliente");
++        }
++    }
++}
+diff --git a/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/SeguridadDbContextModelSnapshot.cs b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/SeguridadDbContextModelSnapshot.cs
+index e48fe44f59eebe7b42d7772bfb55e909c8fc8256..e0f5c829c5dd933cb4172b0ab653e94a0de8f50c 100644
+--- a/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/SeguridadDbContextModelSnapshot.cs
++++ b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/SeguridadDbContextModelSnapshot.cs
+@@ -156,6 +156,8 @@ namespace TAIH.Seguridad.Infrastructure.Persistence.Migrations
+                     b.HasIndex("ClientId")
+                         .IsUnique();
+ 
++                    b.HasIndex("Modulo");
++
+                     b.ToTable("aplicacion_cliente", "seguridad", t =>
+                         {
+                             t.HasCheckConstraint("ck_aplicacion_secreto", "(tipo = 'CONFIDENCIAL' AND secreto_hash IS NOT NULL) OR (tipo = 'PUBLICA' AND secreto_hash IS NULL AND NOT permite_client_credentials)");
+@@ -387,6 +389,100 @@ namespace TAIH.Seguridad.Infrastructure.Persistence.Migrations
+                     b.ToTable("incidente_seguridad", "seguridad");
+                 });
+ 
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.ModuloHospital", b =>
++                {
++                    b.Property<Guid>("Uuid")
++                        .HasColumnType("uuid")
++                        .HasColumnName("uuid");
++
++                    b.Property<string>("Codigo")
++                        .IsRequired()
++                        .HasMaxLength(10)
++                        .HasColumnType("character varying(10)")
++                        .HasColumnName("codigo");
++
++                    b.Property<string>("Nombre")
++                        .IsRequired()
++                        .HasMaxLength(120)
++                        .HasColumnType("character varying(120)")
++                        .HasColumnName("nombre");
++
++                    b.HasKey("Uuid");
++
++                    b.ToTable("modulo", "seguridad", t =>
++                        {
++                            t.HasCheckConstraint("ck_modulo_codigo", "codigo ~ '^[A-Z][A-Z0-9]{1,9}$'");
++                        });
++
++                    b.HasData(
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526001"),
++                            Codigo = "SEG",
++                            Nombre = "Seguridad informática"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526002"),
++                            Codigo = "URG",
++                            Nombre = "Urgencias"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526003"),
++                            Codigo = "ALM",
++                            Nombre = "Almacén"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526004"),
++                            Codigo = "BS",
++                            Nombre = "Banco de sangre"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526005"),
++                            Codigo = "CE",
++                            Nombre = "Consulta externa"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526006"),
++                            Codigo = "EXP",
++                            Nombre = "Expediente clínico"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526007"),
++                            Codigo = "IMG",
++                            Nombre = "Imagenología"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526008"),
++                            Codigo = "HOS",
++                            Nombre = "Piso hospitalario"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526009"),
++                            Codigo = "QX",
++                            Nombre = "Quirófano"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526010"),
++                            Codigo = "FAR",
++                            Nombre = "Farmacia"
++                        },
++                        new
++                        {
++                            Uuid = new Guid("ae5f9022-0a87-4a72-962e-1f0d53526011"),
++                            Codigo = "TS",
++                            Nombre = "Trabajo social"
++                        });
++                });
++
+             modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.Permiso", b =>
+                 {
+                     b.Property<Guid>("Id")
+@@ -650,6 +746,16 @@ namespace TAIH.Seguridad.Infrastructure.Persistence.Migrations
+                     b.Navigation("Incidente");
+                 });
+ 
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.AplicacionCliente", b =>
++                {
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.ModuloHospital", null)
++                        .WithMany()
++                        .HasForeignKey("Modulo")
++                        .HasPrincipalKey("Codigo")
++                        .OnDelete(DeleteBehavior.Restrict)
++                        .IsRequired();
++                });
++
+             modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.BitacoraActividad", b =>
+                 {
+                     b.HasOne("TAIH.Seguridad.Domain.Entities.Usuario", "Usuario")
+@@ -660,6 +766,26 @@ namespace TAIH.Seguridad.Infrastructure.Persistence.Migrations
+                     b.Navigation("Usuario");
+                 });
+ 
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.Permiso", b =>
++                {
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.ModuloHospital", null)
++                        .WithMany()
++                        .HasForeignKey("Modulo")
++                        .HasPrincipalKey("Codigo")
++                        .OnDelete(DeleteBehavior.Restrict)
++                        .IsRequired();
++                });
++
++            modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.Rol", b =>
++                {
++                    b.HasOne("TAIH.Seguridad.Domain.Entities.ModuloHospital", null)
++                        .WithMany()
++                        .HasForeignKey("Modulo")
++                        .HasPrincipalKey("Codigo")
++                        .OnDelete(DeleteBehavior.Restrict)
++                        .IsRequired();
++                });
++
+             modelBuilder.Entity("TAIH.Seguridad.Domain.Entities.RolPermiso", b =>
+                 {
+                     b.HasOne("TAIH.Seguridad.Domain.Entities.Permiso", "Permiso")
+diff --git a/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs b/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs
+index 783aa13e1558f211f908a44cee9114f638710962..d30e4775eaf06812e484265fbbf39a3fa32df5ef 100644
+--- a/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs
++++ b/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs
+@@ -5,6 +5,7 @@ namespace TAIH.Seguridad.Infrastructure.Persistence;
+ 
+ public sealed class SeguridadDbContext(DbContextOptions<SeguridadDbContext> options) : DbContext(options)
+ {
++    public DbSet<ModuloHospital> ModulosHospital => Set<ModuloHospital>();
+     public DbSet<Usuario> Usuarios => Set<Usuario>();
+     public DbSet<Rol> Roles => Set<Rol>();
+     public DbSet<UsuarioRol> UsuariosRoles => Set<UsuarioRol>();
+@@ -23,6 +24,26 @@ public sealed class SeguridadDbContext(DbContextOptions<SeguridadDbContext> opti
+     {
+         modelBuilder.HasDefaultSchema("seguridad");
+ 
++        modelBuilder.Entity<ModuloHospital>(entity =>
++        {
++            entity.ToTable("modulo");
++            entity.HasKey(x => x.Uuid);
++            entity.Property(x => x.Uuid).HasColumnName("uuid").ValueGeneratedNever();
++            entity.Property(x => x.Codigo).HasColumnName("codigo").HasMaxLength(10).IsRequired();
++            entity.Property(x => x.Nombre).HasColumnName("nombre").HasMaxLength(120).IsRequired();
++            entity.HasAlternateKey(x => x.Codigo);
++            entity.HasData(ModuloHospital.CatalogoInicial);
++            entity.ToTable(t => t.HasCheckConstraint("ck_modulo_codigo", "codigo ~ '^[A-Z][A-Z0-9]{1,9}$'"));
++        });
++
++        // Conserva las columnas y claims de módulo existentes; agrega integridad por código.
++        modelBuilder.Entity<Rol>().HasOne<ModuloHospital>().WithMany()
++            .HasForeignKey(x => x.Modulo).HasPrincipalKey(x => x.Codigo).OnDelete(DeleteBehavior.Restrict);
++        modelBuilder.Entity<Permiso>().HasOne<ModuloHospital>().WithMany()
++            .HasForeignKey(x => x.Modulo).HasPrincipalKey(x => x.Codigo).OnDelete(DeleteBehavior.Restrict);
++        modelBuilder.Entity<AplicacionCliente>().HasOne<ModuloHospital>().WithMany()
++            .HasForeignKey(x => x.Modulo).HasPrincipalKey(x => x.Codigo).OnDelete(DeleteBehavior.Restrict);
++
+         modelBuilder.Entity<Usuario>(entity =>
+         {
+             entity.ToTable("usuario");
+diff --git a/tests/TAIH.Seguridad.IntegrationTests/BitacoraIntegracionTests.cs b/tests/TAIH.Seguridad.IntegrationTests/BitacoraIntegracionTests.cs
+index db1c02b74a0b88f3dafb5e13e5a5e1f1b560a8a0..dbf6f87667f6b428f1eedc3a0c70c062fac6b0d9 100644
+--- a/tests/TAIH.Seguridad.IntegrationTests/BitacoraIntegracionTests.cs
++++ b/tests/TAIH.Seguridad.IntegrationTests/BitacoraIntegracionTests.cs
+@@ -28,7 +28,7 @@ public sealed class BitacoraIntegracionTests(PostgresApiFixture fixture)
+         var codigo = $"BIT_{Guid.NewGuid():N}"[..12];
+         using (var crear = new HttpRequestMessage(HttpMethod.Post, "/api/roles")
+                {
+-                   Content = JsonContent.Create(new { modulo = "ITEST", codigo, nombre = "Rol de bitácora" })
++                   Content = JsonContent.Create(new { modulo = "URG", codigo, nombre = "Rol de bitácora" })
+                })
+         {
+             crear.Headers.Authorization = new AuthenticationHeaderValue("Bearer", adminToken);
+@@ -60,7 +60,7 @@ public sealed class BitacoraIntegracionTests(PostgresApiFixture fixture)
+         Assert.NotEmpty(await ConsultarAsync(adminToken, $"accion=TOKEN_INVALIDO&resultado=FALLO&desde={desde}"));
+ 
+         var rolCreado = await ConsultarAsync(adminToken, $"accion=ROL_CREADO&actor={fixture.AdminUsername}&desde={desde}");
+-        Assert.Contains(rolCreado, a => a.GetProperty("detalles").GetProperty("rol").GetString() == $"ITEST_{codigo}".ToUpperInvariant());
++        Assert.Contains(rolCreado, a => a.GetProperty("detalles").GetProperty("rol").GetString() == $"URG_{codigo}".ToUpperInvariant());
+ 
+         // De la más reciente a la más antigua.
+         var todas = await ConsultarAsync(adminToken, $"desde={desde}&tamanoPagina=200");
+diff --git a/tests/TAIH.Seguridad.IntegrationTests/CatalogoModulosIntegracionTests.cs b/tests/TAIH.Seguridad.IntegrationTests/CatalogoModulosIntegracionTests.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..8c2af20e52faafe6530b66e3bf2de83ce01e743d
+--- /dev/null
++++ b/tests/TAIH.Seguridad.IntegrationTests/CatalogoModulosIntegracionTests.cs
+@@ -0,0 +1,81 @@
++using System.Net;
++using System.Net.Http.Headers;
++using System.Net.Http.Json;
++using System.Text.Json;
++using Microsoft.EntityFrameworkCore;
++using Npgsql;
++using TAIH.Seguridad.Domain.Entities;
++using TAIH.Seguridad.Infrastructure.Persistence;
++
++namespace TAIH.Seguridad.IntegrationTests;
++
++[Collection(PostgresApiCollection.Name)]
++public sealed class CatalogoModulosIntegracionTests(PostgresApiFixture fixture)
++{
++    [PostgresFact]
++    public async Task Admin_ModuloDesconocidoResponde400ConContratoDeErrores()
++    {
++        using var request = new HttpRequestMessage(HttpMethod.Post, "/api/roles")
++        {
++            Content = JsonContent.Create(new { modulo = "INVALIDO", codigo = "MEDICO", nombre = "Prueba" })
++        };
++        request.Headers.Authorization = new AuthenticationHeaderValue("Bearer",
++            await fixture.GetTokenAsync(fixture.AdminUsername, fixture.AdminPassword));
++        using var response = await fixture.Client.SendAsync(request);
++        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
++        using var json = JsonDocument.Parse(await response.Content.ReadAsStringAsync());
++        Assert.All(json.RootElement.GetProperty("errors").EnumerateArray(),
++            error => Assert.Equal(400, error.GetProperty("status").GetInt32()));
++    }
++
++    [PostgresFact]
++    public async Task Catalogo_RequiereAutenticacion_YAdminVeOnceUUIDSinIDsNumericos()
++    {
++        using var anonima = await fixture.Client.GetAsync("/api/catalogos/modulos");
++        Assert.Equal(HttpStatusCode.Unauthorized, anonima.StatusCode);
++        using var request = new HttpRequestMessage(HttpMethod.Get, "/api/catalogos/modulos");
++        request.Headers.Authorization = new AuthenticationHeaderValue("Bearer",
++            await fixture.GetTokenAsync(fixture.AdminUsername, fixture.AdminPassword));
++        using var response = await fixture.Client.SendAsync(request);
++        response.EnsureSuccessStatusCode();
++        using var json = JsonDocument.Parse(await response.Content.ReadAsStringAsync());
++        var data = json.RootElement.GetProperty("data").EnumerateArray().ToArray();
++        Assert.Equal(11, data.Length);
++        Assert.All(data, x => {
++            Assert.True(Guid.TryParse(x.GetProperty("id").GetString(), out var uuid) && uuid != Guid.Empty);
++            Assert.Equal("modulos", x.GetProperty("type").GetString());
++            Assert.False(x.GetProperty("attributes").TryGetProperty("id", out _));
++        });
++    }
++
++    [PostgresFact]
++    public async Task Usuario_SoloVeModulosAutorizados_YSeConservaRutaAnterior()
++    {
++        var token = await fixture.GetTokenAsync(fixture.WorkerUsername, fixture.WorkerPassword);
++        using var request = new HttpRequestMessage(HttpMethod.Get, "/api/catalogos/modulos");
++        request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
++        using var response = await fixture.Client.SendAsync(request);
++        response.EnsureSuccessStatusCode();
++        using var json = JsonDocument.Parse(await response.Content.ReadAsStringAsync());
++        var data = json.RootElement.GetProperty("data").EnumerateArray().ToArray();
++        var unico = Assert.Single(data);
++        Assert.Equal("URG", unico.GetProperty("attributes").GetProperty("codigo").GetString());
++        using var anterior = new HttpRequestMessage(HttpMethod.Get, "/api/modulos/URG");
++        anterior.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
++        using var anteriorResponse = await fixture.Client.SendAsync(anterior);
++        Assert.Equal(HttpStatusCode.OK, anteriorResponse.StatusCode);
++    }
++
++    [PostgresFact]
++    public async Task Base_RechazaModuloHuerfano_YMigracionRepetidaNoDuplicaCatalogo()
++    {
++        var connection = Environment.GetEnvironmentVariable("ConnectionStrings__Seguridad_Test")!;
++        Assert.EndsWith("_test", new NpgsqlConnectionStringBuilder(connection).Database);
++        await using var db = new SeguridadDbContext(new DbContextOptionsBuilder<SeguridadDbContext>().UseNpgsql(connection).Options);
++        await db.Database.MigrateAsync();
++        Assert.Equal(11, await db.ModulosHospital.CountAsync());
++        db.Roles.Add(new Rol("INVALIDO", "ROL", "Prueba aislada"));
++        var error = await Assert.ThrowsAsync<DbUpdateException>(() => db.SaveChangesAsync());
++        Assert.Equal(PostgresErrorCodes.ForeignKeyViolation, Assert.IsType<PostgresException>(error.InnerException).SqlState);
++    }
++}
+diff --git a/tests/TAIH.Seguridad.IntegrationTests/PostgresApiLoginTests.cs b/tests/TAIH.Seguridad.IntegrationTests/PostgresApiLoginTests.cs
+index fc8fa042e92b54a15c5e5f6b9160f33ad96bd7d5..57d2a86f9b7441a7a5f03e911cad895e27aa4b37 100644
+--- a/tests/TAIH.Seguridad.IntegrationTests/PostgresApiLoginTests.cs
++++ b/tests/TAIH.Seguridad.IntegrationTests/PostgresApiLoginTests.cs
+@@ -153,6 +153,7 @@ public sealed class PostgresApiFixture : IAsyncLifetime
+         startInfo.Environment["ASPNETCORE_ENVIRONMENT"] = "Production";
+         startInfo.Environment["ASPNETCORE_URLS"] = $"http://127.0.0.1:{port}";
+         startInfo.Environment["ConnectionStrings__Seguridad"] = _connectionString!;
++        startInfo.Environment["DataProtection__KeyRingPath"] = Path.Combine(root, "TestResults", "claves-sso-integracion");
+         using (var rsa = System.Security.Cryptography.RSA.Create(3072))
+             startInfo.Environment["Jwt__PrivateKey"] = Convert.ToBase64String(rsa.ExportPkcs8PrivateKey());
+         startInfo.Environment["Jwt__Issuer"] = "hospital-seguridad";
+@@ -389,6 +390,6 @@ public sealed class PostgresApiLoginTests(PostgresApiFixture fixture)
+ 
+     private static HttpRequestMessage CreateRoleRequest(string code) => new(HttpMethod.Post, "/api/roles")
+     {
+-        Content = JsonContent.Create(new { modulo = "ITEST", codigo = code, nombre = "Rol de integración" })
++        Content = JsonContent.Create(new { modulo = "URG", codigo = code, nombre = "Rol de integración" })
+     };
+ }
+diff --git a/tests/TAIH.Seguridad.UnitTests/CatalogoModulosTests.cs b/tests/TAIH.Seguridad.UnitTests/CatalogoModulosTests.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..e20415f40b21f34a738ce9e242418520d609e6b3
+--- /dev/null
++++ b/tests/TAIH.Seguridad.UnitTests/CatalogoModulosTests.cs
+@@ -0,0 +1,42 @@
++using Microsoft.EntityFrameworkCore;
++using TAIH.Seguridad.Application.Auth;
++using TAIH.Seguridad.Domain.Entities;
++using TAIH.Seguridad.Infrastructure.Persistence;
++
++namespace TAIH.Seguridad.UnitTests;
++
++public sealed class CatalogoModulosTests
++{
++    [Fact]
++    public void Modelo_ConservaCodigosJWT_YReferenciaCatalogoConUUID()
++    {
++        using var db = new SeguridadDbContext(new DbContextOptionsBuilder<SeguridadDbContext>()
++            .UseNpgsql("Host=localhost;Database=sin_conexion_test;Username=test;Password=test").Options);
++        var modulo = db.Model.FindEntityType(typeof(ModuloHospital))!;
++        Assert.Equal(typeof(Guid), modulo.FindPrimaryKey()!.Properties.Single().ClrType);
++        foreach (var tipo in new[] { typeof(Rol), typeof(Permiso), typeof(AplicacionCliente) })
++        {
++            var fk = Assert.Single(db.Model.FindEntityType(tipo)!.GetForeignKeys(),
++                x => x.PrincipalEntityType.ClrType == typeof(ModuloHospital));
++            Assert.Equal("Modulo", fk.Properties.Single().Name);
++            Assert.Equal(DeleteBehavior.Restrict, fk.DeleteBehavior);
++        }
++        var catalogo = ModuloHospital.CatalogoInicial;
++        Assert.Equal(11, catalogo.Count);
++        Assert.Equal(11, catalogo.Select(x => x.Uuid).Distinct().Count());
++        Assert.Equal(11, catalogo.Select(x => x.Codigo).Distinct().Count());
++        Assert.DoesNotContain(catalogo, x => x.Uuid == Guid.Empty);
++    }
++
++    [Theory]
++    [InlineData("NOEXISTE", false)]
++    [InlineData("", false)]
++    [InlineData(null, false)]
++    [InlineData("URG", true)]
++    [InlineData("seg", true)]
++    public void CrearRol_RechazaModuloDesconocidoAntesDePersistir(string? codigo, bool valido)
++    {
++        var result = new CreateRoleValidator().Validate(new CreateRoleCommand(codigo!, "MEDICO", "Médico"));
++        Assert.Equal(valido, result.IsValid);
++    }
++}

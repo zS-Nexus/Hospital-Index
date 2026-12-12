@@ -127,6 +127,30 @@
       "owner": null,
       "status": "pendiente",
       "reason": "Registrar aplicación y URIs exactas; verificar autorización de módulo, PKCE, cierre y resultado con datos de prueba."
+    },
+    {
+      "id": "SEG-RETRO-001",
+      "priority": "P0",
+      "title": "Revisar propuesta de catálogo UUID, contratos y base local",
+      "owner": null,
+      "status": "pendiente_revision",
+      "reason": "Propuesta separada de la repo docente, base 6d83c5f. 71 pruebas locales aprobadas; esquema y semilla idempotentes, once módulos y cuarenta roles. Paquete en entregables/seguridad-retro-2026-12-12/. No acredita adopción por los equipos."
+    },
+    {
+      "id": "SEG-RETRO-002",
+      "priority": "P0",
+      "title": "Ratificar UUID por módulo y significado de ID interno oculto",
+      "owner": null,
+      "status": "pendiente",
+      "reason": "Los UUID iniciales de la propuesta deben acordarse entre equipos; no se agrega ID numérico sin aclaración."
+    },
+    {
+      "id": "SEG-RETRO-003",
+      "priority": "P0",
+      "title": "Verificar arranque Docker de la propuesta y su integración",
+      "owner": null,
+      "status": "pendiente",
+      "reason": "La sesión local recibió permiso denegado al motor. Workflow Validar propuesta Seguridad comprueba PostgreSQL 16, Docker primaria/réplica/API, login, catálogo y cookie SSO. Consultar resultado de Actions; no se presupone éxito."
     }
   ],
   "contracts": [

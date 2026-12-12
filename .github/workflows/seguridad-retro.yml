@@ -1,0 +1,71 @@
+name: Validar propuesta Seguridad
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'entregables/seguridad-retro-2026-12-12/**'
+      - '.github/workflows/seguridad-retro.yml'
+permissions:
+  contents: read
+concurrency:
+  group: seguridad-retro-validacion
+  cancel-in-progress: false
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: hospital_seguridad_retro_test
+          POSTGRES_USER: seguridad_test
+          POSTGRES_PASSWORD: silerio_ci_only_20261212
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U seguridad_test -d hospital_seguridad_retro_test"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Clonar fuente pública fija y aplicar propuesta
+        shell: bash
+        run: |
+          git clone --no-checkout https://github.com/ITD-CoordinacionCC/TAIH_Seguridad.git trabajo-seguridad
+          git -C trabajo-seguridad checkout --detach 6d83c5f070c0d973a207b75400f3b4b4a6f486fb
+          git -C trabajo-seguridad remote set-url --push origin DISABLED_READ_ONLY
+          git -C trabajo-seguridad apply --check ../entregables/seguridad-retro-2026-12-12/seguridad-retro.patch
+          git -C trabajo-seguridad apply ../entregables/seguridad-retro-2026-12-12/seguridad-retro.patch
+      - name: Compilar y probar con PostgreSQL 16
+        working-directory: trabajo-seguridad
+        env:
+          ConnectionStrings__Seguridad_Test: Host=127.0.0.1;Port=5432;Database=hospital_seguridad_retro_test;Username=seguridad_test;Password=silerio_ci_only_20261212
+        run: dotnet test TAIH.Seguridad.slnx --logger trx --results-directory TestResults/ci
+      - name: Levantar primaria, réplica y API en Docker
+        working-directory: trabajo-seguridad
+        shell: pwsh
+        run: ./scripts/preparar-retro-local.ps1 -Iniciar
+      - name: Verificar login, UUID y cookie SSO del contenedor
+        working-directory: trabajo-seguridad
+        shell: pwsh
+        run: ./scripts/probar-demo-retro.ps1
+      - name: Consultar réplica
+        working-directory: trabajo-seguridad
+        run: |
+          docker compose -p silerio-seguridad-retro exec -T db-replica psql -U postgres -d hospital_seguridad -v ON_ERROR_STOP=1 -c "DO \$\$ BEGIN IF NOT pg_is_in_recovery() THEN RAISE EXCEPTION 'No es replica'; END IF; END \$\$;"
+      - name: Diagnóstico si falla Docker
+        if: failure()
+        working-directory: trabajo-seguridad
+        run: |
+          if [ -f .env ]; then
+            docker compose -p silerio-seguridad-retro ps
+            docker compose -p silerio-seguridad-retro logs --tail=100
+          fi
+      - name: Detener únicamente el proyecto de prueba
+        if: always()
+        working-directory: trabajo-seguridad
+        run: |
+          if [ -f .env ]; then docker compose -p silerio-seguridad-retro down; fi
