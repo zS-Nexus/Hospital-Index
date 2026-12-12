@@ -147,10 +147,18 @@
     {
       "id": "SEG-RETRO-003",
       "priority": "P0",
-      "title": "Verificar arranque Docker de la propuesta y su integración",
+      "title": "Validación Docker de primaria, réplica y API de la propuesta",
+      "owner": null,
+      "status": "resuelto",
+      "reason": "Comprobado en GitHub Actions 48947803702: 50 pruebas unitarias y 21 de integración con PostgreSQL 16; build Docker, primaria/réplica, salud API, login, once UUID y cookie SSO correctos. La adopción por los equipos sigue pendiente."
+    },
+    {
+      "id": "SEG-RETRO-004",
+      "priority": "P1",
+      "title": "Levantar la propuesta Docker en la PC del equipo",
       "owner": null,
       "status": "pendiente",
-      "reason": "La sesión local recibió permiso denegado al motor. Workflow Validar propuesta Seguridad comprueba PostgreSQL 16, Docker primaria/réplica/API, login, catálogo y cookie SSO. Consultar resultado de Actions; no se presupone éxito."
+      "reason": "El stack ya pasó en GitHub. Esta sesión local recibió permiso denegado a dockerDesktopLinuxEngine. Ejecutar scripts/preparar-retro-local.ps1 -Iniciar desde una sesión con acceso al motor; después scripts/probar-demo-retro.ps1."
     }
   ],
   "contracts": [

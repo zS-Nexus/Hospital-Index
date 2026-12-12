@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "sourceRepository": "ITD-CoordinacionCC/TAIH_Seguridad",
+  "sourceCommit": "6d83c5f070c0d973a207b75400f3b4b4a6f486fb",
+  "proposalCommit": "f08c4e72a04e7591f434d80c602d87e3fee2439e",
+  "workflowRunId": 48947803702,
+  "workflowUrl": "https://github.com/zS-Nexus/Hospital-Index/actions/runs/48947803702",
+  "completedAt": "2026-12-12T07:38:10Z",
+  "tests": {
+    "unit": {
+      "passed": 50,
+      "failed": 0,
+      "skipped": 0
+    },
+    "integration": {
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "ciDatabase": "PostgreSQL 16",
+  "localDatabase": "PostgreSQL 18.6 aislado",
+  "checks": [
+    "Patch aplicado sobre commit fuente fijo",
+    "Compilación .NET 10",
+    "Primaria y réplica PostgreSQL en Docker",
+    "API construida y saludable en Docker",
+    "Login y catálogo de once UUID",
+    "Cookie de sesión SSO emitida en Docker",
+    "pg_is_in_recovery verdadero en réplica"
+  ],
+  "localDemo": {
+    "database": "hospital_seguridad_retro",
+    "modules": 11,
+    "roles": 40,
+    "migrations": 4,
+    "users": 0,
+    "migrationsAndSeedApplications": 2
+  },
+  "scope": "Propuesta revisable; fuentes ITD solo lectura. No acredita aceptación de requisitos ni integración con módulos reales. Arranque Docker local pendiente por acceso de esta sesión al motor."
+}
