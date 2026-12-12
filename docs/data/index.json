@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T19:02:35.610Z",
+  "generatedAt": "2026-12-12T20:21:15.583Z",
   "collectionMethod": "github-rest",
   "project": {
     "name": "SILERIO · Hospital Index",
@@ -180,8 +180,8 @@
       "integrationBranch": "features/develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T19:02:35.610Z",
-      "lastAttemptAt": "2026-12-12T19:02:35.610Z",
+      "indexedAt": "2026-12-12T20:21:15.583Z",
+      "lastAttemptAt": "2026-12-12T20:21:15.583Z",
       "branches": [
         {
           "name": "features/develop",
@@ -1563,8 +1563,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T19:02:35.610Z",
-      "lastAttemptAt": "2026-12-12T19:02:35.610Z",
+      "indexedAt": "2026-12-12T20:21:15.583Z",
+      "lastAttemptAt": "2026-12-12T20:21:15.583Z",
       "branches": [
         {
           "name": "develop",
@@ -14370,8 +14370,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T19:02:35.610Z",
-      "lastAttemptAt": "2026-12-12T19:02:35.610Z",
+      "indexedAt": "2026-12-12T20:21:15.583Z",
+      "lastAttemptAt": "2026-12-12T20:21:15.583Z",
       "branches": [
         {
           "name": "develop",
@@ -19542,8 +19542,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T19:02:35.610Z",
-      "lastAttemptAt": "2026-12-12T19:02:35.610Z",
+      "indexedAt": "2026-12-12T20:21:15.583Z",
+      "lastAttemptAt": "2026-12-12T20:21:15.583Z",
       "branches": [
         {
           "name": "develop",
@@ -20872,8 +20872,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T19:02:35.610Z",
-      "lastAttemptAt": "2026-12-12T19:02:35.610Z",
+      "indexedAt": "2026-12-12T20:21:15.583Z",
+      "lastAttemptAt": "2026-12-12T20:21:15.583Z",
       "branches": [
         {
           "name": "develop",
@@ -36422,8 +36422,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T19:02:35.610Z",
-      "lastAttemptAt": "2026-12-12T19:02:35.610Z",
+      "indexedAt": "2026-12-12T20:21:15.583Z",
+      "lastAttemptAt": "2026-12-12T20:21:15.583Z",
       "branches": [
         {
           "name": "develop",
@@ -37581,8 +37581,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T19:02:35.610Z",
-      "lastAttemptAt": "2026-12-12T19:02:35.610Z",
+      "indexedAt": "2026-12-12T20:21:15.583Z",
+      "lastAttemptAt": "2026-12-12T20:21:15.583Z",
       "branches": [
         {
           "name": "develop",
@@ -57067,8 +57067,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T19:02:35.610Z",
-      "lastAttemptAt": "2026-12-12T19:02:35.610Z",
+      "indexedAt": "2026-12-12T20:21:15.583Z",
+      "lastAttemptAt": "2026-12-12T20:21:15.583Z",
       "branches": [
         {
           "name": "develop",
@@ -63050,8 +63050,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T19:02:35.610Z",
-      "lastAttemptAt": "2026-12-12T19:02:35.610Z",
+      "indexedAt": "2026-12-12T20:21:15.583Z",
+      "lastAttemptAt": "2026-12-12T20:21:15.583Z",
       "branches": [
         {
           "name": "develop",
@@ -75126,8 +75126,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T19:02:35.610Z",
-      "lastAttemptAt": "2026-12-12T19:02:35.610Z",
+      "indexedAt": "2026-12-12T20:21:15.583Z",
+      "lastAttemptAt": "2026-12-12T20:21:15.583Z",
       "branches": [
         {
           "name": "develop",
