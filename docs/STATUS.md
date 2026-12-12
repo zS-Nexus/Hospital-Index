@@ -1,21 +1,21 @@
 # Estado observado de SILERIO
 
-Generado: 2026-12-12T06:28:32.850Z. Cada repo conserva su fecha de consulta.
+Generado: 2026-12-12T07:36:16.261Z. Cada repo conserva su fecha de consulta.
 
 ## Repositorios
 
 | Módulo | Consulta | Estado | Ramas |
 | --- | --- | --- | --- |
-| Seguridad informática | 2026-12-12T06:28:32.850Z | ok | features/develop: 6d83c5f; features/staging: dab695d; main: dab695d |
-| Almacén | 2026-12-12T06:28:32.850Z | ok | develop: 1bdb281; feature/frontend-bandejas-almacen: 1bdb281; feature/recepcion-inventario-fisico: 63ba6f3; features/base-datos-almacen: bf64c33; features/estructura-almacen: 285673a; features/solicitudes-surtimiento-farmacia: 79d5afd; integration/recepcion-surtimiento-v2: 4178ee6; main: 8b7ed52; reabasto-auditoria-y-capacidad: e5319a0; stagging: 8b7ed52; workflows: fa70962 |
-| Consulta externa | 2026-12-12T06:28:32.850Z | ok | develop: 56e4f08; main: 838e419; staging: 56e4f08 |
-| Expediente clínico | 2026-12-12T06:28:32.850Z | ok | develop: 0b3c2f7; features/expediente-clinico: 9c61260; features/workflows: d24b718; main: dafc102; staging: 0b3c2f7 |
-| Farmacia | 2026-12-12T06:28:32.850Z | ok | develop: 08ef165; feature/angelornelas16: 08ef165; feature/bolstalex: 08ef165; feature/22041153ems: 08ef165; main: 4eb5782; staging: a1369df; workflows: 667e2d3 |
-| Imagenología | 2026-12-12T06:28:32.850Z | ok | develop: 762cfd5; features/workflows: fd9f87d; main: 55c6469; staging: 55c6469 |
-| Piso hospitalario | 2026-12-12T06:28:32.850Z | ok | develop: bacae3d; feature/agenda-medico: d407134; feature/almacen-fallas: 06bf01b; feature/atencion-clinica: a40b78c; feature/banco-sangre-openapi: 7bf80e6; feature/base-de-datos: cd90e14; feature/clave-origen-quirofano: ac0179f; feature/codigo-hos-expediente: 7e5b0ad; feature/endpoints-ph: fa02dba; feature/estructura-base: dffc906; feature/farmacia-unidosis: 35067c1; feature/formato-almacen: 06a665e; feature/formato-farmacia: f5e1a64; feature/interfaz-angular: c8772c9; feature/pedidos-modulos: 24991f9; feature/pedidos-todos-modulos: 015820a; feature/pruebas: 857783a; feature/recepcion-sangre: 9e27a3c; feature/roles-seguridad: 967cec8; feature/token-seguridad: 68a48a7; main: a653be9; staging: a653be9; workflows: 64a2eb4 |
-| Quirófano | 2026-12-12T06:28:32.850Z | ok | develop: 7534793; features/workflows: c6ec487; main: 15a0a11; staging: 15a0a11 |
-| Trabajo social | 2026-12-12T06:28:32.850Z | ok | develop: 233add7; feature/api-base: 681670c; feature/atencion-egreso: 0c34469; feature/base-datos: fdba1ff; feature/frontend-trabajo-social: 0f262d2; feature/integracion-piso-seguridad: 5ba42d5; feature/recursos-humanos-integracion: 13804ba; main: 05c8035; stagging: 05c8035; workflows: 46b56c3 |
-| Urgencias | 2026-12-12T06:28:32.850Z | ok | develop: 4783fb6; features/workflows: 8b24c00; main: 8b24c00; staging: 8b24c00; workflows: 8b24c00 |
+| Seguridad informática | 2026-12-12T07:36:16.261Z | ok | features/develop: 6d83c5f; features/staging: dab695d; main: dab695d |
+| Almacén | 2026-12-12T07:36:16.261Z | ok | develop: 1bdb281; feature/frontend-bandejas-almacen: 1bdb281; feature/recepcion-inventario-fisico: 63ba6f3; features/base-datos-almacen: bf64c33; features/estructura-almacen: 285673a; features/solicitudes-surtimiento-farmacia: 79d5afd; integration/recepcion-surtimiento-v2: 4178ee6; main: 8b7ed52; reabasto-auditoria-y-capacidad: e5319a0; stagging: 8b7ed52; workflows: fa70962 |
+| Consulta externa | 2026-12-12T07:36:16.261Z | ok | develop: 56e4f08; main: 838e419; staging: 56e4f08 |
+| Expediente clínico | 2026-12-12T07:36:16.261Z | ok | develop: 0b3c2f7; features/expediente-clinico: 9c61260; features/workflows: d24b718; main: dafc102; staging: 0b3c2f7 |
+| Farmacia | 2026-12-12T07:36:16.261Z | ok | develop: 08ef165; feature/angelornelas16: 08ef165; feature/bolstalex: 08ef165; feature/22041153ems: 08ef165; main: 4eb5782; staging: a1369df; workflows: 667e2d3 |
+| Imagenología | 2026-12-12T07:36:16.261Z | ok | develop: 762cfd5; features/workflows: fd9f87d; main: 55c6469; staging: 55c6469 |
+| Piso hospitalario | 2026-12-12T07:36:16.261Z | ok | develop: bacae3d; feature/agenda-medico: d407134; feature/almacen-fallas: 06bf01b; feature/atencion-clinica: a40b78c; feature/banco-sangre-openapi: 7bf80e6; feature/base-de-datos: cd90e14; feature/clave-origen-quirofano: ac0179f; feature/codigo-hos-expediente: 7e5b0ad; feature/endpoints-ph: fa02dba; feature/estructura-base: dffc906; feature/farmacia-unidosis: 35067c1; feature/formato-almacen: 06a665e; feature/formato-farmacia: f5e1a64; feature/interfaz-angular: c8772c9; feature/pedidos-modulos: 24991f9; feature/pedidos-todos-modulos: 015820a; feature/pruebas: 857783a; feature/recepcion-sangre: 9e27a3c; feature/roles-seguridad: 967cec8; feature/token-seguridad: 68a48a7; main: a653be9; staging: a653be9; workflows: 64a2eb4 |
+| Quirófano | 2026-12-12T07:36:16.261Z | ok | develop: 7534793; features/workflows: c6ec487; features/72-interfaz-guiada: d81569c; main: 15a0a11; staging: 15a0a11 |
+| Trabajo social | 2026-12-12T07:36:16.261Z | ok | develop: 233add7; feature/api-base: 681670c; feature/atencion-egreso: 0c34469; feature/base-datos: fdba1ff; feature/frontend-trabajo-social: 0f262d2; feature/integracion-piso-seguridad: 5ba42d5; feature/recursos-humanos-integracion: 13804ba; main: 05c8035; stagging: 05c8035; workflows: 46b56c3 |
+| Urgencias | 2026-12-12T07:36:16.261Z | ok | develop: 4783fb6; features/workflows: 8b24c00; main: 8b24c00; staging: 8b24c00; workflows: 8b24c00 |
 
 Repos registradas: 10/10 equipos esperados. No se infiere el avance de equipos no registrados.
 
@@ -72,6 +72,9 @@ Repos registradas: 10/10 equipos esperados. No se infiere el avance de equipos n
 - SEG-008 [P0; revisado] Validar SSO y cierre de sesión central con consumidores. Responsable: por asignar. SSO y cierre central añadidos. Refresh_token no está previsto en v1.3; verificar alcance real de revocación de JWT externos.
 - SEG-009 [P0; pendiente] Integrar recolección de bitácora de Quirófano. Responsable: por asignar. El README declara GET /api/externa/v1/bitacora-accesos en Quirófano y consumidor en WebJobs todavía pendiente; validar con el equipo.
 - SEG-010 [P0; pendiente] Probar flujo SSO entre Seguridad y un módulo consumidor. Responsable: por asignar. Registrar aplicación y URIs exactas; verificar autorización de módulo, PKCE, cierre y resultado con datos de prueba.
+- SEG-RETRO-001 [P0; pendiente_revision] Revisar propuesta de catálogo UUID, contratos y base local. Responsable: por asignar. Propuesta separada de la repo docente, base 6d83c5f. 71 pruebas locales aprobadas; esquema y semilla idempotentes, once módulos y cuarenta roles. Paquete en entregables/seguridad-retro-2026-12-12/. No acredita adopción por los equipos.
+- SEG-RETRO-002 [P0; pendiente] Ratificar UUID por módulo y significado de ID interno oculto. Responsable: por asignar. Los UUID iniciales de la propuesta deben acordarse entre equipos; no se agrega ID numérico sin aclaración.
+- SEG-RETRO-003 [P0; pendiente] Verificar arranque Docker de la propuesta y su integración. Responsable: por asignar. La sesión local recibió permiso denegado al motor. Workflow Validar propuesta Seguridad comprueba PostgreSQL 16, Docker primaria/réplica/API, login, catálogo y cookie SSO. Consultar resultado de Actions; no se presupone éxito.
 
 ## Alcance
 
