@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T08:16:49.505Z",
+  "generatedAt": "2026-12-12T09:41:46.256Z",
   "collectionMethod": "github-rest",
   "project": {
     "name": "SILERIO · Hospital Index",
@@ -180,8 +180,8 @@
       "integrationBranch": "features/develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T08:16:49.505Z",
-      "lastAttemptAt": "2026-12-12T08:16:49.505Z",
+      "indexedAt": "2026-12-12T09:41:46.256Z",
+      "lastAttemptAt": "2026-12-12T09:41:46.256Z",
       "branches": [
         {
           "name": "features/develop",
@@ -1563,8 +1563,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T08:16:49.505Z",
-      "lastAttemptAt": "2026-12-12T08:16:49.505Z",
+      "indexedAt": "2026-12-12T09:41:46.256Z",
+      "lastAttemptAt": "2026-12-12T09:41:46.256Z",
       "branches": [
         {
           "name": "develop",
@@ -14346,8 +14346,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T08:16:49.505Z",
-      "lastAttemptAt": "2026-12-12T08:16:49.505Z",
+      "indexedAt": "2026-12-12T09:41:46.256Z",
+      "lastAttemptAt": "2026-12-12T09:41:46.256Z",
       "branches": [
         {
           "name": "develop",
@@ -19518,8 +19518,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T08:16:49.505Z",
-      "lastAttemptAt": "2026-12-12T08:16:49.505Z",
+      "indexedAt": "2026-12-12T09:41:46.256Z",
+      "lastAttemptAt": "2026-12-12T09:41:46.256Z",
       "branches": [
         {
           "name": "develop",
@@ -20848,8 +20848,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T08:16:49.505Z",
-      "lastAttemptAt": "2026-12-12T08:16:49.505Z",
+      "indexedAt": "2026-12-12T09:41:46.256Z",
+      "lastAttemptAt": "2026-12-12T09:41:46.256Z",
       "branches": [
         {
           "name": "develop",
@@ -36398,737 +36398,808 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T08:16:49.505Z",
-      "lastAttemptAt": "2026-12-12T08:16:49.505Z",
+      "indexedAt": "2026-12-12T09:41:46.256Z",
+      "lastAttemptAt": "2026-12-12T09:41:46.256Z",
       "branches": [
         {
           "name": "develop",
-          "sha": "762cfd5cb2f7042294aa8e2704e5493680262ee1",
+          "sha": "8aa64c821590b27f59faf55c2f6278d3cdc9d0eb",
           "files": [
             {
+              "path": ".dockerignore",
+              "sha": "dd06f0cffeca0e59f4a48e5148c1cdcf76ab5493",
+              "size": 106,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/.dockerignore"
+            },
+            {
               "path": ".env.example",
-              "sha": "7278bc74071f65fa0119294b08d0cb90bcbaaeb6",
-              "size": 145,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/.env.example"
+              "sha": "2fdfefdacec74ffb277ba98d05599bc76bcbac1b",
+              "size": 674,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/.env.example"
             },
             {
               "path": ".github/workflows/actionsvariables.yml",
               "sha": "2342474651cfb332db6a611f79c46bfad286076b",
               "size": 1838,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/.github/workflows/actionsvariables.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/.github/workflows/actionsvariables.yml"
             },
             {
               "path": ".github/workflows/compilar-develop.yml",
               "sha": "533e879c17fc1926510edf18d4bc78f0885a76ee",
               "size": 233,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/.github/workflows/compilar-develop.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/.github/workflows/compilar-develop.yml"
             },
             {
               "path": ".github/workflows/compilar-produccion.yml",
               "sha": "cd1f8ac0ab8626aedf9d204797166ee0a79c79a2",
               "size": 245,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/.github/workflows/compilar-produccion.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/.github/workflows/compilar-produccion.yml"
             },
             {
               "path": ".github/workflows/compilar-staging.yml",
               "sha": "04cf7565079292c1a3c34ed80c63f6b8da51043b",
               "size": 233,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/.github/workflows/compilar-staging.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/.github/workflows/compilar-staging.yml"
             },
             {
               "path": ".gitignore",
               "sha": "7282dbf28f33253323523edee3e68f3587b87574",
               "size": 974,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/.gitignore"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/.gitignore"
             },
             {
               "path": ".gitmodules",
               "sha": "ed56f4394793c084bab1b05c53ef420f254859df",
               "size": 134,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/.gitmodules"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/.gitmodules"
+            },
+            {
+              "path": "Dockerfile",
+              "sha": "260019f021ca734df20bfe19e0d96c6b1f44239b",
+              "size": 1284,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/Dockerfile"
             },
             {
               "path": "LICENSE",
               "sha": "2c013e06eb5e574e90552850e2a7764bb57d5f94",
               "size": 1090,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/LICENSE"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/LICENSE"
             },
             {
               "path": "README.md",
-              "sha": "7643b45887a5bae3cdab5f4df5e8be572cc47491",
-              "size": 9210,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/README.md"
+              "sha": "5e35ea2343b356b1c138e2adae8256c109e0ab6f",
+              "size": 10822,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/README.md"
             },
             {
               "path": "TAIH_Imagenologia.Api/Auth/InMemoryOidcTicketStore.cs",
               "sha": "fd65727984c118d17ff6845dfdc907014b102750",
               "size": 1725,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Auth/InMemoryOidcTicketStore.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Auth/InMemoryOidcTicketStore.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Auth/OidcAccessTokenClaimsEnricher.cs",
               "sha": "7e0d18ce09d533747086aa3789e1d9283ae4d42e",
               "size": 4915,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Auth/OidcAccessTokenClaimsEnricher.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Auth/OidcAccessTokenClaimsEnricher.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Contracts/CambiarEstadoSolicitudRequest.cs",
               "sha": "5dad2158fa5fe9ec6e83b1d6e1147cc0c33ccc84",
               "size": 466,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Contracts/CambiarEstadoSolicitudRequest.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Contracts/CambiarEstadoSolicitudRequest.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Contracts/CancelarSolicitudEstudioRequest.cs",
               "sha": "1ed13db0121f247f662ea6e0a782692098530f6b",
               "size": 411,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Contracts/CancelarSolicitudEstudioRequest.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Contracts/CancelarSolicitudEstudioRequest.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Contracts/CrearSolicitudEstudioRequest.cs",
               "sha": "176bd54c59aa2d79263098e9a673026734d8697e",
               "size": 977,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Contracts/CrearSolicitudEstudioRequest.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Contracts/CrearSolicitudEstudioRequest.cs"
+            },
+            {
+              "path": "TAIH_Imagenologia.Api/Contracts/EquipoRequests.cs",
+              "sha": "8bdc5cdfa1fdcacc12e639666843fb6f4845adc4",
+              "size": 503,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Contracts/EquipoRequests.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Contracts/MantenimientosEquipoRequests.cs",
               "sha": "e1ee4c6875deecade006203a40f9b3310c3cdff0",
               "size": 1006,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Contracts/MantenimientosEquipoRequests.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Contracts/MantenimientosEquipoRequests.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Contracts/ProgramarSolicitudEstudioRequest.cs",
               "sha": "ca98dba96e2a5912663851eabfb4bb36fee50d7f",
               "size": 467,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Contracts/ProgramarSolicitudEstudioRequest.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Contracts/ProgramarSolicitudEstudioRequest.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Contracts/RegistrarAtencionPacienteRequest.cs",
               "sha": "85636721ff03f040abba4f68f9cd44c792a2ef69",
               "size": 754,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Contracts/RegistrarAtencionPacienteRequest.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Contracts/RegistrarAtencionPacienteRequest.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Contracts/RegistrarInformeRadiologicoRequest.cs",
               "sha": "1a4110c081a2b3a54d8d718295dfe99237a72a03",
               "size": 538,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Contracts/RegistrarInformeRadiologicoRequest.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Contracts/RegistrarInformeRadiologicoRequest.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Contracts/RegistrarRealizacionEstudioRequest.cs",
               "sha": "448e8d2483fc91e724f5e3ec1a84e68db166a1b6",
               "size": 574,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Contracts/RegistrarRealizacionEstudioRequest.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Contracts/RegistrarRealizacionEstudioRequest.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Controllers/AutenticacionController.cs",
               "sha": "0ad2519d2149196f73fdb51cde0c9c90e80fdc34",
               "size": 2050,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Controllers/AutenticacionController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Controllers/AutenticacionController.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Controllers/CatalogosController.cs",
-              "sha": "8a616fca50318682223ac7ae231b97775ac986b9",
-              "size": 3066,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Controllers/CatalogosController.cs"
+              "sha": "00f0edc7caec8efa332f392b3875fc676d16dd33",
+              "size": 6522,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Controllers/CatalogosController.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Controllers/DatabaseHealthController.cs",
               "sha": "bff0ad003c0772b58b8212cce36f5b91ea87647a",
               "size": 722,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Controllers/DatabaseHealthController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Controllers/DatabaseHealthController.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Controllers/MantenimientosEquipoController.cs",
               "sha": "f044904e152ee793cc0fa74fb20f38174368cf20",
               "size": 5322,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Controllers/MantenimientosEquipoController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Controllers/MantenimientosEquipoController.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Controllers/PacientesController.cs",
               "sha": "6d709c385cd2c42750106cbe3536eff8b73e5c05",
               "size": 1078,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Controllers/PacientesController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Controllers/PacientesController.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Controllers/PersonalController.cs",
               "sha": "429ea1cfb49c73eb450c452e1d67adca9157bc9b",
               "size": 1003,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Controllers/PersonalController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Controllers/PersonalController.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Controllers/SolicitudesController.cs",
               "sha": "18d419fc2061a9bb701fe946704d9ff1b7cd5b72",
               "size": 25440,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Controllers/SolicitudesController.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Controllers/SolicitudesController.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Program.cs",
-              "sha": "6a66a9c00d4a3fd33babf16c0f8c927d7e483c6e",
-              "size": 10684,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Program.cs"
+              "sha": "918bfe07c778270441c2c8eefa26bda91e14bb1d",
+              "size": 13165,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Program.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/Properties/launchSettings.json",
               "sha": "5027f65b88500200aaefd2559f5a6aeeea001541",
               "size": 621,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Properties/launchSettings.json"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Properties/launchSettings.json"
             },
             {
               "path": "TAIH_Imagenologia.Api/README.md",
-              "sha": "a0e33e60c5fcdcfed885fc856f5bc02b34e2d94e",
-              "size": 10258,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/README.md"
+              "sha": "b53535fef91fd6a74101eb15d8084528bba3ee98",
+              "size": 10955,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/README.md"
             },
             {
               "path": "TAIH_Imagenologia.Api/Security/ImgAuthorizationPolicies.cs",
               "sha": "4c6158869e67f2c1655fe0d231f2a81b62abafa7",
               "size": 2322,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/Security/ImgAuthorizationPolicies.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/Security/ImgAuthorizationPolicies.cs"
             },
             {
               "path": "TAIH_Imagenologia.Api/TAIH.Imagenologia.Api.http",
               "sha": "8f2edb3a5320ee1f5b0003d84b13256355759745",
               "size": 149,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/TAIH.Imagenologia.Api.http"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/TAIH.Imagenologia.Api.http"
             },
             {
               "path": "TAIH_Imagenologia.Api/TAIH_Imagenologia.Api.csproj",
               "sha": "a6cf3d5cb392ba8a4cbe51838976ed1845d26895",
               "size": 1123,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/TAIH_Imagenologia.Api.csproj"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/TAIH_Imagenologia.Api.csproj"
             },
             {
               "path": "TAIH_Imagenologia.Api/appsettings.Development.json",
               "sha": "d0d2448ec6692293c88d33dcb35e9f60d34e9d1c",
               "size": 509,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/appsettings.Development.json"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/appsettings.Development.json"
             },
             {
               "path": "TAIH_Imagenologia.Api/appsettings.json",
               "sha": "10f68b8c8b4f796baf8ddeee7551b6a52b9437cc",
               "size": 142,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Api/appsettings.json"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Api/appsettings.json"
             },
             {
               "path": "TAIH_Imagenologia.Application/DependencyInjection.cs",
               "sha": "f92d21173a14349eb28c32bda56cb3d9abf1ad9f",
               "size": 399,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/DependencyInjection.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/DependencyInjection.cs"
+            },
+            {
+              "path": "TAIH_Imagenologia.Application/Equipos/GestionarEquipos.cs",
+              "sha": "8cf21ab9ea4021e5afb1f54e7086f5d70e264b58",
+              "size": 4110,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Equipos/GestionarEquipos.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Equipos/GestionarMantenimientosEquipo.cs",
               "sha": "10175c7f6a90315411bca777d3ab1f691b9df075",
               "size": 6005,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Equipos/GestionarMantenimientosEquipo.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Equipos/GestionarMantenimientosEquipo.cs"
+            },
+            {
+              "path": "TAIH_Imagenologia.Application/Equipos/IEquipoRepository.cs",
+              "sha": "ea264f0380572c11ed54128b4656192b60c34b07",
+              "size": 949,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Equipos/IEquipoRepository.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Equipos/IMantenimientoEquipoRepository.cs",
               "sha": "9a1d250110630c4eab7789d39301876c381108f5",
               "size": 1714,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Equipos/IMantenimientoEquipoRepository.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Equipos/IMantenimientoEquipoRepository.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Health/ConsultarEstadoBaseDatos.cs",
               "sha": "4f868cd4deb08a5cba26f1726efd65e219985664",
               "size": 476,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Health/ConsultarEstadoBaseDatos.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Health/ConsultarEstadoBaseDatos.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Health/IDatabaseHealthRepository.cs",
               "sha": "07a418308e6b64d51ac4b99708669d9958951c07",
               "size": 165,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Health/IDatabaseHealthRepository.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Health/IDatabaseHealthRepository.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Integracion/Expediente/EnviarResultadoExpediente.cs",
               "sha": "ffe6441594c24c8bddfee0f88eb3d4ba7db8587e",
               "size": 5265,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Integracion/Expediente/EnviarResultadoExpediente.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Integracion/Expediente/EnviarResultadoExpediente.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Pacientes/ListarPacientesReferencia.cs",
               "sha": "db6958fbf37702520b46163ebcd3d92213d03ef7",
               "size": 980,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Pacientes/ListarPacientesReferencia.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Pacientes/ListarPacientesReferencia.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Personal/ListarPersonalReferencia.cs",
               "sha": "6addd554be5b90263a86d4e11a206155f67d9268",
               "size": 905,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Personal/ListarPersonalReferencia.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Personal/ListarPersonalReferencia.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/README.md",
               "sha": "dd95b0020f55b4e9d75aec559bed21cb95c83856",
               "size": 113,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/README.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/README.md"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/CambiarEstadoSolicitud.cs",
               "sha": "09dc27545664711056f58420cbb1229e07cf1a8d",
               "size": 3116,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/CambiarEstadoSolicitud.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/CambiarEstadoSolicitud.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/CancelarSolicitudEstudio.cs",
               "sha": "5d1582296d08b716c94d719ecb6a3ab86c2fe73b",
               "size": 2645,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/CancelarSolicitudEstudio.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/CancelarSolicitudEstudio.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/ConsultarCatalogosProgramacion.cs",
               "sha": "61cc420fe510ee1b97b86fd3dc72b1cacb763d90",
               "size": 2607,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/ConsultarCatalogosProgramacion.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/ConsultarCatalogosProgramacion.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/ConsultarSolicitudEstudio.cs",
               "sha": "65ea3f69c1657bd1f3512e42a243b7a6cb062ac0",
               "size": 4668,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/ConsultarSolicitudEstudio.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/ConsultarSolicitudEstudio.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/CrearSolicitudEstudio.cs",
               "sha": "c04c12efe890aecfb0dd4ec525a6a1e9b595ea88",
               "size": 4872,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/CrearSolicitudEstudio.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/CrearSolicitudEstudio.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/IAtencionPacienteRepository.cs",
               "sha": "2398d2cdda5def49ac37e2846cdc59811a7bc93c",
               "size": 1201,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/IAtencionPacienteRepository.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/IAtencionPacienteRepository.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/ISolicitudRepository.cs",
               "sha": "a28b7d966e9d820c6c131a215011849013be1347",
               "size": 5548,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/ISolicitudRepository.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/ISolicitudRepository.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/ListarSolicitudes.cs",
               "sha": "d148270033051c5ad1eec8d5f46790a0d02e5525",
               "size": 4273,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/ListarSolicitudes.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/ListarSolicitudes.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/ProgramacionConflictException.cs",
               "sha": "8629522869c4803e3fcb7b82ccb81ed175643225",
               "size": 412,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/ProgramacionConflictException.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/ProgramacionConflictException.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/ProgramarSolicitudEstudio.cs",
               "sha": "63f6547bdba8db1dab89d1f74de5c0bac5a1615f",
               "size": 4401,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/ProgramarSolicitudEstudio.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/ProgramarSolicitudEstudio.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/RegistrarAtencionPaciente.cs",
               "sha": "2988b771e7be87e724d3ef89586e97f149819295",
               "size": 3386,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/RegistrarAtencionPaciente.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/RegistrarAtencionPaciente.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/RegistrarInformeRadiologico.cs",
               "sha": "88dc007ea5a4372d8de2c52b5866754449992292",
               "size": 3498,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/RegistrarInformeRadiologico.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/RegistrarInformeRadiologico.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/RegistrarRealizacionEstudio.cs",
               "sha": "64eaf39d3fb889a0abbe25aa55646d6cd8ca8387",
               "size": 4303,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/RegistrarRealizacionEstudio.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/RegistrarRealizacionEstudio.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/Solicitudes/SolicitudInvalidaException.cs",
               "sha": "383669bc74a8b938741e01036817ab2192a62c7a",
               "size": 139,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/Solicitudes/SolicitudInvalidaException.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/Solicitudes/SolicitudInvalidaException.cs"
             },
             {
               "path": "TAIH_Imagenologia.Application/TAIH_Imagenologia.Application.csproj",
               "sha": "c5d3b236ff2557f6a79220f10f7d77684b2e3210",
               "size": 395,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Application/TAIH_Imagenologia.Application.csproj"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Application/TAIH_Imagenologia.Application.csproj"
             },
             {
               "path": "TAIH_Imagenologia.Domain/Entidades/Equipos/Equipo.cs",
-              "sha": "9ef590ef6b1352ecb4f2132b1b59ebdfdc74af52",
-              "size": 428,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/Entidades/Equipos/Equipo.cs"
+              "sha": "80f945837785353a546d09b72b2143699e906113",
+              "size": 847,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/Entidades/Equipos/Equipo.cs"
             },
             {
               "path": "TAIH_Imagenologia.Domain/Entidades/Equipos/MantenimientoEquipo.cs",
               "sha": "5dce13f82d7f2056d4cf75e8e43fd2826793a5dd",
               "size": 1685,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/Entidades/Equipos/MantenimientoEquipo.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/Entidades/Equipos/MantenimientoEquipo.cs"
             },
             {
               "path": "TAIH_Imagenologia.Domain/Entidades/Equipos/Modalidad.cs",
               "sha": "4ed771fe1c2cd140cdcf8af90e6328b559ebd732",
               "size": 320,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/Entidades/Equipos/Modalidad.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/Entidades/Equipos/Modalidad.cs"
             },
             {
               "path": "TAIH_Imagenologia.Domain/Entidades/Pacientes/PacienteReferencia.cs",
               "sha": "a5d78d521101bd16a1a9e32b098ef5ac93ddaaf2",
               "size": 762,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/Entidades/Pacientes/PacienteReferencia.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/Entidades/Pacientes/PacienteReferencia.cs"
             },
             {
               "path": "TAIH_Imagenologia.Domain/Entidades/Personal/PersonalReferencia.cs",
               "sha": "e25e6b39096d0353674eb3b6f5544ef3164d7596",
               "size": 545,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/Entidades/Personal/PersonalReferencia.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/Entidades/Personal/PersonalReferencia.cs"
             },
             {
               "path": "TAIH_Imagenologia.Domain/Entidades/Solicitudes/AgendaEquipo.cs",
               "sha": "5050ae07e4c46573ad2a4b45f5092a560a467695",
               "size": 1546,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/Entidades/Solicitudes/AgendaEquipo.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/Entidades/Solicitudes/AgendaEquipo.cs"
             },
             {
               "path": "TAIH_Imagenologia.Domain/Entidades/Solicitudes/AtencionPacienteSolicitud.cs",
               "sha": "9df577b63060d368e40e2fd3c17709854bd777a8",
               "size": 1874,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/Entidades/Solicitudes/AtencionPacienteSolicitud.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/Entidades/Solicitudes/AtencionPacienteSolicitud.cs"
             },
             {
               "path": "TAIH_Imagenologia.Domain/Entidades/Solicitudes/EstudioCatalogo.cs",
               "sha": "ce9db3566b7d165f9b6db5a917664924e54cc54e",
               "size": 549,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/Entidades/Solicitudes/EstudioCatalogo.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/Entidades/Solicitudes/EstudioCatalogo.cs"
             },
             {
               "path": "TAIH_Imagenologia.Domain/Entidades/Solicitudes/EstudioRealizado.cs",
               "sha": "bd1e0751fab4b5fad5720fc9a61b0b5bb3951779",
               "size": 1199,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/Entidades/Solicitudes/EstudioRealizado.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/Entidades/Solicitudes/EstudioRealizado.cs"
             },
             {
               "path": "TAIH_Imagenologia.Domain/Entidades/Solicitudes/InformeRadiologico.cs",
               "sha": "3c59f99f46cbf117dd4fd1a223d6321da0aaefe1",
               "size": 1024,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/Entidades/Solicitudes/InformeRadiologico.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/Entidades/Solicitudes/InformeRadiologico.cs"
             },
             {
               "path": "TAIH_Imagenologia.Domain/Entidades/Solicitudes/Solicitud.cs",
               "sha": "cc9f0e5b76a269de8e131f0aeabf7bddf7563418",
               "size": 3761,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/Entidades/Solicitudes/Solicitud.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/Entidades/Solicitudes/Solicitud.cs"
             },
             {
               "path": "TAIH_Imagenologia.Domain/README.md",
               "sha": "7a143b40f28d353f1edbb3493f0539504491636e",
               "size": 117,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/README.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/README.md"
             },
             {
               "path": "TAIH_Imagenologia.Domain/TAIH_Imagenologia.Domain.csproj",
               "sha": "b760144708e78e674952c02b6553b53e44be0e5b",
               "size": 210,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Domain/TAIH_Imagenologia.Domain.csproj"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Domain/TAIH_Imagenologia.Domain.csproj"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/Configurations/AgendaEquipoConfiguration.cs",
               "sha": "e4ee511d26902b19bc4ae26b1547eed2baea13e0",
               "size": 1850,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/Configurations/AgendaEquipoConfiguration.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/Configurations/AgendaEquipoConfiguration.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/Configurations/AtencionPacienteSolicitudConfiguration.cs",
               "sha": "c35cdb563f2f240a1555b0bc631286be5e756097",
               "size": 1721,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/Configurations/AtencionPacienteSolicitudConfiguration.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/Configurations/AtencionPacienteSolicitudConfiguration.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/Configurations/EquipoConfiguration.cs",
               "sha": "39ca4913005df1e29da8cec99068cdbeff5ee552",
               "size": 1064,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/Configurations/EquipoConfiguration.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/Configurations/EquipoConfiguration.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/Configurations/EstudioCatalogoConfiguration.cs",
               "sha": "c7219978591346bf953a0e6e1bef3fa0aad201c8",
               "size": 1203,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/Configurations/EstudioCatalogoConfiguration.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/Configurations/EstudioCatalogoConfiguration.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/Configurations/EstudioRealizadoConfiguration.cs",
               "sha": "d7d61dc296c903baa4526668417c65f23e0387d6",
               "size": 2194,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/Configurations/EstudioRealizadoConfiguration.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/Configurations/EstudioRealizadoConfiguration.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/Configurations/InformeRadiologicoConfiguration.cs",
               "sha": "acda6094d029912932e7e68d8400ea5969c21b64",
               "size": 1675,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/Configurations/InformeRadiologicoConfiguration.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/Configurations/InformeRadiologicoConfiguration.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/Configurations/MantenimientoEquipoConfiguration.cs",
               "sha": "a467fee8799dcd2883c999cdd844a9d8faf297b5",
               "size": 1718,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/Configurations/MantenimientoEquipoConfiguration.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/Configurations/MantenimientoEquipoConfiguration.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/Configurations/ModalidadConfiguration.cs",
               "sha": "b63b69880624980f87a46725a004126179afb92b",
               "size": 814,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/Configurations/ModalidadConfiguration.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/Configurations/ModalidadConfiguration.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/Configurations/PacienteReferenciaConfiguration.cs",
               "sha": "7f234185ef36db56e60df9bd2204e11fc6e02fbf",
               "size": 1062,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/Configurations/PacienteReferenciaConfiguration.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/Configurations/PacienteReferenciaConfiguration.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/Configurations/PersonalReferenciaConfiguration.cs",
               "sha": "c417882b1eeab307d8eb6c8dd590ecac0a952090",
               "size": 815,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/Configurations/PersonalReferenciaConfiguration.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/Configurations/PersonalReferenciaConfiguration.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/Configurations/SolicitudConfiguration.cs",
               "sha": "4c8966b6d397c1fd5607973b06d05493e97f1505",
               "size": 3411,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/Configurations/SolicitudConfiguration.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/Configurations/SolicitudConfiguration.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Context/ImagenologiaDbContext.cs",
               "sha": "ac6f4c44ff5e72955964f14e914fba8afdad5878",
               "size": 1475,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Context/ImagenologiaDbContext.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Context/ImagenologiaDbContext.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/DependencyInjection.cs",
-              "sha": "d9f50ae3999b280f9735fbc1dae4a6f22cb47512",
-              "size": 2310,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/DependencyInjection.cs"
+              "sha": "e37ebb4477a4ebd7d203f9973a6b2c18f67d28c9",
+              "size": 2415,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/DependencyInjection.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Integracion/ExpedienteDocumentosClient.cs",
               "sha": "c02c8ea5b8cd726e82d8e20f11d4cd4e17cf5c8c",
               "size": 6041,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Integracion/ExpedienteDocumentosClient.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Integracion/ExpedienteDocumentosClient.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Integracion/SeguridadServiceTokenProvider.cs",
               "sha": "f7b3ef5e148296cf96c4a2a7b6b3f3390ba6c1d9",
               "size": 4545,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Integracion/SeguridadServiceTokenProvider.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Integracion/SeguridadServiceTokenProvider.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/README.md",
               "sha": "5cb41a2361a95718a69b053b9ae505c070f78856",
               "size": 102,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/README.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/README.md"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Repository/AtencionPacienteRepository.cs",
               "sha": "901d1bb892db96180c18256c491a2dd9977f00b8",
               "size": 3499,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Repository/AtencionPacienteRepository.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Repository/AtencionPacienteRepository.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Repository/DatabaseHealthRepository.cs",
               "sha": "75ce3bd8f3d94b4d532a0c2fcf8430b0dc4ccd64",
               "size": 439,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Repository/DatabaseHealthRepository.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Repository/DatabaseHealthRepository.cs"
+            },
+            {
+              "path": "TAIH_Imagenologia.Infraestructura/Repository/EquipoRepository.cs",
+              "sha": "27fd766f3d56c0cdacfdb73487f5758145f99f12",
+              "size": 3051,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Repository/EquipoRepository.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Repository/MantenimientoEquipoRepository.cs",
               "sha": "6eab8a6a1cd0dc2858fdaa74215143809856e8d9",
               "size": 5183,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Repository/MantenimientoEquipoRepository.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Repository/MantenimientoEquipoRepository.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/Repository/SolicitudRepository.cs",
               "sha": "07fe89e188500532f21ad062b3ee61f6125e212f",
               "size": 24626,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/Repository/SolicitudRepository.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/Repository/SolicitudRepository.cs"
             },
             {
               "path": "TAIH_Imagenologia.Infraestructura/TAIH_Imagenologia.Infraestructura.csproj",
               "sha": "15a1c5331a35b3e62204b0957cfab5858f8460ef",
               "size": 734,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Infraestructura/TAIH_Imagenologia.Infraestructura.csproj"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Infraestructura/TAIH_Imagenologia.Infraestructura.csproj"
             },
             {
               "path": "TAIH_Imagenologia.Test/README.md",
               "sha": "a8144591ed81d37ca787f235ecc1df1a038cbd26",
               "size": 97,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Test/README.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Test/README.md"
             },
             {
               "path": "TAIH_Imagenologia.Test/TAIH_Imagenologia.Test.csproj",
               "sha": "5c9f6b86713bf13326842f0ed0c252fbcdfd0151",
               "size": 844,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Test/TAIH_Imagenologia.Test.csproj"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Test/TAIH_Imagenologia.Test.csproj"
             },
             {
               "path": "TAIH_Imagenologia.Test/UnitTest1.cs",
               "sha": "459d5a45593a8f8224a44b80ece3510ce56473a2",
               "size": 113,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.Test/UnitTest1.cs"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.Test/UnitTest1.cs"
             },
             {
               "path": "TAIH_Imagenologia.sln",
               "sha": "b98fa2c75df0bda20f61b15160d06f6eb6875128",
               "size": 6357,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia.sln"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia.sln"
             },
             {
               "path": "TAIH_Imagenologia_Frontend/README.md",
-              "sha": "2a20d0c49891120c5289ec8c1872d0b3a33d7ae4",
-              "size": 4647,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia_Frontend/README.md"
+              "sha": "b64a0bdc28abb23adedce985e4ba88c9a77cc837",
+              "size": 5075,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia_Frontend/README.md"
             },
             {
               "path": "TAIH_Imagenologia_Frontend/css/styles.css",
-              "sha": "0e6e67e7361d2ee4a0f116190958aa8b9bd63177",
-              "size": 2100,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia_Frontend/css/styles.css"
+              "sha": "542a5fec5488aa97988a6e342334144d1e11a93f",
+              "size": 7701,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia_Frontend/css/styles.css"
             },
             {
               "path": "TAIH_Imagenologia_Frontend/index.html",
-              "sha": "3e87548292013e41edff0be598109dad1cc95cee",
-              "size": 4946,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia_Frontend/index.html"
+              "sha": "f74720447a836174bbb86a32e272b93187704229",
+              "size": 6167,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia_Frontend/index.html"
             },
             {
               "path": "TAIH_Imagenologia_Frontend/js/api.js",
-              "sha": "1ae05353911aec347e279bbfe3f838be7c687a67",
-              "size": 5866,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia_Frontend/js/api.js"
+              "sha": "91c5b6298aa85f3e10dc3bc3f1e20a8e36bf4d00",
+              "size": 5468,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia_Frontend/js/api.js"
             },
             {
               "path": "TAIH_Imagenologia_Frontend/js/app.js",
-              "sha": "08058e1149d14b86bb13e98b38e5f37aa4134c08",
-              "size": 53744,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia_Frontend/js/app.js"
+              "sha": "13230bf0691ccf7504f8c29d9a30b5db513085c6",
+              "size": 57866,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia_Frontend/js/app.js"
             },
             {
               "path": "TAIH_Imagenologia_Frontend/js/config.js",
-              "sha": "ed5d836bb0324167e261835578867fe72e4439a2",
-              "size": 703,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/TAIH_Imagenologia_Frontend/js/config.js"
+              "sha": "145a3806bb6e9e1b95866ab21beb6b5f7b80f4a9",
+              "size": 706,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/TAIH_Imagenologia_Frontend/js/config.js"
             },
             {
               "path": "compose.yaml",
-              "sha": "b167016199975e33d4a3453b25059112f8c02b07",
-              "size": 942,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/compose.yaml"
+              "sha": "e99dc277aa870b704be577126871dc72cdf07bba",
+              "size": 3149,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/compose.yaml"
             },
             {
               "path": "db/README.md",
               "sha": "00cc05992f281a16393a26891533211700fabd5a",
               "size": 5486,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/db/README.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/db/README.md"
             },
             {
               "path": "db/migrations/001_solicitudes_integracion.sql",
               "sha": "b01872c826376609a78c8ddcf017165b73767e68",
               "size": 2951,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/db/migrations/001_solicitudes_integracion.sql"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/db/migrations/001_solicitudes_integracion.sql"
             },
             {
               "path": "db/migrations/002_reparar_folios_vacios.sql",
               "sha": "7ad38afca7c576082cdb4e5bdd771a780202362a",
               "size": 314,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/db/migrations/002_reparar_folios_vacios.sql"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/db/migrations/002_reparar_folios_vacios.sql"
             },
             {
               "path": "db/migrations/003_atencion_paciente_solicitud.sql",
               "sha": "414ec056978a95197b0f4713be1f7d1e11da81ba",
               "size": 773,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/db/migrations/003_atencion_paciente_solicitud.sql"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/db/migrations/003_atencion_paciente_solicitud.sql"
             },
             {
               "path": "db/migrations/004_pacientes_referencia.sql",
               "sha": "23aa2f03703450f0ae632430a75ee053475ef4a4",
               "size": 350,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/db/migrations/004_pacientes_referencia.sql"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/db/migrations/004_pacientes_referencia.sql"
             },
             {
               "path": "db/migrations/004_pacientes_referencia_rollback.sql",
               "sha": "d7ba6db0c1304a0a24d16a500e3de8ed91031dc6",
               "size": 214,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/db/migrations/004_pacientes_referencia_rollback.sql"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/db/migrations/004_pacientes_referencia_rollback.sql"
             },
             {
               "path": "db/migrations/005_personal_referencia.sql",
               "sha": "684386183173131c5978bda16002bcb5dd86a7b0",
               "size": 288,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/db/migrations/005_personal_referencia.sql"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/db/migrations/005_personal_referencia.sql"
             },
             {
               "path": "db/migrations/005_personal_referencia_rollback.sql",
               "sha": "be4512cd0130ddb12db5e03a3a3d22b1e7331f47",
               "size": 211,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/db/migrations/005_personal_referencia_rollback.sql"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/db/migrations/005_personal_referencia_rollback.sql"
             },
             {
               "path": "db/schema.sql",
               "sha": "aec23febadc60bd507d0d855fe281e5ec43cfd2f",
               "size": 9259,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/db/schema.sql"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/db/schema.sql"
             },
             {
               "path": "db/seeds/paciente_expediente_prueba.sql",
               "sha": "210f8cf60649ff2621db0facb2794bec1156660d",
               "size": 497,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/db/seeds/paciente_expediente_prueba.sql"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/db/seeds/paciente_expediente_prueba.sql"
             },
             {
               "path": "db/seeds/personal_medico_prueba.sql",
               "sha": "84e968b22ded5b99081aa8b1e4e5ae1c96f4297b",
               "size": 311,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/db/seeds/personal_medico_prueba.sql"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/db/seeds/personal_medico_prueba.sql"
             },
             {
               "path": "docs/Guia_Integracion_Imagenologia_Modulos.md",
               "sha": "edd3e59e406e38733ebb6645d902b79bd2639ec9",
               "size": 18262,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/docs/Guia_Integracion_Imagenologia_Modulos.md"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/docs/Guia_Integracion_Imagenologia_Modulos.md"
+            },
+            {
+              "path": "nginx/Dockerfile",
+              "sha": "55e5ea8bfd76e3afe4b24803c2c787678d13a03e",
+              "size": 196,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/nginx/Dockerfile"
+            },
+            {
+              "path": "nginx/default.conf",
+              "sha": "179a085060c003e6848050363350a146f2a6ad1e",
+              "size": 858,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/nginx/default.conf"
+            },
+            {
+              "path": "nginx/proxy-api.conf",
+              "sha": "b0810ce28f9ee9dbfa64564939b58c21c45b7177",
+              "size": 465,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/nginx/proxy-api.conf"
             },
             {
               "path": "tools/seguridad-local.js",
-              "sha": "5383a132bce9185c84a51bfb34e8f929a4821050",
-              "size": 4414,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/762cfd5cb2f7042294aa8e2704e5493680262ee1/tools/seguridad-local.js"
+              "sha": "c96bb0596c5ab47fea9a262cbe528ec4d0f519f7",
+              "size": 4222,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/8aa64c821590b27f59faf55c2f6278d3cdc9d0eb/tools/seguridad-local.js"
             }
           ],
           "changes": {
             "added": [
-              ".env.example",
-              "compose.yaml"
+              ".dockerignore",
+              "Dockerfile",
+              "TAIH_Imagenologia.Api/Contracts/EquipoRequests.cs",
+              "TAIH_Imagenologia.Application/Equipos/GestionarEquipos.cs",
+              "TAIH_Imagenologia.Application/Equipos/IEquipoRepository.cs",
+              "TAIH_Imagenologia.Infraestructura/Repository/EquipoRepository.cs",
+              "nginx/Dockerfile",
+              "nginx/default.conf",
+              "nginx/proxy-api.conf"
             ],
             "modified": [
+              ".env.example",
               "README.md",
+              "TAIH_Imagenologia.Api/Controllers/CatalogosController.cs",
+              "TAIH_Imagenologia.Api/Program.cs",
+              "TAIH_Imagenologia.Api/README.md",
+              "TAIH_Imagenologia.Domain/Entidades/Equipos/Equipo.cs",
+              "TAIH_Imagenologia.Infraestructura/DependencyInjection.cs",
+              "TAIH_Imagenologia_Frontend/README.md",
               "TAIH_Imagenologia_Frontend/css/styles.css",
               "TAIH_Imagenologia_Frontend/index.html",
+              "TAIH_Imagenologia_Frontend/js/api.js",
               "TAIH_Imagenologia_Frontend/js/app.js",
-              "db/README.md"
+              "TAIH_Imagenologia_Frontend/js/config.js",
+              "compose.yaml",
+              "tools/seguridad-local.js"
             ],
             "deleted": []
           },
-          "lastChangeDetectedAt": "2026-12-11T21:22:39.140Z",
+          "lastChangeDetectedAt": "2026-12-12T09:41:46.256Z",
           "ci": {
             "status": "observado",
             "runs": [
               {
-                "id": 48870757960,
+                "id": 48952891705,
                 "name": "Validar y compilar - develop",
                 "branch": "develop",
-                "sha": "762cfd5cb2f7042294aa8e2704e5493680262ee1",
+                "sha": "8aa64c821590b27f59faf55c2f6278d3cdc9d0eb",
                 "status": "completed",
                 "conclusion": "success",
-                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/actions/runs/48870757960",
-                "updatedAt": "2026-12-11T20:38:07Z"
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/actions/runs/48952891705",
+                "updatedAt": "2026-12-12T08:34:30Z"
               }
             ]
           }
@@ -37251,6 +37322,16 @@
       "issues": [],
       "pulls": [],
       "recentRuns": [
+        {
+          "id": 48952891705,
+          "name": "Validar y compilar - develop",
+          "branch": "develop",
+          "sha": "8aa64c821590b27f59faf55c2f6278d3cdc9d0eb",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/actions/runs/48952891705",
+          "updatedAt": "2026-12-12T08:34:30Z"
+        },
         {
           "id": 48870757960,
           "name": "Validar y compilar - develop",
@@ -37476,8 +37557,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T08:16:49.505Z",
-      "lastAttemptAt": "2026-12-12T08:16:49.505Z",
+      "indexedAt": "2026-12-12T09:41:46.256Z",
+      "lastAttemptAt": "2026-12-12T09:41:46.256Z",
       "branches": [
         {
           "name": "develop",
@@ -56962,8 +57043,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T08:16:49.505Z",
-      "lastAttemptAt": "2026-12-12T08:16:49.505Z",
+      "indexedAt": "2026-12-12T09:41:46.256Z",
+      "lastAttemptAt": "2026-12-12T09:41:46.256Z",
       "branches": [
         {
           "name": "develop",
@@ -62945,8 +63026,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T08:16:49.505Z",
-      "lastAttemptAt": "2026-12-12T08:16:49.505Z",
+      "indexedAt": "2026-12-12T09:41:46.256Z",
+      "lastAttemptAt": "2026-12-12T09:41:46.256Z",
       "branches": [
         {
           "name": "develop",
@@ -75021,8 +75102,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-12T08:16:49.505Z",
-      "lastAttemptAt": "2026-12-12T08:16:49.505Z",
+      "indexedAt": "2026-12-12T09:41:46.256Z",
+      "lastAttemptAt": "2026-12-12T09:41:46.256Z",
       "branches": [
         {
           "name": "develop",
