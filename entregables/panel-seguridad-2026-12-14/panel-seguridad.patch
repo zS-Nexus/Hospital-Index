@@ -1,5 +1,5 @@
 diff --git a/.dockerignore b/.dockerignore
-index 4751141aa142bc758574448982bf93487ea6f62b..d931153e0be0a0480c7538385fc2133d3419f582 100644
+index 4751141..d931153 100644
 --- a/.dockerignore
 +++ b/.dockerignore
 @@ -7,6 +7,7 @@
@@ -11,7 +11,7 @@ index 4751141aa142bc758574448982bf93487ea6f62b..d931153e0be0a0480c7538385fc2133d
  scripts/
  sql/
 diff --git a/.gitattributes b/.gitattributes
-index 8d479943596ca29a806f978e02ba2ce39c9e6201..8adabed70ebbe48713e49020a0500b097f9b049a 100644
+index 8d47994..8adabed 100644
 --- a/.gitattributes
 +++ b/.gitattributes
 @@ -1,3 +1,6 @@
@@ -23,7 +23,7 @@ index 8d479943596ca29a806f978e02ba2ce39c9e6201..8adabed70ebbe48713e49020a0500b09
  Dockerfile text eol=lf
 +docker-compose*.yml text eol=lf
 diff --git a/.gitignore b/.gitignore
-index 664377fb925014ca6ccc60eea770b043ff71c54a..7eb1bf88037bc8eba6023ad3e16de80c36cbd059 100644
+index 664377f..7eb1bf8 100644
 --- a/.gitignore
 +++ b/.gitignore
 @@ -37,6 +37,7 @@ ScaffoldingReadMe.txt
@@ -35,7 +35,7 @@ index 664377fb925014ca6ccc60eea770b043ff71c54a..7eb1bf88037bc8eba6023ad3e16de80c
  
  # Others
 diff --git a/Dockerfile b/Dockerfile
-index e51aa4e178f67b602d0ff4cbb7f7d0d888db4d6d..8611dc6fb7220f4fc8718a95aab3b2b55fa17173 100644
+index e51aa4e..8611dc6 100644
 --- a/Dockerfile
 +++ b/Dockerfile
 @@ -17,12 +17,14 @@ RUN dotnet restore src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj
@@ -55,7 +55,7 @@ index e51aa4e178f67b602d0ff4cbb7f7d0d888db4d6d..8611dc6fb7220f4fc8718a95aab3b2b5
      ASPNETCORE_ENVIRONMENT=Production \
 diff --git a/docker-compose.tests.yml b/docker-compose.tests.yml
 new file mode 100644
-index 0000000000000000000000000000000000000000..03f3098c65406f7b47b6871eed4f9741851fb282
+index 0000000..03f3098
 --- /dev/null
 +++ b/docker-compose.tests.yml
 @@ -0,0 +1,31 @@
@@ -91,7 +91,7 @@ index 0000000000000000000000000000000000000000..03f3098c65406f7b47b6871eed4f9741
 +volumes:
 +  nuget-test:
 diff --git a/docker-compose.yml b/docker-compose.yml
-index e5a8ef28eca43967e6eb1302c776f4cd946720e9..e73115e284174f5af584d0ec79f2b5df4c1c7fd5 100644
+index e5a8ef2..e73115e 100644
 --- a/docker-compose.yml
 +++ b/docker-compose.yml
 @@ -27,8 +27,9 @@ services:
@@ -142,7 +142,7 @@ index e5a8ef28eca43967e6eb1302c776f4cd946720e9..e73115e284174f5af584d0ec79f2b5df
  secrets:
 diff --git a/docker/postgres/primaria/03-catalogo-roles.sh b/docker/postgres/primaria/03-catalogo-roles.sh
 new file mode 100644
-index 0000000000000000000000000000000000000000..58c2a848c4f8d8916dbaa2bdb8603e6dc1962728
+index 0000000..58c2a84
 --- /dev/null
 +++ b/docker/postgres/primaria/03-catalogo-roles.sh
 @@ -0,0 +1,5 @@
@@ -153,10 +153,10 @@ index 0000000000000000000000000000000000000000..58c2a848c4f8d8916dbaa2bdb8603e6d
 +  -f /catalogos/semilla-roles-retro.sql
 diff --git a/docs/PANEL_SEGURIDAD.md b/docs/PANEL_SEGURIDAD.md
 new file mode 100644
-index 0000000000000000000000000000000000000000..23b708ff774598a82cc4e712646afdb182e3f7cd
+index 0000000..8270d3b
 --- /dev/null
 +++ b/docs/PANEL_SEGURIDAD.md
-@@ -0,0 +1,47 @@
+@@ -0,0 +1,49 @@
 +# Centro de control de Seguridad
 +
 +El panel amplía la pantalla de login sin modificar la repo del profesor. La copia incorpora la revisión de `features/develop` hasta `d5b78275b19212cdd0fac759dc00d05ce9090915`, junto con la propuesta local de catálogo UUID y Docker.
@@ -166,8 +166,9 @@ index 0000000000000000000000000000000000000000..23b708ff774598a82cc4e712646afdb1
 +| Vista | Operaciones conectadas a la API |
 +| --- | --- |
 +| Centro de control | Usuarios, roles, permisos, clientes, sesiones, incidentes y eventos de 24 h; salud primaria/réplica |
++| Proyecto completo · Spider | Consulta remota de diez repos, ramas, SHA, estado e indexedAt; cache de un minuto, error visible si no se puede consultar |
 +| Módulos | Once módulos con UUID y conteo de roles |
-+| Usuarios | Consulta paginada y creación con roles existentes y UUID de personal confirmado |
++| Usuarios | Consulta paginada, creación, reemplazo de roles, activar/desactivar y restablecer contraseña; UUID de personal confirmado |
 +| Roles | Consulta y creación por módulo |
 +| Matriz | Crear permisos y reemplazar su asignación a un rol del mismo módulo |
 +| Aplicaciones | Registrar clientes públicos/confidenciales y rotar secretos con aviso explícito |
@@ -197,16 +198,17 @@ index 0000000000000000000000000000000000000000..23b708ff774598a82cc4e712646afdb1
 +
 +- Los UUID iniciales del catálogo siguen siendo propuesta hasta ratificarse entre equipos.
 +- Falta registrar las URLs de inicio/retorno/cierre y los clientes reales de los consumidores. No se inventan URLs ni identidades de compañeros.
-+- No se han implementado pantallas de modificación de roles de usuarios, desactivación de cuentas o cambio de contraseña; el panel no ofrece botones que simulen esas operaciones.
++- La administración permite modificar roles, activar/desactivar y restablecer contraseñas. Impide desactivar la cuenta propia o retirar su acceso administrativo y protege al último administrador activo con una transacción serializada. No implementa recuperación de contraseña por correo ni MFA.
++- SEG consulta el estado y roles actuales de la persona en la primaria en cada petición JWT. Desactivar una cuenta o cambiar sus roles rechaza su token anterior en SEG. Los consumidores externos deben aplicar su propia política de revocación. Restablecer la contraseña revoca sesiones SSO pero no invalida por sí solo JWT ya emitidos.
 +- Revocar una sesión central no invalida automáticamente los JWT ya emitidos en otros módulos.
 +- Los permisos clínicos por rol, la integración efectiva con cada equipo y el consumidor de bitácora de Quirófano requieren trabajo y evidencia adicionales.
-+- El visor muestra documentación versionada, no una actualización en vivo de todas las repos; Spider sigue siendo la referencia de commits.
++- El visor de documentos conserva una versión por SHA. La nueva vista Proyecto completo consulta el índice remoto de Spider, con cache máximo de un minuto y antigüedad por fuente. No ejecuta las aplicaciones clínicas ni acredita que un módulo esté listo por tener un commit.
 +- Las pruebas aprobadas no certifican todos los casos de uso, ausencia de vulnerabilidades, despliegue productivo ni aceptación por el profesor.
 +
 +Los formularios y reportes están destinados a información técnica. No introducir pacientes, contraseñas ni tokens en descripciones o bitácoras. Los secretos de cliente se muestran una sola vez y no se guardan en el navegador.
 diff --git a/docs/RETRO_SILERIO_2026-12-12.md b/docs/RETRO_SILERIO_2026-12-12.md
 new file mode 100644
-index 0000000000000000000000000000000000000000..29cec85f9d88e45dcd422fef723103d31ef319bd
+index 0000000..29cec85
 --- /dev/null
 +++ b/docs/RETRO_SILERIO_2026-12-12.md
 @@ -0,0 +1,84 @@
@@ -296,7 +298,7 @@ index 0000000000000000000000000000000000000000..29cec85f9d88e45dcd422fef723103d3
 +Referencias técnicas: https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/applying y https://docs.docker.com/compose/how-tos/startup-order/ .
 diff --git a/frontend/login/package-lock.json b/frontend/login/package-lock.json
 new file mode 100644
-index 0000000000000000000000000000000000000000..17e79c95d4f53881eed2c1a91b73ed4a4cb39f86
+index 0000000..17e79c9
 --- /dev/null
 +++ b/frontend/login/package-lock.json
 @@ -0,0 +1,394 @@
@@ -695,7 +697,7 @@ index 0000000000000000000000000000000000000000..17e79c95d4f53881eed2c1a91b73ed4a
 +  }
 +}
 diff --git a/frontend/login/package.json b/frontend/login/package.json
-index fafa07104f43e8288b117e5af1252bd60403dbf1..3365c10468770c3855f1a9f5dc4e4fd9cf58a3bf 100644
+index fafa071..3365c10 100644
 --- a/frontend/login/package.json
 +++ b/frontend/login/package.json
 @@ -3,10 +3,12 @@
@@ -712,7 +714,7 @@ index fafa07104f43e8288b117e5af1252bd60403dbf1..3365c10468770c3855f1a9f5dc4e4fd9
    }
  }
 diff --git a/frontend/login/src/login.ts b/frontend/login/src/login.ts
-index 1d736c5c0b943c9d8b16f44cbb936b7390e9a092..f97639b8abca12532756b0d145553aee523201ea 100644
+index 1d736c5..f97639b 100644
 --- a/frontend/login/src/login.ts
 +++ b/frontend/login/src/login.ts
 @@ -14,6 +14,8 @@
@@ -778,10 +780,10 @@ index 1d736c5c0b943c9d8b16f44cbb936b7390e9a092..f97639b8abca12532756b0d145553aee
      ui.vistaPanel.hidden = true;
 diff --git a/frontend/login/src/panel.ts b/frontend/login/src/panel.ts
 new file mode 100644
-index 0000000000000000000000000000000000000000..71aa6909517df7b6772b76a1db21d30d7550c17e
+index 0000000..c9031d7
 --- /dev/null
 +++ b/frontend/login/src/panel.ts
-@@ -0,0 +1,242 @@
+@@ -0,0 +1,287 @@
 +type Fila = Record<string, any>;
 +type Respuesta = { data: any; meta?: { pagina: number; total: number; tamanoPagina: number }; pruebas?: any[] };
 +type Cliente = (ruta: string, opciones?: RequestInit, conCookie?: boolean) => Promise<Response>;
@@ -794,7 +796,7 @@ index 0000000000000000000000000000000000000000..71aa6909517df7b6772b76a1db21d30d
 +let autorizado = false;
 +let dialogo: HTMLDialogElement | null = null;
 +const vistas = [
-+    ["resumen", "Centro de control"], ["modulos", "Módulos del hospital"], ["usuarios", "Usuarios"],
++    ["resumen", "Centro de control"], ["proyecto", "Proyecto completo · Spider"], ["modulos", "Módulos del hospital"], ["usuarios", "Usuarios"],
 +    ["roles", "Roles departamentales"], ["permisos", "Matriz de permisos"], ["aplicaciones", "Aplicaciones SSO"],
 +    ["sesiones", "Sesiones"], ["bitacora", "Bitácora"], ["incidentes", "Incidentes"],
 +    ["hallazgos", "Hallazgos y pruebas"], ["requisitos", "Requisitos de Seguridad"],
@@ -872,6 +874,28 @@ index 0000000000000000000000000000000000000000..71aa6909517df7b6772b76a1db21d30d
 +        nodo("p", "Datos de la API y documentación versionada del proyecto."));
 +    h.append(texto, boton("Actualizar", () => abrir(id))); return h;
 +}
++function gestionarUsuario(usuario: Fila, titulo: string, campos: HTMLElement[], guardar: (datos: FormData) => Promise<void>) {
++    dialogo?.remove(); const actual = nodo("dialog", undefined, "panel-dialogo"); dialogo = actual;
++    actual.append(nodo("h2", `${titulo} · ${usuario.nombreUsuario}`));
++    const editor = formulario(titulo, campos, async f => { await guardar(f); actual.close(); actual.remove(); dialogo = null; await abrir("usuarios"); });
++    editor.open = true; actual.append(editor, boton("Cancelar", () => { actual.close(); actual.remove(); dialogo = null; }));
++    actual.addEventListener("close", () => actual.replaceChildren()); document.body.append(actual); actual.showModal();
++}
++function editarRolesUsuario(u: Fila) {
++    const selector = campo("Roles autorizados", "roles", "select", roles.map(r => [r.id, `${r.modulo}_${r.codigo}`]));
++    const select = selector.querySelector("select")!; select.multiple = true; select.size = 12;
++    for (const op of select.options) { const rol = roles.find(r => r.id === op.value)!; op.selected = u.roles.includes(`${rol.modulo}_${rol.codigo}`); }
++    gestionarUsuario(u, "Guardar roles", [selector], async f => {
++        await enviar(`/api/administracion/usuarios/${u.id}/roles`, { roles: f.getAll("roles") }, "PUT");
++    });
++}
++function passwordUsuario(u: Fila) {
++    const password = campo("Nueva contraseña (12 a 256 caracteres)", "password", "password");
++    const input = password.querySelector("input")!; input.minLength = 12; input.maxLength = 256;
++    gestionarUsuario(u, "Restablecer contraseña", [password, nota("La contraseña no se muestra en listados ni en bitácoras. Entregarla por un canal autorizado.")], async f => {
++        await enviar(`/api/administracion/usuarios/${u.id}/password`, { password: f.get("password") }, "PUT"); input.value = "";
++    });
++}
 +function paginacion(r: Respuesta, pagina: number, cargar: (p: number) => unknown) {
 +    const p = nodo("div", undefined, "panel-paginacion"), total = r.meta?.total ?? 0, tamano = r.meta?.tamanoPagina ?? 30;
 +    const anterior = boton("Anterior", () => cargar(pagina - 1)), siguiente = boton("Siguiente", () => cargar(pagina + 1));
@@ -897,6 +921,23 @@ index 0000000000000000000000000000000000000000..71aa6909517df7b6772b76a1db21d30d
 +        if (d.permisos === 0) contenido.append(boton("Configurar catálogo administrativo SEG", async () => {
 +            await enviar("/api/administracion/configuracion-inicial"); await abrir("resumen");
 +        }, "primario"));
++    } else if (id === "proyecto") {
++        const r = await api("/api/administracion/proyecto"), d = r.data;
++        contenido.append(nota(d.aviso), nota(`Consulta remota: ${fecha(d.consultadoUtc)}. Generación del índice: ${fecha(d.generatedAt)}.`));
++        const grid = nodo("div", undefined, "panel-grid");
++        d.repositorios.forEach((repo: Fila) => {
++            const card = nodo("article", undefined, "panel-tarjeta");
++            const minutos = repo.indexedAt ? Math.max(0, Math.floor((Date.now() - Date.parse(repo.indexedAt)) / 60000)) : null;
++            const vigente = repo.estado === "ok" && minutos !== null && minutos <= 20;
++            card.append(nodo("h3", repo.nombre), etiqueta(vigente ? "Consulta reciente" : "Revisar vigencia", vigente),
++                nodo("p", `${repo.repository} · estado: ${repo.estado}`), nodo("p", `Última consulta exitosa: ${fecha(repo.indexedAt)} · ${minutos ?? "?"} min.`),
++                nodo("p", `Rama de integración: ${repo.ramaIntegracion ?? "Por confirmar"}`),
++                tabla(["Rama", "Commit"], repo.ramas.map((b: Fila) => [b.nombre, b.sha])));
++            const enlace = nodo("a", "Consultar repositorio");
++            enlace.href = `https://github.com/${encodeURIComponent(String(repo.repository).split("/")[0])}/${encodeURIComponent(String(repo.repository).split("/")[1])}`;
++            enlace.target = "_blank"; enlace.rel = "noopener noreferrer"; card.append(enlace); grid.append(card);
++        });
++        contenido.append(grid, nota("Este panorama muestra el proyecto indexado. Para operar un módulo clínico debe ejecutarse su aplicación y registrarse su URL real en Aplicaciones SSO."));
 +    } else if (id === "modulos") {
 +        const grid = nodo("div", undefined, "panel-grid");
 +        modulos.forEach(m => { const a = nodo("article", undefined, "panel-tarjeta"), codigo = m.attributes.codigo;
@@ -911,8 +952,14 @@ index 0000000000000000000000000000000000000000..71aa6909517df7b6772b76a1db21d30d
 +                const asignados = f.getAll("roles").map(valor => roles.find(r => r.id === valor)!).map(r => ({ modulo: r.modulo, codigo: r.codigo }));
 +                await enviar("/api/usuarios", { nombreUsuario: f.get("nombreUsuario"), personalUuid: f.get("personalUuid"), password: f.get("password"), roles: asignados });
 +                const input = obtener("panel-contenido").querySelector<HTMLInputElement>('input[type="password"]'); if (input) input.value = "";
-+            }), tabla(["Usuario", "Roles", "Estado", "Alta", "UUID de personal"], r.data.map((u: Fila) => [u.nombreUsuario, u.roles,
-+                etiqueta(u.bloqueado ? "Bloqueado" : u.activo ? "Activo" : "Inactivo", u.activo && !u.bloqueado), fecha(u.creadoUtc), u.personalUuid])), paginacion(r, pagina, p => abrir(id, p)));
++            }), tabla(["Usuario", "Roles", "Estado", "Alta", "UUID de personal", "Administrar"], r.data.map((u: Fila) => {
++                const acciones = nodo("div");
++                acciones.append(boton("Editar roles", () => editarRolesUsuario(u)), boton(u.activo ? "Desactivar" : "Activar", async () => {
++                    if (!window.confirm(`¿${u.activo ? "Desactivar" : "Activar"} la cuenta ${u.nombreUsuario}?`)) return;
++                    await enviar(`/api/administracion/usuarios/${u.id}/estado`, { activo: !u.activo }, "PUT"); await abrir(id, pagina);
++                }), boton("Restablecer contraseña", () => passwordUsuario(u)));
++                return [u.nombreUsuario, u.roles, etiqueta(u.bloqueado ? "Bloqueado" : u.activo ? "Activo" : "Inactivo", u.activo && !u.bloqueado), fecha(u.creadoUtc), u.personalUuid, acciones];
++            })), paginacion(r, pagina, p => abrir(id, p)), nota("Los cambios revocan las sesiones SSO centrales. SEG valida el estado y los roles actuales en cada petición; los JWT en consumidores externos mantienen su política de vigencia. Tras restablecer una contraseña, los JWT ya emitidos conservan su vencimiento."));
 +    } else if (id === "roles") {
 +        roles = (await api("/api/roles")).data;
 +        contenido.append(formulario("Registrar rol", [campo("Módulo", "modulo", "select", opcionesModulo()), campo("Código del rol", "codigo"), campo("Nombre", "nombre")], async f => {
@@ -1026,10 +1073,10 @@ index 0000000000000000000000000000000000000000..71aa6909517df7b6772b76a1db21d30d
 +}
 diff --git a/frontend/login/test/panel.test.mjs b/frontend/login/test/panel.test.mjs
 new file mode 100644
-index 0000000000000000000000000000000000000000..ff96d4e2e854bc41566eadb2a2253ad809cfa899
+index 0000000..7a58b0b
 --- /dev/null
 +++ b/frontend/login/test/panel.test.mjs
-@@ -0,0 +1,43 @@
+@@ -0,0 +1,56 @@
 +import test from 'node:test';
 +import assert from 'node:assert/strict';
 +import { JSDOM } from 'jsdom';
@@ -1073,9 +1120,22 @@ index 0000000000000000000000000000000000000000..ff96d4e2e854bc41566eadb2a2253ad8
 +  assert.match(document.getElementById('panel-contenido').textContent,/<img src=x/);
 +  assert.equal(document.querySelectorAll('img,script').length,0); panel.limpiarPanel(); dom.window.close();
 +});
++
++test('El panorama del proyecto conserva la advertencia de fuentes antiguas y muestra ramas', async () => {
++  const {dom,panel}=await entorno();
++  await panel.iniciarPanel(async ruta => ruta.endsWith('/proyecto') ? Response.json({data:{
++    aviso:'Consulta de prueba; no acredita aceptación',generatedAt:'2026-12-14T00:00:00Z',consultadoUtc:'2026-12-14T00:00:00Z',
++    repositorios:[{nombre:'Urgencias',repository:'ITD-CoordinacionCC/TAIH_Urgencias',estado:'error',indexedAt:'2020-01-01T00:00:00Z',ramaIntegracion:'develop',ramas:[{nombre:'develop',sha:'commit-evidencia'}]}]
++  }}) : respuesta(ruta),['SEG_ADMIN']);
++  [...document.querySelectorAll('nav button')].find(x=>x.dataset.vista==='proyecto').click();
++  await new Promise(resolve=>setImmediate(resolve));
++  const texto=document.getElementById('panel-contenido').textContent;
++  assert.match(texto,/Revisar vigencia/); assert.match(texto,/commit-evidencia/); assert.match(texto,/estado: error/);
++  panel.limpiarPanel(); dom.window.close();
++});
 diff --git a/scripts/configurar-panel-local.ps1 b/scripts/configurar-panel-local.ps1
 new file mode 100644
-index 0000000000000000000000000000000000000000..93a0981773e937f09991d3cc300434c7747995aa
+index 0000000..93a0981
 --- /dev/null
 +++ b/scripts/configurar-panel-local.ps1
 @@ -0,0 +1,16 @@
@@ -1096,7 +1156,7 @@ index 0000000000000000000000000000000000000000..93a0981773e937f09991d3cc300434c7
 +    Write-Host "Catálogo SEG configurado: $($resultado.data.permisosAdministrativos) permisos administrativos. No se crearon cuentas ni clientes externos."
 +} finally { $valores=$null; $body=$null; $login=$null; $headers=$null; Pop-Location }
 diff --git a/scripts/hospital_seguridad_migrations.sql b/scripts/hospital_seguridad_migrations.sql
-index 4e2c2f97b73d1613d8504b03104c60b379397d7a..a9a84e39967785d72da8627e92825b1212103064 100644
+index 4e2c2f9..a9a84e3 100644
 --- a/scripts/hospital_seguridad_migrations.sql
 +++ b/scripts/hospital_seguridad_migrations.sql
 @@ -437,3 +437,84 @@ BEGIN
@@ -1186,7 +1246,7 @@ index 4e2c2f97b73d1613d8504b03104c60b379397d7a..a9a84e39967785d72da8627e92825b12
 +
 diff --git a/scripts/iniciar-retro.cmd b/scripts/iniciar-retro.cmd
 new file mode 100644
-index 0000000000000000000000000000000000000000..3a6147bbf243ae9ba2be04762e69377c4567978f
+index 0000000..3a6147b
 --- /dev/null
 +++ b/scripts/iniciar-retro.cmd
 @@ -0,0 +1,15 @@
@@ -1207,7 +1267,7 @@ index 0000000000000000000000000000000000000000..3a6147bbf243ae9ba2be04762e69377c
 +exit /b %errorlevel%
 diff --git a/scripts/obtener-url-retro.ps1 b/scripts/obtener-url-retro.ps1
 new file mode 100644
-index 0000000000000000000000000000000000000000..a743277a7f70736e4ef203d466d51762013f09c0
+index 0000000..a743277
 --- /dev/null
 +++ b/scripts/obtener-url-retro.ps1
 @@ -0,0 +1,9 @@
@@ -1222,7 +1282,7 @@ index 0000000000000000000000000000000000000000..a743277a7f70736e4ef203d466d51762
 +}
 diff --git a/scripts/preparar-retro-local.ps1 b/scripts/preparar-retro-local.ps1
 new file mode 100644
-index 0000000000000000000000000000000000000000..95701674906b2454b4a739a97e1bfcdcdb26e9e5
+index 0000000..9570167
 --- /dev/null
 +++ b/scripts/preparar-retro-local.ps1
 @@ -0,0 +1,52 @@
@@ -1280,10 +1340,10 @@ index 0000000000000000000000000000000000000000..95701674906b2454b4a739a97e1bfcdc
 +finally { Pop-Location }
 diff --git a/scripts/probar-demo-retro.ps1 b/scripts/probar-demo-retro.ps1
 new file mode 100644
-index 0000000000000000000000000000000000000000..8315e807121b359a0b58f72aa8df5ec721073a4b
+index 0000000..a5e4250
 --- /dev/null
 +++ b/scripts/probar-demo-retro.ps1
-@@ -0,0 +1,36 @@
+@@ -0,0 +1,37 @@
 +#Requires -Version 7
 +$ErrorActionPreference = 'Stop'
 +. (Join-Path $PSScriptRoot 'obtener-url-retro.ps1')
@@ -1314,6 +1374,7 @@ index 0000000000000000000000000000000000000000..8315e807121b359a0b58f72aa8df5ec7
 +    if ($resumenPanel.data.permisos -lt 16) { throw 'Falta configurar el catálogo administrativo SEG.' }
 +    $htmlPanel = Invoke-WebRequest "$urlApiRetro/"
 +    if ($htmlPanel.Content -notmatch 'panel-nav') { throw 'El contenedor todavía muestra la pantalla antigua; reconstruya la API.' }
++    if ($htmlPanel.Content -notmatch '2026-12-14.2') { throw 'Falta reconstruir la API con la vista de proyecto y gestion de cuentas.' }
 +    Write-Host 'Demo Docker: login, catálogo de once UUID y cookie SSO comprobados. No se muestran secretos.'
 +    Write-Host 'Panel: interfaz, 32 requisitos y catálogo administrativo disponibles.'
 +} finally {
@@ -1322,7 +1383,7 @@ index 0000000000000000000000000000000000000000..8315e807121b359a0b58f72aa8df5ec7
 +}
 diff --git a/scripts/probar-retro-docker.ps1 b/scripts/probar-retro-docker.ps1
 new file mode 100644
-index 0000000000000000000000000000000000000000..dcd167a0d36b4790ad98477a3a5a296c04d24e67
+index 0000000..dcd167a
 --- /dev/null
 +++ b/scripts/probar-retro-docker.ps1
 @@ -0,0 +1,18 @@
@@ -1346,7 +1407,7 @@ index 0000000000000000000000000000000000000000..dcd167a0d36b4790ad98477a3a5a296c
 +}
 diff --git a/sql/semilla-roles-retro.sql b/sql/semilla-roles-retro.sql
 new file mode 100644
-index 0000000000000000000000000000000000000000..0fbec68b438fc25d86c762d8f62b1fd067d6052c
+index 0000000..0fbec68
 --- /dev/null
 +++ b/sql/semilla-roles-retro.sql
 @@ -0,0 +1,47 @@
@@ -1399,7 +1460,7 @@ index 0000000000000000000000000000000000000000..0fbec68b438fc25d86c762d8f62b1fd0
 +COMMIT;
 diff --git a/sql/verificar-catalogo.sql b/sql/verificar-catalogo.sql
 new file mode 100644
-index 0000000000000000000000000000000000000000..6d2a501b070b21f9dfcaa3e3240e6a7264606cb5
+index 0000000..6d2a501
 --- /dev/null
 +++ b/sql/verificar-catalogo.sql
 @@ -0,0 +1,15 @@
@@ -1420,7 +1481,7 @@ index 0000000000000000000000000000000000000000..6d2a501b070b21f9dfcaa3e3240e6a72
 +SELECT "MigrationId" FROM "__EFMigrationsHistory" ORDER BY "MigrationId";
 diff --git a/src/TAIH.Seguridad.Api/Controllers/AdministracionController.cs b/src/TAIH.Seguridad.Api/Controllers/AdministracionController.cs
 new file mode 100644
-index 0000000000000000000000000000000000000000..7f78b915f4111ff69461900dcc526aaac08238b7
+index 0000000..7f78b91
 --- /dev/null
 +++ b/src/TAIH.Seguridad.Api/Controllers/AdministracionController.cs
 @@ -0,0 +1,213 @@
@@ -1639,7 +1700,7 @@ index 0000000000000000000000000000000000000000..7f78b915f4111ff69461900dcc526aaa
 +    [Required, RegularExpression("^(BAJA|MEDIA|ALTA|CRITICA)$")] string Severidad);
 diff --git a/src/TAIH.Seguridad.Api/Controllers/CatalogoModulosController.cs b/src/TAIH.Seguridad.Api/Controllers/CatalogoModulosController.cs
 new file mode 100644
-index 0000000000000000000000000000000000000000..5d804a5ad9e7325518b8564aeb7a9c82ed2c1d99
+index 0000000..5d804a5
 --- /dev/null
 +++ b/src/TAIH.Seguridad.Api/Controllers/CatalogoModulosController.cs
 @@ -0,0 +1,32 @@
@@ -1675,9 +1736,146 @@ index 0000000000000000000000000000000000000000..5d804a5ad9e7325518b8564aeb7a9c82
 +
 +public sealed record ModuloAttributes(string Codigo, string Nombre);
 +public sealed record ModuloResource(string Type, Guid Id, ModuloAttributes Attributes);
+diff --git a/src/TAIH.Seguridad.Api/Controllers/GestionUsuariosController.cs b/src/TAIH.Seguridad.Api/Controllers/GestionUsuariosController.cs
+new file mode 100644
+index 0000000..1a86df4
+--- /dev/null
++++ b/src/TAIH.Seguridad.Api/Controllers/GestionUsuariosController.cs
+@@ -0,0 +1,84 @@
++using System.ComponentModel.DataAnnotations;
++using Microsoft.AspNetCore.Authorization;
++using Microsoft.AspNetCore.Mvc;
++using Microsoft.EntityFrameworkCore;
++using TAIH.Seguridad.Api.Contracts;
++using TAIH.Seguridad.Api.Auditoria;
++using TAIH.Seguridad.Application.Auth;
++using TAIH.Seguridad.Application.Auditoria;
++using TAIH.Seguridad.Domain.Entities;
++using TAIH.Seguridad.Infrastructure.Persistence;
++
++namespace TAIH.Seguridad.Api.Controllers;
++
++[ApiController, Authorize(Roles = "SEG_ADMIN"), Route("api/administracion/usuarios")]
++public sealed class GestionUsuariosController(SeguridadDbContext db, IPasswordHasher hasher, IBitacora bitacora) : ControllerBase
++{
++    [HttpPut("{id:guid}/roles")]
++    public async Task<IActionResult> Roles(Guid id, RolesUsuario body, CancellationToken ct)
++    {
++        var ids = body.Roles.Distinct().ToArray();
++        if (ids.Length is < 1 or > 100) return Error(400, "ROLES_INVALIDOS", "Seleccione entre uno y cien roles existentes.");
++        if (await db.Roles.CountAsync(x => ids.Contains(x.Id), ct) != ids.Length)
++            return Error(400, "ROL_DESCONOCIDO", "Uno o mas roles no existen.");
++        await using var tx = await db.Database.BeginTransactionAsync(ct);
++        await db.Database.ExecuteSqlRawAsync("SELECT pg_advisory_xact_lock(729400122)", ct);
++        var usuario = await db.Usuarios.SingleOrDefaultAsync(x => x.Id == id, ct);
++        if (usuario is null) return Error(404, "USUARIO_NO_ENCONTRADO", "No existe ese usuario.");
++        var conservaAdmin = await db.Roles.AnyAsync(x => ids.Contains(x.Id) && x.Modulo == "SEG" && x.Codigo == "ADMIN", ct);
++        if (!conservaAdmin && (User.FindFirst("sub")?.Value == id.ToString() || await EsUltimoAdmin(id, ct)))
++            return Error(409, "PROTECCION_ADMIN", "No puede retirar su propio acceso administrativo ni el del ultimo administrador activo.");
++        await db.UsuariosRoles.Where(x => x.UsuarioId == id).ExecuteDeleteAsync(ct);
++        db.UsuariosRoles.AddRange(ids.Select(rol => new UsuarioRol(id, rol)));
++        await RevocarSesiones(id, ct);
++        await db.SaveChangesAsync(ct); await tx.CommitAsync(ct);
++        await Auditar("USUARIO_ROLES_MODIFICADOS", id, ct);
++        return NoContent();
++    }
++
++    [HttpPut("{id:guid}/estado")]
++    public async Task<IActionResult> Estado(Guid id, EstadoUsuario body, CancellationToken ct)
++    {
++        await using var tx = await db.Database.BeginTransactionAsync(ct);
++        await db.Database.ExecuteSqlRawAsync("SELECT pg_advisory_xact_lock(729400122)", ct);
++        var usuario = await db.Usuarios.SingleOrDefaultAsync(x => x.Id == id, ct);
++        if (usuario is null) return Error(404, "USUARIO_NO_ENCONTRADO", "No existe ese usuario.");
++        if (body.Activo == false && (User.FindFirst("sub")?.Value == id.ToString() || await EsUltimoAdmin(id, ct)))
++            return Error(409, "PROTECCION_ADMIN", "No puede desactivar su propia cuenta ni el ultimo administrador activo.");
++        usuario.EstablecerActivo(body.Activo!.Value);
++        if (body.Activo == false) await RevocarSesiones(id, ct);
++        await db.SaveChangesAsync(ct); await tx.CommitAsync(ct);
++        await Auditar(body.Activo == true ? "USUARIO_ACTIVADO" : "USUARIO_DESACTIVADO", id, ct);
++        return NoContent();
++    }
++
++    [HttpPut("{id:guid}/password")]
++    public async Task<IActionResult> Password(Guid id, PasswordUsuario body, CancellationToken ct)
++    {
++        var usuario = await db.Usuarios.SingleOrDefaultAsync(x => x.Id == id, ct);
++        if (usuario is null) return Error(404, "USUARIO_NO_ENCONTRADO", "No existe ese usuario.");
++        usuario.CambiarPassword(hasher.Hash(body.Password));
++        await RevocarSesiones(id, ct); await db.SaveChangesAsync(ct);
++        await Auditar("PASSWORD_RESTABLECIDA_ADMIN", id, ct);
++        return NoContent();
++    }
++
++    private async Task<bool> EsUltimoAdmin(Guid id, CancellationToken ct)
++    {
++        var administradores = db.Usuarios.Where(u => u.Activo && db.UsuariosRoles.Any(r => r.UsuarioId == u.Id && r.Activo && r.Rol.Modulo == "SEG" && r.Rol.Codigo == "ADMIN"));
++        return await administradores.AnyAsync(u => u.Id == id, ct) && !await administradores.AnyAsync(u => u.Id != id, ct);
++    }
++    private async Task RevocarSesiones(Guid id, CancellationToken ct)
++    {
++        var sesiones = await db.Sesiones.Where(x => x.UsuarioId == id && x.RevocadaUtc == null).ToListAsync(ct);
++        foreach (var sesion in sesiones) sesion.Revocar(DateTime.UtcNow);
++    }
++    private ObjectResult Error(int status, string code, string detail) => StatusCode(status,
++        new ApiErrorResponse([new ApiError(code, "Usuarios", detail, status)]));
++    private Task Auditar(string accion, Guid id, CancellationToken ct) => bitacora.RegistrarAsync(
++        BitacoraActividades.DelToken(User, accion, ResultadosActividad.Exito, $"usuario/{id}"), ct);
++}
++
++public sealed record RolesUsuario([Required] Guid[] Roles);
++public sealed record EstadoUsuario([Required] bool? Activo);
++public sealed record PasswordUsuario([Required, StringLength(256, MinimumLength = 12)] string Password);
+diff --git a/src/TAIH.Seguridad.Api/Controllers/ProyectoController.cs b/src/TAIH.Seguridad.Api/Controllers/ProyectoController.cs
+new file mode 100644
+index 0000000..39a0075
+--- /dev/null
++++ b/src/TAIH.Seguridad.Api/Controllers/ProyectoController.cs
+@@ -0,0 +1,41 @@
++using System.Text.Json;
++using Microsoft.AspNetCore.Authorization;
++using Microsoft.AspNetCore.Mvc;
++using Microsoft.Extensions.Caching.Memory;
++
++namespace TAIH.Seguridad.Api.Controllers;
++
++[ApiController, Authorize(Roles = "SEG_ADMIN"), Route("api/administracion/proyecto")]
++public sealed class ProyectoController(IHttpClientFactory clientes, IMemoryCache cache) : ControllerBase
++{
++    private const string FuenteSpider = "https://zs-nexus.github.io/Hospital-Index/data/index.json";
++    [HttpGet]
++    public async Task<IActionResult> Obtener(CancellationToken ct)
++    {
++        if (cache.TryGetValue<JsonElement>("spider-proyecto", out var guardado)) return Ok(new { data = guardado });
++        try
++        {
++            var cliente = clientes.CreateClient("spider");
++            using var documento = JsonDocument.Parse(await cliente.GetStringAsync(FuenteSpider, ct));
++            var root = documento.RootElement;
++            var repos = root.GetProperty("repositories").EnumerateArray().Select(r => new {
++                id = Valor(r, "id"), nombre = Valor(r, "name"), repository = Valor(r, "repository"),
++                estado = Valor(r, "status"), indexedAt = Valor(r, "indexedAt"), lastAttemptAt = Valor(r, "lastAttemptAt"),
++                ramaIntegracion = Valor(r, "integrationBranch"),
++                ramas = r.GetProperty("branches").EnumerateArray().Select(b => new { nombre = Valor(b, "name"), sha = Valor(b, "sha") }).ToArray()
++            }).ToArray();
++            var resultado = JsonSerializer.SerializeToElement(new { consultadoUtc = DateTime.UtcNow,
++                generatedAt = Valor(root, "generatedAt"), fuente = FuenteSpider, repositorios = repos,
++                aviso = "Consulta publica de Spider. La vigencia depende de indexedAt y estado de cada fuente; no acredita aceptacion funcional. Cache de hasta un minuto." });
++            cache.Set("spider-proyecto", resultado, TimeSpan.FromMinutes(1));
++            return Ok(new { data = resultado });
++        }
++        catch (Exception e) when (e is HttpRequestException or JsonException or KeyNotFoundException or TaskCanceledException or InvalidOperationException)
++        {
++            if (ct.IsCancellationRequested) throw;
++            return StatusCode(503, new { errors = new[] { new { code = "SPIDER_NO_DISPONIBLE", title = "Spider",
++                detail = "No fue posible validar el indice remoto. No se presenta una fuente antigua como actual.", status = 503 } } });
++        }
++    }
++    private static string? Valor(JsonElement e, string nombre) => e.TryGetProperty(nombre, out var valor) && valor.ValueKind == JsonValueKind.String ? valor.GetString() : null;
++}
 diff --git a/src/TAIH.Seguridad.Api/Datos/contexto-seguridad.json b/src/TAIH.Seguridad.Api/Datos/contexto-seguridad.json
 new file mode 100644
-index 0000000000000000000000000000000000000000..5280c017855a56abf4dd6e95d895d3d22d5ea464
+index 0000000..5280c01
 --- /dev/null
 +++ b/src/TAIH.Seguridad.Api/Datos/contexto-seguridad.json
 @@ -0,0 +1,912 @@
@@ -2595,14 +2793,16 @@ index 0000000000000000000000000000000000000000..5280c017855a56abf4dd6e95d895d3d2
 +}
 \ No newline at end of file
 diff --git a/src/TAIH.Seguridad.Api/Program.cs b/src/TAIH.Seguridad.Api/Program.cs
-index 171789829256568af1d5f81d946fb10b68594845..666a34f98e489c5ea7e77027aca2c1688f8719f0 100644
+index 1717898..859fef4 100644
 --- a/src/TAIH.Seguridad.Api/Program.cs
 +++ b/src/TAIH.Seguridad.Api/Program.cs
-@@ -14,12 +14,19 @@ using TAIH.Seguridad.Api.Auth.Sso;
+@@ -14,12 +14,21 @@ using TAIH.Seguridad.Api.Auth.Sso;
  using TAIH.Seguridad.Api.Controllers;
  using TAIH.Seguridad.Api.Auditoria;
  using TAIH.Seguridad.Application.Auditoria;
 +using Microsoft.AspNetCore.DataProtection;
++using Microsoft.EntityFrameworkCore;
++using TAIH.Seguridad.Infrastructure.Persistence;
  
  var builder = WebApplication.CreateBuilder(args);
  
@@ -2618,8 +2818,39 @@ index 171789829256568af1d5f81d946fb10b68594845..666a34f98e489c5ea7e77027aca2c168
  builder.Services.Configure<Microsoft.AspNetCore.Mvc.ApiBehaviorOptions>(options =>
  {
      options.InvalidModelStateResponseFactory = context =>
+@@ -47,6 +56,10 @@ builder.Services.AddSingleton<ITokenIssuer>(provider => provider.GetRequiredServ
+ // SSO y tokens de servicio (OAuth 2.0 / OpenID Connect).
+ builder.Services.AddSingleton<CodigosAutorizacion>();
+ builder.Services.AddMemoryCache();
++builder.Services.AddHttpClient("spider", client => {
++    client.Timeout = TimeSpan.FromSeconds(10);
++    client.MaxResponseContentBufferSize = 32 * 1024 * 1024;
++});
+ builder.Services.AddRateLimiter(limiter => limiter.AddPolicy(ConnectController.PoliticaToken, context =>
+     RateLimitPartition.GetFixedWindowLimiter(context.Connection.RemoteIpAddress?.ToString() ?? "desconocida",
+         _ => new FixedWindowRateLimiterOptions
+@@ -109,6 +122,19 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme).AddJw
+     };
+     options.Events = new JwtBearerEvents
+     {
++        OnTokenValidated = async context =>
++        {
++            // Solo personas: los tokens de servicio conservan su contrato independiente.
++            if (context.Principal?.HasClaim(c => c.Type == "personalUuid") != true) return;
++            if (!Guid.TryParse(context.Principal.FindFirst("sub")?.Value, out var id)) { context.Fail("Identidad invalida."); return; }
++            var db = context.HttpContext.RequestServices.GetRequiredService<SeguridadDbContext>();
++            var usuario = await db.Usuarios.AsNoTracking().Include(x => x.Roles).ThenInclude(x => x.Rol)
++                .SingleOrDefaultAsync(x => x.Id == id, context.HttpContext.RequestAborted);
++            var actuales = usuario?.Roles.Where(x => x.Activo).Select(x => $"{x.Rol.Modulo}_{x.Rol.Codigo}").ToHashSet();
++            var emitidos = context.Principal.FindAll("rol").Select(x => x.Value).ToHashSet();
++            if (usuario is null || !usuario.Activo || usuario.EstaBloqueado(DateTime.UtcNow) || actuales is null || !actuales.SetEquals(emitidos))
++                context.Fail("La cuenta o sus roles cambiaron; inicie sesion nuevamente.");
++        },
+         // Token alterado, vencido o firmado con otra llave (CU13, CU18). Nunca se guarda el token.
+         OnAuthenticationFailed = context => context.HttpContext.RequestServices.GetRequiredService<IBitacora>()
+             .RegistrarAsync(new Actividad(AccionesSeguridad.TokenInvalido, ResultadosActividad.Fallo,
 diff --git a/src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj b/src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj
-index cfdb1abcdb240fb5261ace43e228ba4b22debe41..75f9fe5651f5d9e91dcf934383749708b1059198 100644
+index cfdb1ab..75f9fe5 100644
 --- a/src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj
 +++ b/src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj
 @@ -18,6 +18,7 @@
@@ -2632,7 +2863,7 @@ index cfdb1abcdb240fb5261ace43e228ba4b22debe41..75f9fe5651f5d9e91dcf934383749708
      <ProjectReference Include="..\TAIH.Seguridad.SecurityLibrary\TAIH.Seguridad.SecurityLibrary.csproj" />
 diff --git a/src/TAIH.Seguridad.Api/wwwroot/css/panel.css b/src/TAIH.Seguridad.Api/wwwroot/css/panel.css
 new file mode 100644
-index 0000000000000000000000000000000000000000..b81498c2fd7932af68278047667f3900d4c40f50
+index 0000000..b81498c
 --- /dev/null
 +++ b/src/TAIH.Seguridad.Api/wwwroot/css/panel.css
 @@ -0,0 +1,3 @@
@@ -2640,18 +2871,22 @@ index 0000000000000000000000000000000000000000..b81498c2fd7932af68278047667f3900
 +body{background:var(--fondo);color:var(--tinta);font-family:Inter,Segoe UI,Arial,sans-serif}.contenedor{max-width:none;padding:24px;min-height:90vh}#vista-login{margin:auto;max-width:440px}#vista-panel{width:100%;max-width:1540px;margin:auto;background:white;border:1px solid var(--borde);border-radius:20px;box-shadow:0 12px 40px #18264c08;overflow:hidden}.aplicacion>.encabezado{padding:22px 30px;margin:0;align-items:center;border-bottom:1px solid var(--borde)}.aplicacion .marca{background:#eef0ff;color:var(--acento);font-size:12px}.aplicacion h1{font-size:22px;margin:5px 0}.aplicacion .subtitulo{margin:4px 0;font-size:13px}.panel-layout{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:660px}.panel-sidebar{background:#16213b;color:white;padding:26px 16px;display:flex;flex-direction:column}.panel-marca{font-size:10px;letter-spacing:1.5px;color:#a9b8dd;padding:0 10px;margin-bottom:22px}#panel-nav{display:flex;flex-direction:column;gap:5px}#panel-nav button{border:0;background:none;text-align:left;color:#c1cbe0;border-radius:9px;padding:11px 13px;cursor:pointer;font:inherit;font-size:13px}#panel-nav button[aria-current=page]{background:#4455cf;color:white}#panel-nav button:hover{background:#ffffff15}.panel-pie-nav{font-size:11px;line-height:1.8;color:#98a8cc;margin-top:auto;padding:28px 10px 0}.panel-principal{padding:30px;min-width:0;background:#fafbfe}.panel-cabecera{display:flex;gap:16px;align-items:center;justify-content:space-between;margin-bottom:25px}.panel-cabecera h2{font-size:25px;margin:0 0 8px}.panel-cabecera p{color:var(--suave);font-size:13px;margin:0}.panel-cabecera .etiqueta{letter-spacing:1.4px;font-size:10px;color:var(--acento);font-weight:700;margin-bottom:9px}.panel-boton{padding:10px 15px;border:1px solid var(--borde);border-radius:8px;background:white;color:var(--tinta);cursor:pointer;font:inherit;font-size:12px;font-weight:600}.panel-boton.primario{background:var(--acento);border-color:var(--acento);color:white}.panel-boton.peligro{color:#b02e40}.panel-boton:disabled{opacity:.5;cursor:wait}.panel-boton:focus-visible,nav button:focus-visible{outline:3px solid #aab4ff;outline-offset:2px}.panel-metricas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0}.panel-metrica,.panel-tarjeta{background:white;border:1px solid var(--borde);border-radius:12px;padding:21px}.panel-metrica strong{font-size:30px;font-weight:650;display:block;margin-bottom:8px}.panel-metrica span{color:var(--suave);font-size:12px}.panel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}.panel-tarjeta h3{font-size:15px;margin:0 0 12px}.panel-tarjeta p{font-size:13px;line-height:1.7;color:var(--suave)}.panel-tarjeta code{font-size:11px;overflow-wrap:anywhere}.panel-tabla-contenedor{overflow:auto;background:white;border:1px solid var(--borde);border-radius:12px;margin:18px 0}.panel-tabla{width:100%;border-collapse:collapse;font-size:12px;text-align:left}.panel-tabla th{background:#f1f4f9;color:#5b6a82;font-size:10px;letter-spacing:.6px;text-transform:uppercase}.panel-tabla th,.panel-tabla td{padding:14px 16px;border-bottom:1px solid #edf0f5;vertical-align:top;max-width:350px;overflow-wrap:anywhere}.panel-tabla tr:last-child td{border-bottom:0}.panel-tabla small{display:block;color:var(--suave);margin-top:4px}.panel-etiqueta{display:inline-block;border-radius:5px;background:#eef1fc;color:#485a91;padding:5px 8px;font-size:11px;margin:2px}.panel-etiqueta.ok{background:#e8f6ee;color:#237a50}.panel-nota{padding:14px 17px;border:1px solid #dce4fb;background:#f0f4ff;border-radius:9px;font-size:12px;line-height:1.7;color:#4c5c80;margin:16px 0}#panel-mensaje{padding:13px 16px;margin-bottom:15px;border-radius:8px;background:#edf5ff;border:1px solid #ccdcf8;font-size:13px}#panel-mensaje.error{background:#fff0f1;color:#9e2840;border-color:#f5c6cf}.panel-filtros{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:18px 0}.panel-campo{display:flex;flex-direction:column;gap:7px;font-size:12px;color:#55657f}.panel-campo input,.panel-campo select,.panel-campo textarea,.panel-buscar{font:inherit;background:white;border:1px solid #d8dfeb;border-radius:7px;padding:10px;color:var(--tinta);min-width:140px;max-width:100%;box-sizing:border-box}.panel-buscar{width:100%;margin:12px 0;font-size:13px}.panel-formulario{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.panel-formulario .completo{grid-column:1/-1}.panel-formulario select[multiple]{min-height:150px}.panel-formulario textarea{min-height:90px;resize:vertical}.panel-formulario label:has(input[type=checkbox]){display:flex;align-items:center;gap:10px}.panel-formulario input[type=checkbox]{width:18px;min-width:18px}.panel-vacio{text-align:center;padding:35px;color:var(--suave);font-size:13px}.panel-paginacion{display:flex;gap:12px;align-items:center;font-size:12px;color:var(--suave)}.panel-documento{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.8 ui-monospace,Consolas,monospace;background:white;border:1px solid var(--borde);border-radius:10px;padding:22px;max-height:620px;overflow:auto}.panel-dialogo{max-width:700px;width:90%;border:1px solid var(--borde);border-radius:16px;padding:28px;color:var(--tinta)}.panel-dialogo::backdrop{background:#12203b88}.panel-dialogo pre{white-space:pre-wrap;overflow-wrap:anywhere}.acceso-personal{padding:20px 30px;border-top:1px solid var(--borde);font-size:13px}.acceso-personal summary{cursor:pointer}.panel-enlace{color:var(--acento)}.pie{font-size:11px}.panel-acciones{display:flex;gap:8px;flex-wrap:wrap}
 +@media(max-width:1000px){.panel-metricas{grid-template-columns:repeat(2,minmax(0,1fr))}.panel-layout{grid-template-columns:180px minmax(0,1fr)}.panel-principal{padding:20px}}@media(max-width:700px){.contenedor{padding:8px}.panel-layout{display:block}.panel-sidebar{padding:12px}.panel-marca,.panel-pie-nav{display:none}#panel-nav{flex-direction:row;overflow:auto}#panel-nav button{white-space:nowrap}.aplicacion>.encabezado{padding:18px}.panel-principal{padding:18px}.panel-formulario{grid-template-columns:1fr}.panel-cabecera{align-items:flex-start}.panel-cabecera h2{font-size:21px}}
 diff --git a/src/TAIH.Seguridad.Api/wwwroot/index.html b/src/TAIH.Seguridad.Api/wwwroot/index.html
-index 865810b6456b67d2f6e80ad9530ddb026a0c740d..a791659f00aa99d2d8b13354ae8faa2f5d39b057 100644
+index 865810b..63ab33a 100644
 --- a/src/TAIH.Seguridad.Api/wwwroot/index.html
 +++ b/src/TAIH.Seguridad.Api/wwwroot/index.html
-@@ -6,6 +6,7 @@
+@@ -4,8 +4,11 @@
+     <meta charset="utf-8" />
+     <meta name="viewport" content="width=device-width, initial-scale=1" />
      <meta name="referrer" content="no-referrer" />
++    <meta name="application-version" content="2026-12-14.2" />
++    <meta name="description" content="Centro de control de Seguridad del hospital: usuarios, roles, permisos, SSO, bitácora, incidentes y coordinación del proyecto." />
      <title>Iniciar sesión · TAIH Seguridad</title>
      <link rel="stylesheet" href="/css/login.css" />
 +    <link rel="stylesheet" href="/css/panel.css" />
      <script type="module" src="/js/login.js"></script>
  </head>
  <body>
-@@ -38,7 +39,7 @@
+@@ -38,7 +41,7 @@
          </section>
  
          <!-- Vista tras el login: solo se muestra cuando el servidor confirma el token (GET /api/auth/me) -->
@@ -2660,7 +2895,7 @@ index 865810b6456b67d2f6e80ad9530ddb026a0c740d..a791659f00aa99d2d8b13354ae8faa2f
              <header class="encabezado encabezado-fila">
                  <div>
                      <span class="marca" aria-hidden="true">TAIH</span>
-@@ -48,9 +49,15 @@
+@@ -48,9 +51,15 @@
                  <button id="boton-salir" type="button" class="boton boton-secundario">Cerrar sesión</button>
              </header>
  
@@ -2677,7 +2912,7 @@ index 865810b6456b67d2f6e80ad9530ddb026a0c740d..a791659f00aa99d2d8b13354ae8faa2f
      </main>
      <footer class="pie">Hospital TAIH · Módulo de Seguridad Informática</footer>
 diff --git a/src/TAIH.Seguridad.Api/wwwroot/js/login.js b/src/TAIH.Seguridad.Api/wwwroot/js/login.js
-index 8a15bd86726a936a9df73ddf2e59163a9e489e44..ba762ef79e14eb45c42046963192661614d7f068 100644
+index 8a15bd8..ba762ef 100644
 --- a/src/TAIH.Seguridad.Api/wwwroot/js/login.js
 +++ b/src/TAIH.Seguridad.Api/wwwroot/js/login.js
 @@ -1,4 +1,3 @@
@@ -2748,10 +2983,10 @@ index 8a15bd86726a936a9df73ddf2e59163a9e489e44..ba762ef79e14eb45c420469631926616
      ui.vistaPanel.hidden = true;
 diff --git a/src/TAIH.Seguridad.Api/wwwroot/js/panel.js b/src/TAIH.Seguridad.Api/wwwroot/js/panel.js
 new file mode 100644
-index 0000000000000000000000000000000000000000..1df6af2dc7e9c4d2d6f2e501c4ea2c4066e45066
+index 0000000..7db9054
 --- /dev/null
 +++ b/src/TAIH.Seguridad.Api/wwwroot/js/panel.js
-@@ -0,0 +1,388 @@
+@@ -0,0 +1,449 @@
 +let cliente;
 +let generacion = 0;
 +let vistaActual = "resumen";
@@ -2761,7 +2996,7 @@ index 0000000000000000000000000000000000000000..1df6af2dc7e9c4d2d6f2e501c4ea2c40
 +let autorizado = false;
 +let dialogo = null;
 +const vistas = [
-+    ["resumen", "Centro de control"], ["modulos", "Módulos del hospital"], ["usuarios", "Usuarios"],
++    ["resumen", "Centro de control"], ["proyecto", "Proyecto completo · Spider"], ["modulos", "Módulos del hospital"], ["usuarios", "Usuarios"],
 +    ["roles", "Roles departamentales"], ["permisos", "Matriz de permisos"], ["aplicaciones", "Aplicaciones SSO"],
 +    ["sesiones", "Sesiones"], ["bitacora", "Bitácora"], ["incidentes", "Incidentes"],
 +    ["hallazgos", "Hallazgos y pruebas"], ["requisitos", "Requisitos de Seguridad"],
@@ -2893,6 +3128,41 @@ index 0000000000000000000000000000000000000000..1df6af2dc7e9c4d2d6f2e501c4ea2c40
 +    h.append(texto, boton("Actualizar", () => abrir(id)));
 +    return h;
 +}
++function gestionarUsuario(usuario, titulo, campos, guardar) {
++    dialogo?.remove();
++    const actual = nodo("dialog", undefined, "panel-dialogo");
++    dialogo = actual;
++    actual.append(nodo("h2", `${titulo} · ${usuario.nombreUsuario}`));
++    const editor = formulario(titulo, campos, async (f) => { await guardar(f); actual.close(); actual.remove(); dialogo = null; await abrir("usuarios"); });
++    editor.open = true;
++    actual.append(editor, boton("Cancelar", () => { actual.close(); actual.remove(); dialogo = null; }));
++    actual.addEventListener("close", () => actual.replaceChildren());
++    document.body.append(actual);
++    actual.showModal();
++}
++function editarRolesUsuario(u) {
++    const selector = campo("Roles autorizados", "roles", "select", roles.map(r => [r.id, `${r.modulo}_${r.codigo}`]));
++    const select = selector.querySelector("select");
++    select.multiple = true;
++    select.size = 12;
++    for (const op of select.options) {
++        const rol = roles.find(r => r.id === op.value);
++        op.selected = u.roles.includes(`${rol.modulo}_${rol.codigo}`);
++    }
++    gestionarUsuario(u, "Guardar roles", [selector], async (f) => {
++        await enviar(`/api/administracion/usuarios/${u.id}/roles`, { roles: f.getAll("roles") }, "PUT");
++    });
++}
++function passwordUsuario(u) {
++    const password = campo("Nueva contraseña (12 a 256 caracteres)", "password", "password");
++    const input = password.querySelector("input");
++    input.minLength = 12;
++    input.maxLength = 256;
++    gestionarUsuario(u, "Restablecer contraseña", [password, nota("La contraseña no se muestra en listados ni en bitácoras. Entregarla por un canal autorizado.")], async (f) => {
++        await enviar(`/api/administracion/usuarios/${u.id}/password`, { password: f.get("password") }, "PUT");
++        input.value = "";
++    });
++}
 +function paginacion(r, pagina, cargar) {
 +    const p = nodo("div", undefined, "panel-paginacion"), total = r.meta?.total ?? 0, tamano = r.meta?.tamanoPagina ?? 30;
 +    const anterior = boton("Anterior", () => cargar(pagina - 1)), siguiente = boton("Siguiente", () => cargar(pagina + 1));
@@ -2927,6 +3197,24 @@ index 0000000000000000000000000000000000000000..1df6af2dc7e9c4d2d6f2e501c4ea2c40
 +                await abrir("resumen");
 +            }, "primario"));
 +    }
++    else if (id === "proyecto") {
++        const r = await api("/api/administracion/proyecto"), d = r.data;
++        contenido.append(nota(d.aviso), nota(`Consulta remota: ${fecha(d.consultadoUtc)}. Generación del índice: ${fecha(d.generatedAt)}.`));
++        const grid = nodo("div", undefined, "panel-grid");
++        d.repositorios.forEach((repo) => {
++            const card = nodo("article", undefined, "panel-tarjeta");
++            const minutos = repo.indexedAt ? Math.max(0, Math.floor((Date.now() - Date.parse(repo.indexedAt)) / 60000)) : null;
++            const vigente = repo.estado === "ok" && minutos !== null && minutos <= 20;
++            card.append(nodo("h3", repo.nombre), etiqueta(vigente ? "Consulta reciente" : "Revisar vigencia", vigente), nodo("p", `${repo.repository} · estado: ${repo.estado}`), nodo("p", `Última consulta exitosa: ${fecha(repo.indexedAt)} · ${minutos ?? "?"} min.`), nodo("p", `Rama de integración: ${repo.ramaIntegracion ?? "Por confirmar"}`), tabla(["Rama", "Commit"], repo.ramas.map((b) => [b.nombre, b.sha])));
++            const enlace = nodo("a", "Consultar repositorio");
++            enlace.href = `https://github.com/${encodeURIComponent(String(repo.repository).split("/")[0])}/${encodeURIComponent(String(repo.repository).split("/")[1])}`;
++            enlace.target = "_blank";
++            enlace.rel = "noopener noreferrer";
++            card.append(enlace);
++            grid.append(card);
++        });
++        contenido.append(grid, nota("Este panorama muestra el proyecto indexado. Para operar un módulo clínico debe ejecutarse su aplicación y registrarse su URL real en Aplicaciones SSO."));
++    }
 +    else if (id === "modulos") {
 +        const grid = nodo("div", undefined, "panel-grid");
 +        modulos.forEach(m => {
@@ -2946,8 +3234,16 @@ index 0000000000000000000000000000000000000000..1df6af2dc7e9c4d2d6f2e501c4ea2c40
 +            const input = obtener("panel-contenido").querySelector('input[type="password"]');
 +            if (input)
 +                input.value = "";
-+        }), tabla(["Usuario", "Roles", "Estado", "Alta", "UUID de personal"], r.data.map((u) => [u.nombreUsuario, u.roles,
-+            etiqueta(u.bloqueado ? "Bloqueado" : u.activo ? "Activo" : "Inactivo", u.activo && !u.bloqueado), fecha(u.creadoUtc), u.personalUuid])), paginacion(r, pagina, p => abrir(id, p)));
++        }), tabla(["Usuario", "Roles", "Estado", "Alta", "UUID de personal", "Administrar"], r.data.map((u) => {
++            const acciones = nodo("div");
++            acciones.append(boton("Editar roles", () => editarRolesUsuario(u)), boton(u.activo ? "Desactivar" : "Activar", async () => {
++                if (!window.confirm(`¿${u.activo ? "Desactivar" : "Activar"} la cuenta ${u.nombreUsuario}?`))
++                    return;
++                await enviar(`/api/administracion/usuarios/${u.id}/estado`, { activo: !u.activo }, "PUT");
++                await abrir(id, pagina);
++            }), boton("Restablecer contraseña", () => passwordUsuario(u)));
++            return [u.nombreUsuario, u.roles, etiqueta(u.bloqueado ? "Bloqueado" : u.activo ? "Activo" : "Inactivo", u.activo && !u.bloqueado), fecha(u.creadoUtc), u.personalUuid, acciones];
++        })), paginacion(r, pagina, p => abrir(id, p)), nota("Los cambios revocan las sesiones SSO centrales. SEG valida el estado y los roles actuales en cada petición; los JWT en consumidores externos mantienen su política de vigencia. Tras restablecer una contraseña, los JWT ya emitidos conservan su vencimiento."));
 +    }
 +    else if (id === "roles") {
 +        roles = (await api("/api/roles")).data;
@@ -3141,7 +3437,7 @@ index 0000000000000000000000000000000000000000..1df6af2dc7e9c4d2d6f2e501c4ea2c40
 +    mensaje();
 +}
 diff --git a/src/TAIH.Seguridad.Application/Aplicaciones/Aplicaciones.cs b/src/TAIH.Seguridad.Application/Aplicaciones/Aplicaciones.cs
-index ebc5bcea3fd4c02bd25e05f150a16673983f313d..1a4fee3b0bebe81eb93275977fa22815ae4b3d17 100644
+index ebc5bce..1a4fee3 100644
 --- a/src/TAIH.Seguridad.Application/Aplicaciones/Aplicaciones.cs
 +++ b/src/TAIH.Seguridad.Application/Aplicaciones/Aplicaciones.cs
 @@ -79,7 +79,9 @@ public sealed class RegistrarAplicacionValidator : AbstractValidator<RegistrarAp
@@ -3156,7 +3452,7 @@ index ebc5bcea3fd4c02bd25e05f150a16673983f313d..1a4fee3b0bebe81eb93275977fa22815
              .WithMessage("tipo debe ser CONFIDENCIAL o PUBLICA.");
          RuleFor(x => x).Must(x => x.PermiteClientCredentials || x.PermiteAuthorizationCode)
 diff --git a/src/TAIH.Seguridad.Application/Auth/CreateRoleCommand.cs b/src/TAIH.Seguridad.Application/Auth/CreateRoleCommand.cs
-index c6f8ca2d9810ffac9a64b319c05a767a5afc7189..e43875b12926b4aca77df50992fc0ab3c2102159 100644
+index c6f8ca2..e43875b 100644
 --- a/src/TAIH.Seguridad.Application/Auth/CreateRoleCommand.cs
 +++ b/src/TAIH.Seguridad.Application/Auth/CreateRoleCommand.cs
 @@ -9,7 +9,9 @@ public sealed class CreateRoleValidator : AbstractValidator<CreateRoleCommand>
@@ -3171,7 +3467,7 @@ index c6f8ca2d9810ffac9a64b319c05a767a5afc7189..e43875b12926b4aca77df50992fc0ab3
          RuleFor(x => x.Nombre).NotEmpty().MaximumLength(100);
      }
 diff --git a/src/TAIH.Seguridad.Domain/Entities/IncidenteSeguridad.cs b/src/TAIH.Seguridad.Domain/Entities/IncidenteSeguridad.cs
-index da25c5a1c3a323c118e6414e7f871d2d89918993..789b171ca1e32b162bb94a8fda86e0be1dd33354 100644
+index da25c5a..789b171 100644
 --- a/src/TAIH.Seguridad.Domain/Entities/IncidenteSeguridad.cs
 +++ b/src/TAIH.Seguridad.Domain/Entities/IncidenteSeguridad.cs
 @@ -3,6 +3,12 @@ namespace TAIH.Seguridad.Domain.Entities;
@@ -3189,7 +3485,7 @@ index da25c5a1c3a323c118e6414e7f871d2d89918993..789b171ca1e32b162bb94a8fda86e0be
      public string Titulo { get; private set; } = string.Empty;
 diff --git a/src/TAIH.Seguridad.Domain/Entities/ModuloHospital.cs b/src/TAIH.Seguridad.Domain/Entities/ModuloHospital.cs
 new file mode 100644
-index 0000000000000000000000000000000000000000..c2b20d68a6ec95b1209cd8299a0b7ce171e0354a
+index 0000000..c2b20d6
 --- /dev/null
 +++ b/src/TAIH.Seguridad.Domain/Entities/ModuloHospital.cs
 @@ -0,0 +1,33 @@
@@ -3227,7 +3523,7 @@ index 0000000000000000000000000000000000000000..c2b20d68a6ec95b1209cd8299a0b7ce1
 +        new() { Uuid = Guid.Parse(uuid), Codigo = codigo, Nombre = nombre };
 +}
 diff --git a/src/TAIH.Seguridad.Domain/Entities/Permiso.cs b/src/TAIH.Seguridad.Domain/Entities/Permiso.cs
-index 22cc97e71eae79ea0441a20476eee9c41a43efea..ed9458f6f4b2ad6ae54f58037d21ac3d8ae604da 100644
+index 22cc97e..ed9458f 100644
 --- a/src/TAIH.Seguridad.Domain/Entities/Permiso.cs
 +++ b/src/TAIH.Seguridad.Domain/Entities/Permiso.cs
 @@ -3,6 +3,11 @@ namespace TAIH.Seguridad.Domain.Entities;
@@ -3243,7 +3539,7 @@ index 22cc97e71eae79ea0441a20476eee9c41a43efea..ed9458f6f4b2ad6ae54f58037d21ac3d
      public Guid Id { get; private set; } = Guid.NewGuid();
      public string Modulo { get; private set; } = string.Empty;
 diff --git a/src/TAIH.Seguridad.Domain/Entities/RolPermiso.cs b/src/TAIH.Seguridad.Domain/Entities/RolPermiso.cs
-index b573c8459cb4dea50774685ea6fae3535d37592b..6b84328c0837ba0b9dbca9060b5018535f03f5c9 100644
+index b573c84..6b84328 100644
 --- a/src/TAIH.Seguridad.Domain/Entities/RolPermiso.cs
 +++ b/src/TAIH.Seguridad.Domain/Entities/RolPermiso.cs
 @@ -3,6 +3,7 @@ namespace TAIH.Seguridad.Domain.Entities;
@@ -3254,9 +3550,34 @@ index b573c8459cb4dea50774685ea6fae3535d37592b..6b84328c0837ba0b9dbca9060b501853
      public Guid RolId { get; private set; }
      public Rol Rol { get; private set; } = null!;
      public Guid PermisoId { get; private set; }
+diff --git a/src/TAIH.Seguridad.Domain/Entities/Usuario.cs b/src/TAIH.Seguridad.Domain/Entities/Usuario.cs
+index 190f1e5..328e3c8 100644
+--- a/src/TAIH.Seguridad.Domain/Entities/Usuario.cs
++++ b/src/TAIH.Seguridad.Domain/Entities/Usuario.cs
+@@ -28,6 +28,20 @@ public sealed class Usuario
+ 
+     public bool EstaBloqueado(DateTime ahoraUtc) => BloqueadoHastaUtc is { } hasta && hasta > ahoraUtc;
+ 
++    public void EstablecerActivo(bool activo)
++    {
++        Activo = activo;
++        ActualizadoUtc = DateTime.UtcNow;
++    }
++
++    public void CambiarPassword(string hash)
++    {
++        PasswordHash = hash;
++        IntentosFallidos = 0;
++        BloqueadoHastaUtc = null;
++        ActualizadoUtc = DateTime.UtcNow;
++    }
++
+     /// <summary>Al llegar a <paramref name="maximoIntentos"/> fallos seguidos, bloquea la cuenta.</summary>
+     public void RegistrarIntentoFallido(int maximoIntentos, TimeSpan duracionBloqueo, DateTime ahoraUtc)
+     {
 diff --git a/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.Designer.cs b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.Designer.cs
 new file mode 100644
-index 0000000000000000000000000000000000000000..4845e54c06f742333ca349e1d6b43d486f6cec1c
+index 0000000..4845e54
 --- /dev/null
 +++ b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.Designer.cs
 @@ -0,0 +1,863 @@
@@ -4125,7 +4446,7 @@ index 0000000000000000000000000000000000000000..4845e54c06f742333ca349e1d6b43d48
 +}
 diff --git a/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.cs b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.cs
 new file mode 100644
-index 0000000000000000000000000000000000000000..9cd2f346156e8c6ec7f04e9a1437b3eea02b9171
+index 0000000..9cd2f34
 --- /dev/null
 +++ b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/20261212072658_CatalogoModulosHospital.cs
 @@ -0,0 +1,116 @@
@@ -4246,7 +4567,7 @@ index 0000000000000000000000000000000000000000..9cd2f346156e8c6ec7f04e9a1437b3ee
 +    }
 +}
 diff --git a/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/SeguridadDbContextModelSnapshot.cs b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/SeguridadDbContextModelSnapshot.cs
-index e48fe44f59eebe7b42d7772bfb55e909c8fc8256..e0f5c829c5dd933cb4172b0ab653e94a0de8f50c 100644
+index e48fe44..e0f5c82 100644
 --- a/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/SeguridadDbContextModelSnapshot.cs
 +++ b/src/TAIH.Seguridad.Infrastructure/Persistence/Migrations/SeguridadDbContextModelSnapshot.cs
 @@ -156,6 +156,8 @@ namespace TAIH.Seguridad.Infrastructure.Persistence.Migrations
@@ -4404,7 +4725,7 @@ index e48fe44f59eebe7b42d7772bfb55e909c8fc8256..e0f5c829c5dd933cb4172b0ab653e94a
                  {
                      b.HasOne("TAIH.Seguridad.Domain.Entities.Permiso", "Permiso")
 diff --git a/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs b/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs
-index 783aa13e1558f211f908a44cee9114f638710962..d30e4775eaf06812e484265fbbf39a3fa32df5ef 100644
+index 783aa13..d30e477 100644
 --- a/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs
 +++ b/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs
 @@ -5,6 +5,7 @@ namespace TAIH.Seguridad.Infrastructure.Persistence;
@@ -4444,7 +4765,7 @@ index 783aa13e1558f211f908a44cee9114f638710962..d30e4775eaf06812e484265fbbf39a3f
              entity.ToTable("usuario");
 diff --git a/tests/TAIH.Seguridad.IntegrationTests/AdministracionIntegracionTests.cs b/tests/TAIH.Seguridad.IntegrationTests/AdministracionIntegracionTests.cs
 new file mode 100644
-index 0000000000000000000000000000000000000000..0b98913aa0ee7fba94b1939b4062d824f59a728c
+index 0000000..cb50b5b
 --- /dev/null
 +++ b/tests/TAIH.Seguridad.IntegrationTests/AdministracionIntegracionTests.cs
 @@ -0,0 +1,118 @@
@@ -4471,7 +4792,7 @@ index 0000000000000000000000000000000000000000..0b98913aa0ee7fba94b1939b4062d824
 +    public async Task Panel_NoEntregaDatosAdministrativosASinSesionNiAOtrosRoles()
 +    {
 +        var trabajador = await fixture.GetTokenAsync(fixture.WorkerUsername, fixture.WorkerPassword);
-+        foreach (var seccion in new[] { "resumen", "contexto", "permisos", "matriz", "sesiones", "incidentes", "incidentes/reporte", "hallazgos" }) {
++        foreach (var seccion in new[] { "resumen", "contexto", "permisos", "matriz", "sesiones", "incidentes", "incidentes/reporte", "hallazgos", "proyecto" }) {
 +            using var anon = await fixture.Client.GetAsync($"/api/administracion/{seccion}");
 +            Assert.Equal(HttpStatusCode.Unauthorized, anon.StatusCode);
 +            using var sinRol = await Enviar($"/api/administracion/{seccion}", trabajador);
@@ -4567,7 +4888,7 @@ index 0000000000000000000000000000000000000000..0b98913aa0ee7fba94b1939b4062d824
 +    }
 +}
 diff --git a/tests/TAIH.Seguridad.IntegrationTests/BitacoraIntegracionTests.cs b/tests/TAIH.Seguridad.IntegrationTests/BitacoraIntegracionTests.cs
-index db1c02b74a0b88f3dafb5e13e5a5e1f1b560a8a0..dbf6f87667f6b428f1eedc3a0c70c062fac6b0d9 100644
+index db1c02b..dbf6f87 100644
 --- a/tests/TAIH.Seguridad.IntegrationTests/BitacoraIntegracionTests.cs
 +++ b/tests/TAIH.Seguridad.IntegrationTests/BitacoraIntegracionTests.cs
 @@ -28,7 +28,7 @@ public sealed class BitacoraIntegracionTests(PostgresApiFixture fixture)
@@ -4590,7 +4911,7 @@ index db1c02b74a0b88f3dafb5e13e5a5e1f1b560a8a0..dbf6f87667f6b428f1eedc3a0c70c062
          var todas = await ConsultarAsync(adminToken, $"desde={desde}&tamanoPagina=200");
 diff --git a/tests/TAIH.Seguridad.IntegrationTests/CatalogoModulosIntegracionTests.cs b/tests/TAIH.Seguridad.IntegrationTests/CatalogoModulosIntegracionTests.cs
 new file mode 100644
-index 0000000000000000000000000000000000000000..8c2af20e52faafe6530b66e3bf2de83ce01e743d
+index 0000000..8c2af20
 --- /dev/null
 +++ b/tests/TAIH.Seguridad.IntegrationTests/CatalogoModulosIntegracionTests.cs
 @@ -0,0 +1,81 @@
@@ -4675,8 +4996,98 @@ index 0000000000000000000000000000000000000000..8c2af20e52faafe6530b66e3bf2de83c
 +        Assert.Equal(PostgresErrorCodes.ForeignKeyViolation, Assert.IsType<PostgresException>(error.InnerException).SqlState);
 +    }
 +}
+diff --git a/tests/TAIH.Seguridad.IntegrationTests/GestionUsuariosIntegracionTests.cs b/tests/TAIH.Seguridad.IntegrationTests/GestionUsuariosIntegracionTests.cs
+new file mode 100644
+index 0000000..601039a
+--- /dev/null
++++ b/tests/TAIH.Seguridad.IntegrationTests/GestionUsuariosIntegracionTests.cs
+@@ -0,0 +1,84 @@
++using System.Net;
++using System.Net.Http.Headers;
++using System.Net.Http.Json;
++using System.Text.Json;
++
++namespace TAIH.Seguridad.IntegrationTests;
++
++[Collection(PostgresApiCollection.Name)]
++public sealed class GestionUsuariosIntegracionTests(PostgresApiFixture fixture)
++{
++    private async Task<HttpResponseMessage> Enviar(string ruta, string token, object body)
++    {
++        using var request = new HttpRequestMessage(HttpMethod.Put, ruta);
++        request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
++        request.Content = JsonContent.Create(body);
++        return await fixture.Client.SendAsync(request);
++    }
++    private async Task<JsonElement> Consultar(string ruta, string token)
++    {
++        using var request = new HttpRequestMessage(HttpMethod.Get, ruta);
++        request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
++        using var r = await fixture.Client.SendAsync(request); r.EnsureSuccessStatusCode();
++        using var json = JsonDocument.Parse(await r.Content.ReadAsStringAsync()); return json.RootElement.Clone();
++    }
++    private async Task<(Guid Id, string Nombre)> Crear(string token)
++    {
++        var nombre = $"gestion_{Guid.NewGuid():N}";
++        using var request = new HttpRequestMessage(HttpMethod.Post, "/api/usuarios");
++        request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
++        request.Content = JsonContent.Create(new { personalUuid = Guid.NewGuid(), nombreUsuario = nombre,
++            password = "Prueba-Gestion-123!", roles = new[] { new { modulo = "URG", codigo = "MEDICO" } } });
++        using var r = await fixture.Client.SendAsync(request); Assert.Equal(HttpStatusCode.Created, r.StatusCode);
++        using var json = JsonDocument.Parse(await r.Content.ReadAsStringAsync());
++        return (json.RootElement.GetProperty("data").GetProperty("id").GetGuid(), nombre);
++    }
++
++    [PostgresFact]
++    public async Task Gestion_ValidaRolesRechazaTokenAnteriorYDesactivaCuenta()
++    {
++        var admin = await fixture.GetTokenAsync(fixture.AdminUsername, fixture.AdminPassword);
++        var u = await Crear(admin); var anterior = await fixture.GetTokenAsync(u.Nombre, "Prueba-Gestion-123!");
++        var roles = (await Consultar("/api/roles", admin)).GetProperty("data");
++        var qx = roles.EnumerateArray().First(x => x.GetProperty("modulo").GetString() == "QX").GetProperty("id").GetGuid();
++        using var invalido = await Enviar($"/api/administracion/usuarios/{u.Id}/roles", admin, new { roles = new[] { Guid.NewGuid() } });
++        Assert.Equal(HttpStatusCode.BadRequest, invalido.StatusCode);
++        using var cambiar = await Enviar($"/api/administracion/usuarios/{u.Id}/roles", admin, new { roles = new[] { qx } });
++        Assert.Equal(HttpStatusCode.NoContent, cambiar.StatusCode);
++        using var request = new HttpRequestMessage(HttpMethod.Get, "/api/auth/me"); request.Headers.Authorization = new("Bearer", anterior);
++        using var antiguo = await fixture.Client.SendAsync(request); Assert.Equal(HttpStatusCode.Unauthorized, antiguo.StatusCode);
++        using var vacio = await Enviar($"/api/administracion/usuarios/{u.Id}/estado", admin, new { });
++        Assert.Equal(HttpStatusCode.BadRequest, vacio.StatusCode);
++        using var estado = await Enviar($"/api/administracion/usuarios/{u.Id}/estado", admin, new { activo = false });
++        Assert.Equal(HttpStatusCode.NoContent, estado.StatusCode);
++        using var login = await fixture.LoginAsync(u.Nombre, "Prueba-Gestion-123!"); Assert.False(login.IsSuccessStatusCode);
++        using var activar = await Enviar($"/api/administracion/usuarios/{u.Id}/estado", admin, new { activo = true });
++        Assert.Equal(HttpStatusCode.NoContent, activar.StatusCode);
++        using var restaurado = await fixture.LoginAsync(u.Nombre, "Prueba-Gestion-123!"); Assert.True(restaurado.IsSuccessStatusCode);
++    }
++
++    [PostgresFact]
++    public async Task Password_ExigeAdminLongitudYNoAceptaLaAnterior()
++    {
++        var admin = await fixture.GetTokenAsync(fixture.AdminUsername, fixture.AdminPassword); var u = await Crear(admin);
++        var worker = await fixture.GetTokenAsync(fixture.WorkerUsername, fixture.WorkerPassword);
++        var ruta = $"/api/administracion/usuarios/{u.Id}/password";
++        using var denegado = await Enviar(ruta, worker, new { password = "Nueva-Gestion-456!" }); Assert.Equal(HttpStatusCode.Forbidden, denegado.StatusCode);
++        using var corta = await Enviar(ruta, admin, new { password = "corta" }); Assert.Equal(HttpStatusCode.BadRequest, corta.StatusCode);
++        using var reset = await Enviar(ruta, admin, new { password = "Nueva-Gestion-456!" }); Assert.Equal(HttpStatusCode.NoContent, reset.StatusCode);
++        using var anterior = await fixture.LoginAsync(u.Nombre, "Prueba-Gestion-123!"); Assert.False(anterior.IsSuccessStatusCode);
++        using var nueva = await fixture.LoginAsync(u.Nombre, "Nueva-Gestion-456!"); Assert.True(nueva.IsSuccessStatusCode);
++    }
++
++    [PostgresFact]
++    public async Task Admin_NoPuedeDesactivarseNiQuitarseElRol()
++    {
++        var admin = await fixture.GetTokenAsync(fixture.AdminUsername, fixture.AdminPassword);
++        var usuarios = (await Consultar("/api/usuarios?tamanoPagina=100", admin)).GetProperty("data");
++        var id = usuarios.EnumerateArray().Single(x => x.GetProperty("nombreUsuario").GetString() == fixture.AdminUsername).GetProperty("id").GetGuid();
++        var roles = (await Consultar("/api/roles", admin)).GetProperty("data");
++        var urg = roles.EnumerateArray().First(x => x.GetProperty("modulo").GetString() == "URG").GetProperty("id").GetGuid();
++        using var desactivar = await Enviar($"/api/administracion/usuarios/{id}/estado", admin, new { activo = false }); Assert.Equal(HttpStatusCode.Conflict, desactivar.StatusCode);
++        using var quitar = await Enviar($"/api/administracion/usuarios/{id}/roles", admin, new { roles = new[] { urg } }); Assert.Equal(HttpStatusCode.Conflict, quitar.StatusCode);
++    }
++}
 diff --git a/tests/TAIH.Seguridad.IntegrationTests/PostgresApiLoginTests.cs b/tests/TAIH.Seguridad.IntegrationTests/PostgresApiLoginTests.cs
-index fc8fa042e92b54a15c5e5f6b9160f33ad96bd7d5..57d2a86f9b7441a7a5f03e911cad895e27aa4b37 100644
+index fc8fa04..57d2a86 100644
 --- a/tests/TAIH.Seguridad.IntegrationTests/PostgresApiLoginTests.cs
 +++ b/tests/TAIH.Seguridad.IntegrationTests/PostgresApiLoginTests.cs
 @@ -153,6 +153,7 @@ public sealed class PostgresApiFixture : IAsyncLifetime
@@ -4697,7 +5108,7 @@ index fc8fa042e92b54a15c5e5f6b9160f33ad96bd7d5..57d2a86f9b7441a7a5f03e911cad895e
  }
 diff --git a/tests/TAIH.Seguridad.UnitTests/CatalogoModulosTests.cs b/tests/TAIH.Seguridad.UnitTests/CatalogoModulosTests.cs
 new file mode 100644
-index 0000000000000000000000000000000000000000..e20415f40b21f34a738ce9e242418520d609e6b3
+index 0000000..e20415f
 --- /dev/null
 +++ b/tests/TAIH.Seguridad.UnitTests/CatalogoModulosTests.cs
 @@ -0,0 +1,42 @@
@@ -4741,5 +5152,63 @@ index 0000000000000000000000000000000000000000..e20415f40b21f34a738ce9e242418520
 +    {
 +        var result = new CreateRoleValidator().Validate(new CreateRoleCommand(codigo!, "MEDICO", "Médico"));
 +        Assert.Equal(valido, result.IsValid);
++    }
++}
+diff --git a/tests/TAIH.Seguridad.UnitTests/ProyectoControllerTests.cs b/tests/TAIH.Seguridad.UnitTests/ProyectoControllerTests.cs
+new file mode 100644
+index 0000000..67e1f95
+--- /dev/null
++++ b/tests/TAIH.Seguridad.UnitTests/ProyectoControllerTests.cs
+@@ -0,0 +1,52 @@
++using System.Net;
++using System.Text.Json;
++using Microsoft.AspNetCore.Mvc;
++using Microsoft.Extensions.Caching.Memory;
++using TAIH.Seguridad.Api.Controllers;
++
++namespace TAIH.Seguridad.UnitTests;
++
++public sealed class ProyectoControllerTests
++{
++    private sealed class Transporte(bool falla = false) : HttpMessageHandler
++    {
++        public int Llamadas { get; private set; }
++        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken ct)
++        {
++            Llamadas++;
++            Assert.Equal("https://zs-nexus.github.io/Hospital-Index/data/index.json", request.RequestUri!.AbsoluteUri);
++            if (falla) throw new HttpRequestException("Sin red de prueba");
++            return Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent("""
++                {"generatedAt":"2026-12-14T19:00:00Z","repositories":[{"id":"seguridad","name":"Seguridad",
++                "repository":"ITD-CoordinacionCC/TAIH_Seguridad","status":"error","indexedAt":"2026-12-10T00:00:00Z",
++                "lastAttemptAt":"2026-12-14T19:00:00Z","integrationBranch":"features/develop",
++                "branches":[{"name":"main","sha":"abc","files":[{"contenido":"NO_COPIAR"}]}]}]}
++                """) });
++        }
++    }
++    private sealed class Clientes(HttpClient cliente) : IHttpClientFactory
++    {
++        public HttpClient CreateClient(string name) => cliente;
++    }
++
++    [Fact]
++    public async Task Proyecto_ConservaAntiguedadYErrorDeFuente_YExcluyeContenidoDeArchivos()
++    {
++        using var transporte = new Transporte(); using var http = new HttpClient(transporte);
++        using var cache = new MemoryCache(new MemoryCacheOptions());
++        var controller = new ProyectoController(new Clientes(http), cache);
++        var response = Assert.IsType<OkObjectResult>(await controller.Obtener(default));
++        var json = JsonSerializer.Serialize(response.Value);
++        Assert.Contains("2026-12-10T00:00:00Z", json); Assert.Contains("error", json); Assert.DoesNotContain("NO_COPIAR", json);
++        Assert.IsType<OkObjectResult>(await controller.Obtener(default)); Assert.Equal(1, transporte.Llamadas);
++    }
++
++    [Fact]
++    public async Task Proyecto_FallaVisibleSinInventarDatosRecientes()
++    {
++        using var transporte = new Transporte(true); using var http = new HttpClient(transporte);
++        using var cache = new MemoryCache(new MemoryCacheOptions());
++        var response = Assert.IsType<ObjectResult>(await new ProyectoController(new Clientes(http), cache).Obtener(default));
++        Assert.Equal(503, response.StatusCode); Assert.Contains("SPIDER_NO_DISPONIBLE", JsonSerializer.Serialize(response.Value));
 +    }
 +}

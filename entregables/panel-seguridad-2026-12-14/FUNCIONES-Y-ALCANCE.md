@@ -7,8 +7,9 @@ El panel amplía la pantalla de login sin modificar la repo del profesor. La cop
 | Vista | Operaciones conectadas a la API |
 | --- | --- |
 | Centro de control | Usuarios, roles, permisos, clientes, sesiones, incidentes y eventos de 24 h; salud primaria/réplica |
+| Proyecto completo · Spider | Consulta remota de diez repos, ramas, SHA, estado e indexedAt; cache de un minuto, error visible si no se puede consultar |
 | Módulos | Once módulos con UUID y conteo de roles |
-| Usuarios | Consulta paginada y creación con roles existentes y UUID de personal confirmado |
+| Usuarios | Consulta paginada, creación, reemplazo de roles, activar/desactivar y restablecer contraseña; UUID de personal confirmado |
 | Roles | Consulta y creación por módulo |
 | Matriz | Crear permisos y reemplazar su asignación a un rol del mismo módulo |
 | Aplicaciones | Registrar clientes públicos/confidenciales y rotar secretos con aviso explícito |
@@ -38,10 +39,11 @@ El lanzador reconstruye la API, espera su salud, configura el catálogo administ
 
 - Los UUID iniciales del catálogo siguen siendo propuesta hasta ratificarse entre equipos.
 - Falta registrar las URLs de inicio/retorno/cierre y los clientes reales de los consumidores. No se inventan URLs ni identidades de compañeros.
-- No se han implementado pantallas de modificación de roles de usuarios, desactivación de cuentas o cambio de contraseña; el panel no ofrece botones que simulen esas operaciones.
+- La administración permite modificar roles, activar/desactivar y restablecer contraseñas. Impide desactivar la cuenta propia o retirar su acceso administrativo y protege al último administrador activo con una transacción serializada. No implementa recuperación de contraseña por correo ni MFA.
+- SEG consulta el estado y roles actuales de la persona en la primaria en cada petición JWT. Desactivar una cuenta o cambiar sus roles rechaza su token anterior en SEG. Los consumidores externos deben aplicar su propia política de revocación. Restablecer la contraseña revoca sesiones SSO pero no invalida por sí solo JWT ya emitidos.
 - Revocar una sesión central no invalida automáticamente los JWT ya emitidos en otros módulos.
 - Los permisos clínicos por rol, la integración efectiva con cada equipo y el consumidor de bitácora de Quirófano requieren trabajo y evidencia adicionales.
-- El visor muestra documentación versionada, no una actualización en vivo de todas las repos; Spider sigue siendo la referencia de commits.
+- El visor de documentos conserva una versión por SHA. La nueva vista Proyecto completo consulta el índice remoto de Spider, con cache máximo de un minuto y antigüedad por fuente. No ejecuta las aplicaciones clínicas ni acredita que un módulo esté listo por tener un commit.
 - Las pruebas aprobadas no certifican todos los casos de uso, ausencia de vulnerabilidades, despliegue productivo ni aceptación por el profesor.
 
 Los formularios y reportes están destinados a información técnica. No introducir pacientes, contraseñas ni tokens en descripciones o bitácoras. Los secretos de cliente se muestran una sola vez y no se guardan en el navegador.
