@@ -153,7 +153,7 @@ index 0000000..58c2a84
 +  -f /catalogos/semilla-roles-retro.sql
 diff --git a/docs/PANEL_SEGURIDAD.md b/docs/PANEL_SEGURIDAD.md
 new file mode 100644
-index 0000000..8270d3b
+index 0000000..5567180
 --- /dev/null
 +++ b/docs/PANEL_SEGURIDAD.md
 @@ -0,0 +1,49 @@
@@ -175,7 +175,7 @@ index 0000000..8270d3b
 +| Sesiones | Consulta paginada y revocación de la sesión central |
 +| Bitácora | Consulta por actor, módulo y acción, con paginación |
 +| Incidentes | Registro manual, consulta, cierre y exportación JSON con límite visible de 1000 registros |
-+| Hallazgos y pruebas | Consulta de datos realmente guardados; no ejecuta ataques ni carga |
++| Hallazgos y pruebas | Registrar hallazgos por vulnerabilidad, resolverlos y registrar resultados manuales con evidencia; no ejecuta ataques ni carga |
 +| Requisitos | 32 entradas, búsqueda y referencia al commit histórico de evidencia |
 +| Contratos y guías | Contrato de integración, guía para consumidores y retro de UUID/BD |
 +| Plan de integración | Pendientes y conexiones versionadas entre equipos |
@@ -780,10 +780,10 @@ index 1d736c5..f97639b 100644
      ui.vistaPanel.hidden = true;
 diff --git a/frontend/login/src/panel.ts b/frontend/login/src/panel.ts
 new file mode 100644
-index 0000000..c9031d7
+index 0000000..2d30955
 --- /dev/null
 +++ b/frontend/login/src/panel.ts
-@@ -0,0 +1,287 @@
+@@ -0,0 +1,296 @@
 +type Fila = Record<string, any>;
 +type Respuesta = { data: any; meta?: { pagina: number; total: number; tamanoPagina: number }; pruebas?: any[] };
 +type Cliente = (ruta: string, opciones?: RequestInit, conCookie?: boolean) => Promise<Response>;
@@ -1026,9 +1026,18 @@ index 0000000..c9031d7
 +                i.estado !== "CERRADO" ? boton("Cerrar incidente", async () => { if (window.confirm("¿Marcar este incidente como cerrado?")) { await enviar(`/api/administracion/incidentes/${i.id}/cerrar`); await abrir(id); } }) : fecha(i.cerradoUtc)])));
 +    } else if (id === "hallazgos") {
 +        const r = await api("/api/administracion/hallazgos");
-+        contenido.append(nota("Últimos 100 hallazgos y resultados guardados en la BD. Esta vista no ejecuta ataques ni certifica ausencia de vulnerabilidades."),
-+            tabla(["Tipo", "Referencia", "Título", "Severidad", "Estado"], r.data.map((x: Fila) => [x.tipo, x.referencia, x.titulo, x.severidad, x.estado])),
-+            nodo("h3", "Pruebas registradas en la BD"), tabla(["Prueba", "Tipo", "Resultado", "Fecha"], (r.pruebas ?? []).map((p: Fila) => [p.identificadorPrueba, p.tipo, p.resultado, fecha(p.ejecutadaUtc)])));
++        const tipos = ["SQLI", "XSS", "CSRF", "DOS", "AUTORIZACION", "CONFIGURACION", "OTRO"].map(x => [x, x] as [string, string]);
++        contenido.append(nota("Últimos 100 hallazgos y resultados. El registro es manual: no ejecuta ataques ni certifica ausencia de vulnerabilidades. Vincula evidencia técnica y evita pacientes, tokens o contraseñas."),
++            formulario("Registrar hallazgo por vulnerabilidad", [campo("Tipo", "tipo", "select", tipos), campo("Referencia técnica o caso", "referencia"), campo("Título", "titulo"),
++                campo("Severidad", "severidad", "select", ["BAJA", "MEDIA", "ALTA", "CRITICA"].map(x => [x, x]))], async f => { await enviar("/api/administracion/hallazgos", Object.fromEntries(f)); }),
++            tabla(["Tipo", "Referencia", "Título", "Severidad", "Estado", "Acciones"], r.data.map((x: Fila) => [x.tipo, x.referencia, x.titulo, x.severidad, x.estado,
++                x.estado !== "RESUELTO" ? boton("Registrar resolución", async () => { if (window.confirm("¿Registrar la resolución de este hallazgo? La aceptación requiere revisar su evidencia.")) {
++                    await enviar(`/api/administracion/hallazgos/${x.id}/resolver`); await abrir(id); } }) : fecha(x.resueltoUtc)])),
++            formulario("Registrar resultado manual de prueba", [campo("Identificador de prueba", "identificador"), campo("Tipo", "tipo", "select", tipos),
++                campo("Resultado declarado", "resultado", "select", ["APROBADA", "FALLIDA", "BLOQUEADA"].map(x => [x, x])), campo("Evidencia técnica (mínimo 10 caracteres)", "evidencia", "textarea")],
++                async f => { await enviar("/api/administracion/pruebas/registro-manual", Object.fromEntries(f)); }),
++            nodo("h3", "Resultados registrados"), tabla(["Prueba", "Tipo", "Resultado declarado", "Fecha", "Origen y evidencia"],
++                (r.pruebas ?? []).map((p: Fila) => [p.identificadorPrueba, p.tipo, p.resultado, fecha(p.ejecutadaUtc), p.detallesJson ?? "Origen por verificar"])));
 +    } else if (id === "requisitos") {
 +        contenido.append(nota("32 entradas del documento de coordinación. La evidencia conserva su commit histórico y no equivale a aceptación actual: existen dos CU6 y falta CU24 en la numeración original. No se calcula avance por contar commits."));
 +        const buscar = nodo("input", undefined, "panel-buscar"); buscar.type = "search"; buscar.placeholder = "Buscar caso de uso, grupo o evidencia"; buscar.setAttribute("aria-label", "Buscar requisitos");
@@ -1481,10 +1490,10 @@ index 0000000..6d2a501
 +SELECT "MigrationId" FROM "__EFMigrationsHistory" ORDER BY "MigrationId";
 diff --git a/src/TAIH.Seguridad.Api/Controllers/AdministracionController.cs b/src/TAIH.Seguridad.Api/Controllers/AdministracionController.cs
 new file mode 100644
-index 0000000..7f78b91
+index 0000000..8fef135
 --- /dev/null
 +++ b/src/TAIH.Seguridad.Api/Controllers/AdministracionController.cs
-@@ -0,0 +1,213 @@
+@@ -0,0 +1,254 @@
 +using System.ComponentModel.DataAnnotations;
 +using System.Text.Json;
 +using Microsoft.AspNetCore.Authorization;
@@ -1677,9 +1686,39 @@ index 0000000..7f78b91
 +    {
 +        await using var db = lectura.Crear();
 +        return Ok(new { data = await db.HallazgosSeguridad.OrderByDescending(x => x.DetectadoUtc).Take(100)
-+            .Select(x => new { x.Id, x.Tipo, x.Referencia, x.Titulo, x.Severidad, x.Estado, x.DetectadoUtc }).ToListAsync(ct),
++            .Select(x => new { x.Id, x.Tipo, x.Referencia, x.Titulo, x.Severidad, x.Estado, x.DetectadoUtc, x.ResueltoUtc }).ToListAsync(ct),
 +            pruebas = await db.ResultadosPruebasSeguridad.OrderByDescending(x => x.EjecutadaUtc).Take(100)
-+            .Select(x => new { x.IdentificadorPrueba, x.Tipo, x.Resultado, x.EjecutadaUtc }).ToListAsync(ct) });
++            .Select(x => new { x.IdentificadorPrueba, x.Tipo, x.Resultado, x.EjecutadaUtc, x.DetallesJson }).ToListAsync(ct) });
++    }
++
++    [HttpPost("hallazgos")]
++    public async Task<IActionResult> CrearHallazgo(HallazgoNuevo body, CancellationToken ct)
++    {
++        var hallazgo = new HallazgoSeguridad(body.Tipo, body.Referencia, body.Titulo, body.Severidad);
++        escritura.HallazgosSeguridad.Add(hallazgo);
++        try { await escritura.SaveChangesAsync(ct); }
++        catch (DbUpdateException e) when (e.InnerException is PostgresException { SqlState: "23505" })
++        { return Error(409, "HALLAZGO_DUPLICADO", "Ya existe un hallazgo de ese tipo y referencia."); }
++        await Auditar("HALLAZGO_REGISTRADO_MANUAL", $"hallazgo/{hallazgo.Id}", ct);
++        return StatusCode(201, new { data = new { hallazgo.Id } });
++    }
++
++    [HttpPost("hallazgos/{id:guid}/resolver")]
++    public async Task<IActionResult> ResolverHallazgo(Guid id, CancellationToken ct)
++    {
++        var hallazgo = await escritura.HallazgosSeguridad.SingleOrDefaultAsync(x => x.Id == id, ct);
++        if (hallazgo is null) return Error(404, "HALLAZGO_NO_ENCONTRADO", "No existe ese hallazgo.");
++        hallazgo.Resolver(); await escritura.SaveChangesAsync(ct);
++        await Auditar("HALLAZGO_RESUELTO_MANUAL", $"hallazgo/{id}", ct); return NoContent();
++    }
++
++    [HttpPost("pruebas/registro-manual")]
++    public async Task<IActionResult> RegistrarPrueba(PruebaManual body, CancellationToken ct)
++    {
++        var prueba = new ResultadoPruebaSeguridad(body.Identificador, body.Tipo, body.Resultado, body.Evidencia);
++        escritura.ResultadosPruebasSeguridad.Add(prueba); await escritura.SaveChangesAsync(ct);
++        await Auditar("PRUEBA_REGISTRADA_MANUAL", $"prueba/{prueba.Id}", ct);
++        return StatusCode(201, new { data = new { prueba.Id, origen = "REGISTRO_MANUAL" } });
 +    }
 +
 +    private ObjectResult Error(int status, string code, string detail) => StatusCode(status,
@@ -1698,6 +1737,17 @@ index 0000000..7f78b91
 +    [Required, StringLength(200, MinimumLength = 3)] string Titulo,
 +    [Required, StringLength(4000, MinimumLength = 5)] string Descripcion,
 +    [Required, RegularExpression("^(BAJA|MEDIA|ALTA|CRITICA)$")] string Severidad);
++
++public sealed record HallazgoNuevo(
++    [Required, RegularExpression("^(SQLI|XSS|CSRF|DOS|AUTORIZACION|CONFIGURACION|OTRO)$")] string Tipo,
++    [Required, StringLength(300, MinimumLength = 3)] string Referencia,
++    [Required, StringLength(200, MinimumLength = 3)] string Titulo,
++    [Required, RegularExpression("^(BAJA|MEDIA|ALTA|CRITICA)$")] string Severidad);
++public sealed record PruebaManual(
++    [Required, StringLength(200, MinimumLength = 3)] string Identificador,
++    [Required, RegularExpression("^(SQLI|XSS|CSRF|DOS|AUTORIZACION|CONFIGURACION|OTRO)$")] string Tipo,
++    [Required, RegularExpression("^(APROBADA|FALLIDA|BLOQUEADA)$")] string Resultado,
++    [Required, StringLength(2000, MinimumLength = 10)] string Evidencia);
 diff --git a/src/TAIH.Seguridad.Api/Controllers/CatalogoModulosController.cs b/src/TAIH.Seguridad.Api/Controllers/CatalogoModulosController.cs
 new file mode 100644
 index 0000000..5d804a5
@@ -2983,10 +3033,10 @@ index 8a15bd8..ba762ef 100644
      ui.vistaPanel.hidden = true;
 diff --git a/src/TAIH.Seguridad.Api/wwwroot/js/panel.js b/src/TAIH.Seguridad.Api/wwwroot/js/panel.js
 new file mode 100644
-index 0000000..7db9054
+index 0000000..5867fe1
 --- /dev/null
 +++ b/src/TAIH.Seguridad.Api/wwwroot/js/panel.js
-@@ -0,0 +1,449 @@
+@@ -0,0 +1,458 @@
 +let cliente;
 +let generacion = 0;
 +let vistaActual = "resumen";
@@ -3348,7 +3398,16 @@ index 0000000..7db9054
 +    }
 +    else if (id === "hallazgos") {
 +        const r = await api("/api/administracion/hallazgos");
-+        contenido.append(nota("Últimos 100 hallazgos y resultados guardados en la BD. Esta vista no ejecuta ataques ni certifica ausencia de vulnerabilidades."), tabla(["Tipo", "Referencia", "Título", "Severidad", "Estado"], r.data.map((x) => [x.tipo, x.referencia, x.titulo, x.severidad, x.estado])), nodo("h3", "Pruebas registradas en la BD"), tabla(["Prueba", "Tipo", "Resultado", "Fecha"], (r.pruebas ?? []).map((p) => [p.identificadorPrueba, p.tipo, p.resultado, fecha(p.ejecutadaUtc)])));
++        const tipos = ["SQLI", "XSS", "CSRF", "DOS", "AUTORIZACION", "CONFIGURACION", "OTRO"].map(x => [x, x]);
++        contenido.append(nota("Últimos 100 hallazgos y resultados. El registro es manual: no ejecuta ataques ni certifica ausencia de vulnerabilidades. Vincula evidencia técnica y evita pacientes, tokens o contraseñas."), formulario("Registrar hallazgo por vulnerabilidad", [campo("Tipo", "tipo", "select", tipos), campo("Referencia técnica o caso", "referencia"), campo("Título", "titulo"),
++            campo("Severidad", "severidad", "select", ["BAJA", "MEDIA", "ALTA", "CRITICA"].map(x => [x, x]))], async (f) => { await enviar("/api/administracion/hallazgos", Object.fromEntries(f)); }), tabla(["Tipo", "Referencia", "Título", "Severidad", "Estado", "Acciones"], r.data.map((x) => [x.tipo, x.referencia, x.titulo, x.severidad, x.estado,
++            x.estado !== "RESUELTO" ? boton("Registrar resolución", async () => {
++                if (window.confirm("¿Registrar la resolución de este hallazgo? La aceptación requiere revisar su evidencia.")) {
++                    await enviar(`/api/administracion/hallazgos/${x.id}/resolver`);
++                    await abrir(id);
++                }
++            }) : fecha(x.resueltoUtc)])), formulario("Registrar resultado manual de prueba", [campo("Identificador de prueba", "identificador"), campo("Tipo", "tipo", "select", tipos),
++            campo("Resultado declarado", "resultado", "select", ["APROBADA", "FALLIDA", "BLOQUEADA"].map(x => [x, x])), campo("Evidencia técnica (mínimo 10 caracteres)", "evidencia", "textarea")], async (f) => { await enviar("/api/administracion/pruebas/registro-manual", Object.fromEntries(f)); }), nodo("h3", "Resultados registrados"), tabla(["Prueba", "Tipo", "Resultado declarado", "Fecha", "Origen y evidencia"], (r.pruebas ?? []).map((p) => [p.identificadorPrueba, p.tipo, p.resultado, fecha(p.ejecutadaUtc), p.detallesJson ?? "Origen por verificar"])));
 +    }
 +    else if (id === "requisitos") {
 +        contenido.append(nota("32 entradas del documento de coordinación. La evidencia conserva su commit histórico y no equivale a aceptación actual: existen dos CU6 y falta CU24 en la numeración original. No se calcula avance por contar commits."));
@@ -3466,6 +3525,23 @@ index c6f8ca2..e43875b 100644
          RuleFor(x => x.Codigo).NotEmpty().MaximumLength(50).Matches("^[A-Za-z0-9_-]+$");
          RuleFor(x => x.Nombre).NotEmpty().MaximumLength(100);
      }
+diff --git a/src/TAIH.Seguridad.Domain/Entities/HallazgoSeguridad.cs b/src/TAIH.Seguridad.Domain/Entities/HallazgoSeguridad.cs
+index ab52844..342b072 100644
+--- a/src/TAIH.Seguridad.Domain/Entities/HallazgoSeguridad.cs
++++ b/src/TAIH.Seguridad.Domain/Entities/HallazgoSeguridad.cs
+@@ -3,6 +3,12 @@ namespace TAIH.Seguridad.Domain.Entities;
+ public sealed class HallazgoSeguridad
+ {
+     private HallazgoSeguridad() { }
++    public HallazgoSeguridad(string tipo, string referencia, string titulo, string severidad)
++    {
++        Tipo = tipo; Referencia = referencia.Trim(); Titulo = titulo.Trim(); Severidad = severidad;
++        Estado = "ABIERTO"; DetectadoUtc = DateTime.UtcNow;
++    }
++    public void Resolver() { Estado = "RESUELTO"; ResueltoUtc = DateTime.UtcNow; }
+     public Guid Id { get; private set; } = Guid.NewGuid();
+     public string Tipo { get; private set; } = string.Empty;
+     public string Referencia { get; private set; } = string.Empty;
 diff --git a/src/TAIH.Seguridad.Domain/Entities/IncidenteSeguridad.cs b/src/TAIH.Seguridad.Domain/Entities/IncidenteSeguridad.cs
 index da25c5a..789b171 100644
 --- a/src/TAIH.Seguridad.Domain/Entities/IncidenteSeguridad.cs
@@ -3538,6 +3614,23 @@ index 22cc97e..ed9458f 100644
  
      public Guid Id { get; private set; } = Guid.NewGuid();
      public string Modulo { get; private set; } = string.Empty;
+diff --git a/src/TAIH.Seguridad.Domain/Entities/ResultadoPruebaSeguridad.cs b/src/TAIH.Seguridad.Domain/Entities/ResultadoPruebaSeguridad.cs
+index d7d49b9..0d04d3c 100644
+--- a/src/TAIH.Seguridad.Domain/Entities/ResultadoPruebaSeguridad.cs
++++ b/src/TAIH.Seguridad.Domain/Entities/ResultadoPruebaSeguridad.cs
+@@ -3,6 +3,12 @@ namespace TAIH.Seguridad.Domain.Entities;
+ public sealed class ResultadoPruebaSeguridad
+ {
+     private ResultadoPruebaSeguridad() { }
++    public ResultadoPruebaSeguridad(string identificador, string tipo, string resultado, string evidencia)
++    {
++        IdentificadorPrueba = identificador.Trim(); Tipo = tipo; Resultado = resultado; EjecutadaUtc = DateTime.UtcNow;
++        DetallesJson = System.Text.Json.JsonSerializer.Serialize(new { origen = "REGISTRO_MANUAL", evidencia = evidencia.Trim(),
++            alcance = "Declaracion del operador. Este registro no ejecuta ni certifica la prueba." });
++    }
+     public Guid Id { get; private set; } = Guid.NewGuid();
+     public string IdentificadorPrueba { get; private set; } = string.Empty;
+     public string Tipo { get; private set; } = string.Empty;
 diff --git a/src/TAIH.Seguridad.Domain/Entities/RolPermiso.cs b/src/TAIH.Seguridad.Domain/Entities/RolPermiso.cs
 index b573c84..6b84328 100644
 --- a/src/TAIH.Seguridad.Domain/Entities/RolPermiso.cs
@@ -4765,10 +4858,10 @@ index 783aa13..d30e477 100644
              entity.ToTable("usuario");
 diff --git a/tests/TAIH.Seguridad.IntegrationTests/AdministracionIntegracionTests.cs b/tests/TAIH.Seguridad.IntegrationTests/AdministracionIntegracionTests.cs
 new file mode 100644
-index 0000000..cb50b5b
+index 0000000..e33bc16
 --- /dev/null
 +++ b/tests/TAIH.Seguridad.IntegrationTests/AdministracionIntegracionTests.cs
-@@ -0,0 +1,118 @@
+@@ -0,0 +1,142 @@
 +using System.Net;
 +using System.Net.Http.Headers;
 +using System.Net.Http.Json;
@@ -4787,6 +4880,30 @@ index 0000000..cb50b5b
 +        return await fixture.Client.SendAsync(request);
 +    }
 +    private Task<string> Admin() => fixture.GetTokenAsync(fixture.AdminUsername, fixture.AdminPassword);
++
++    [PostgresFact]
++    public async Task Hallazgos_YPruebas_ValidanTiposYConservanOrigenManual()
++    {
++        var token = await Admin(); var referencia = $"evidencia-{Guid.NewGuid():N}";
++        using var invalido = await Enviar("/api/administracion/hallazgos", token, HttpMethod.Post,
++            new { tipo = "INVALIDO", referencia, titulo = "Hallazgo aislado", severidad = "MEDIA" });
++        Assert.Equal(HttpStatusCode.BadRequest, invalido.StatusCode);
++        var body = new { tipo = "CSRF", referencia, titulo = "Hallazgo aislado de prueba", severidad = "MEDIA" };
++        using var crear = await Enviar("/api/administracion/hallazgos", token, HttpMethod.Post, body);
++        Assert.Equal(HttpStatusCode.Created, crear.StatusCode);
++        using var j = JsonDocument.Parse(await crear.Content.ReadAsStringAsync());
++        var id = j.RootElement.GetProperty("data").GetProperty("id").GetGuid();
++        using var duplicado = await Enviar("/api/administracion/hallazgos", token, HttpMethod.Post, body);
++        Assert.Equal(HttpStatusCode.Conflict, duplicado.StatusCode);
++        using var resolver = await Enviar($"/api/administracion/hallazgos/{id}/resolver", token, HttpMethod.Post);
++        Assert.Equal(HttpStatusCode.NoContent, resolver.StatusCode);
++        using var prueba = await Enviar("/api/administracion/pruebas/registro-manual", token, HttpMethod.Post,
++            new { identificador = referencia, tipo = "CSRF", resultado = "BLOQUEADA", evidencia = "Falta entorno autorizado; registro sintetico de integracion." });
++        Assert.Equal(HttpStatusCode.Created, prueba.StatusCode);
++        using var lista = await Enviar("/api/administracion/hallazgos", token);
++        var texto = await lista.Content.ReadAsStringAsync();
++        Assert.Contains("REGISTRO_MANUAL", texto); Assert.Contains("RESUELTO", texto); Assert.Contains(referencia, texto);
++    }
 +
 +    [PostgresFact]
 +    public async Task Panel_NoEntregaDatosAdministrativosASinSesionNiAOtrosRoles()
