@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T17:46:03.481Z",
+  "generatedAt": "2026-12-14T19:00:52.299Z",
   "collectionMethod": "github-rest",
   "project": {
     "name": "SILERIO · Hospital Index",
@@ -180,8 +180,8 @@
       "integrationBranch": "features/develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T17:46:03.481Z",
-      "lastAttemptAt": "2026-12-14T17:46:03.481Z",
+      "indexedAt": "2026-12-14T19:00:52.299Z",
+      "lastAttemptAt": "2026-12-14T19:00:52.299Z",
       "branches": [
         {
           "name": "features/develop",
@@ -1614,8 +1614,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T17:46:03.481Z",
-      "lastAttemptAt": "2026-12-14T17:46:03.481Z",
+      "indexedAt": "2026-12-14T19:00:52.299Z",
+      "lastAttemptAt": "2026-12-14T19:00:52.299Z",
       "branches": [
         {
           "name": "develop",
@@ -14548,8 +14548,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T17:46:03.481Z",
-      "lastAttemptAt": "2026-12-14T17:46:03.481Z",
+      "indexedAt": "2026-12-14T19:00:52.299Z",
+      "lastAttemptAt": "2026-12-14T19:00:52.299Z",
       "branches": [
         {
           "name": "develop",
@@ -19987,8 +19987,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T17:46:03.481Z",
-      "lastAttemptAt": "2026-12-14T17:46:03.481Z",
+      "indexedAt": "2026-12-14T19:00:52.299Z",
+      "lastAttemptAt": "2026-12-14T19:00:52.299Z",
       "branches": [
         {
           "name": "develop",
@@ -20072,1059 +20072,6 @@
           "ci": {
             "status": "sin_ejecucion_observada",
             "runs": []
-          }
-        },
-        {
-          "name": "features/expediente-clinico",
-          "sha": "eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d",
-          "files": [
-            {
-              "path": ".dockerignore",
-              "sha": "251016d463fbd5c23f588da74f98a7f14c6ca8ec",
-              "size": 261,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/.dockerignore"
-            },
-            {
-              "path": ".env.example",
-              "sha": "0d5bf5ec470a953711c1d08e4f3b4c227b5c3647",
-              "size": 1126,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/.env.example"
-            },
-            {
-              "path": ".gitattributes",
-              "sha": "2e26edb3efa7d49e4e7f1cedf732499977faf716",
-              "size": 133,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/.gitattributes"
-            },
-            {
-              "path": ".github/workflows/actionsvariables.yml",
-              "sha": "d0a9acf73864c6d8cf60b4f61ff43ba3cc390ca8",
-              "size": 1220,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/.github/workflows/actionsvariables.yml"
-            },
-            {
-              "path": ".github/workflows/main.yml",
-              "sha": "2ff386d3382e1bf7d2f61634236d8509834183d2",
-              "size": 5161,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/.github/workflows/main.yml"
-            },
-            {
-              "path": ".gitignore",
-              "sha": "7e70133518545cc85870b0bbf35bd04104463d5c",
-              "size": 1649,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/.gitignore"
-            },
-            {
-              "path": ".gitmodules",
-              "sha": "ba8ee9ea2ce3bb0e102fe9a87296966f97eabff8",
-              "size": 1002,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/.gitmodules"
-            },
-            {
-              "path": "CLAUDE.md",
-              "sha": "51105e84f948f64eec5ca5aa6f997a0c2f92cabd",
-              "size": 77726,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/CLAUDE.md"
-            },
-            {
-              "path": "LICENSE",
-              "sha": "2c013e06eb5e574e90552850e2a7764bb57d5f94",
-              "size": 1090,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/LICENSE"
-            },
-            {
-              "path": "README.md",
-              "sha": "2a176ecc8bb3c78de52d33c0165d4de8486c05b6",
-              "size": 14873,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/README.md"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Integraciones.cs",
-              "sha": "17173f5580e56d6aecda9e35e4509c9172553fbb",
-              "size": 1463,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Integraciones.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Repositorios.cs",
-              "sha": "889bb017036a7a8bdc2f2360cf7d05d58824b57d",
-              "size": 9450,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Repositorios.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Servicios.cs",
-              "sha": "d77eb152768f606ca11d16ad1001f19dd438d435",
-              "size": 1580,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Servicios.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Comportamientos/AutorizacionBehavior.cs",
-              "sha": "2a61c4cf458ed851963bb8d3e2fddcfd3673a39a",
-              "size": 3923,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Comportamientos/AutorizacionBehavior.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Comportamientos/RegistroBehavior.cs",
-              "sha": "e8ad5ca85263bebca83d6efba2dce26664a74651",
-              "size": 1658,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Comportamientos/RegistroBehavior.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Comportamientos/ValidacionBehavior.cs",
-              "sha": "99967e0176ca277a9fed1a088d0b594c2fe87f63",
-              "size": 2012,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Comportamientos/ValidacionBehavior.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/ConversorJson.cs",
-              "sha": "f9fb2e901710ffc8c9fec0727c558648a75d4afa",
-              "size": 1379,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/ConversorJson.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Opciones.cs",
-              "sha": "d1ad0cd72667ca4b4c2df9949d6bf5c355d10afc",
-              "size": 1092,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Opciones.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Resultados/Errores.cs",
-              "sha": "2959c4f17b6653d0d2f1f1d8d5f218272921fb68",
-              "size": 3680,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Resultados/Errores.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Resultados/Result.cs",
-              "sha": "0f2488d6343d7d1e40e620d05d6d7acf393743bd",
-              "size": 1781,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Resultados/Result.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Seguridad/IUsuarioActual.cs",
-              "sha": "f24247deccd1da6974bd9fa419f892ead6ea8a26",
-              "size": 3171,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Seguridad/IUsuarioActual.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Seguridad/MapaPermisos.cs",
-              "sha": "ce0e580f63c785fd23f60c1d666b09a88dfa9286",
-              "size": 3022,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Seguridad/MapaPermisos.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Seguridad/Permisos.cs",
-              "sha": "b9fc9886958644d8c8f706fcfb25ee103f8c810a",
-              "size": 2605,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Seguridad/Permisos.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Validacion/ReglasValidacion.cs",
-              "sha": "e2ce2a592aa90faea08644fef073bc36c42c881b",
-              "size": 4145,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Validacion/ReglasValidacion.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Comun/Validacion/ValidadorContenido.cs",
-              "sha": "3bd4ea8959bfb66e1b2c29eab1c9f68a30684cd9",
-              "size": 2833,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Comun/Validacion/ValidadorContenido.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/DependencyInjection.cs",
-              "sha": "747de807945230644adbd7cf671b55b4c1b7dab9",
-              "size": 1446,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/DependencyInjection.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Addenda/Addenda.cs",
-              "sha": "f2d470384c8a4f27ec08ede81eb2c606ecd68f35",
-              "size": 11093,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Addenda/Addenda.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Alergias/Alergias.cs",
-              "sha": "1e631e37c31dc92817ae692f4a08b85cff528f29",
-              "size": 8840,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Alergias/Alergias.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Diagnosticos/Diagnosticos.cs",
-              "sha": "88519b26293e04c9051b4b7f9d2a502144564dae",
-              "size": 9593,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Diagnosticos/Diagnosticos.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/BorradoresYFirma.cs",
-              "sha": "038555eba470ea8e0fc1c150ab2a942a3d482916",
-              "size": 6059,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Documentos/BorradoresYFirma.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/ConsultarDocumentos.cs",
-              "sha": "a61651d63c8c69bd0ffc92c985ab008c653de3d8",
-              "size": 6198,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Documentos/ConsultarDocumentos.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/DtosDocumentos.cs",
-              "sha": "8fd4853798d3448d99f8921d8efbaa115bc383a3",
-              "size": 4742,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Documentos/DtosDocumentos.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/EfectosDocumento.cs",
-              "sha": "bc1f934a0c6f6170b9627fa9b758c4cdf7fdfc8d",
-              "size": 5799,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Documentos/EfectosDocumento.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/RegistrarDocumentoAdjunto.cs",
-              "sha": "5fd2fd33454e00899c1bd679471cde7c1895c2d6",
-              "size": 11941,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Documentos/RegistrarDocumentoAdjunto.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/RegistrarDocumentoClinico.cs",
-              "sha": "b113a989f242de876a31c4bdec865189fed66bbb",
-              "size": 7806,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Documentos/RegistrarDocumentoClinico.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Emergencias/AccesosEmergencia.cs",
-              "sha": "9c783f520886ecd97d061a1c47bf3319e101a484",
-              "size": 7095,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Emergencias/AccesosEmergencia.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Fallecimientos/RegistrarFallecimiento.cs",
-              "sha": "7cac87a8a0f2410db0f4b5f4d7dfc21e7c2e9c14",
-              "size": 7686,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Fallecimientos/RegistrarFallecimiento.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Gestion/ClasificacionYDepuracion.cs",
-              "sha": "942b1ce61ee44d75ccca287f503de064c7b17b69",
-              "size": 9128,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Gestion/ClasificacionYDepuracion.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Gestion/Reportes.cs",
-              "sha": "1ff5e31d7197c207c270ebd447387c476626fa81",
-              "size": 3520,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Gestion/Reportes.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Gestion/Respaldos.cs",
-              "sha": "4ff6bce06f55d9f3204571f3197283901c5cb0b4",
-              "size": 6007,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Gestion/Respaldos.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Gestion/SolicitudesInstancia.cs",
-              "sha": "00815701ea95fc810e4040b378e6676a7718345f",
-              "size": 13734,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Gestion/SolicitudesInstancia.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/AbrirExpediente.cs",
-              "sha": "7ee3da48fd99387dff8f6515ec22b636462d17df",
-              "size": 11315,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Pacientes/AbrirExpediente.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/ActualizarPaciente.cs",
-              "sha": "8a3253a05bee16bbfc45aac56f2ffe88a74ddeda",
-              "size": 6813,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Pacientes/ActualizarPaciente.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/BuscarPacientes.cs",
-              "sha": "1ce15d018ef93058f74c4643c8dbf400365384fd",
-              "size": 3080,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Pacientes/BuscarPacientes.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/CompletarIdentidad.cs",
-              "sha": "03bd79c08954e0fee3180c62fda918bf342a05c3",
-              "size": 5527,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Pacientes/CompletarIdentidad.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/DtosPacientes.cs",
-              "sha": "c99b815afe2bf7964fc8a526c259e178582795e8",
-              "size": 6081,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Pacientes/DtosPacientes.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerFichaPaciente.cs",
-              "sha": "c739a787fd5404e3398540ad4362918649c55a92",
-              "size": 2133,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerFichaPaciente.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerHistorialAtenciones.cs",
-              "sha": "ec5e68c456aa23c0903cd646f36c32869e5a4d4b",
-              "size": 4419,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerHistorialAtenciones.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerResumenClinico.cs",
-              "sha": "df8230f41b39ec6b4ab8f2c0285ba31ec462bcec",
-              "size": 4389,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerResumenClinico.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Application/TAIH_ExpedienteClinico.Application.csproj",
-              "sha": "d60868a3234ef92fdfbea65c707d0b1222ef84b5",
-              "size": 887,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Application/TAIH_ExpedienteClinico.Application.csproj"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosDocumento.cs",
-              "sha": "9585583202356152ddf5a49d28e8fcf8024b06bb",
-              "size": 3329,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosDocumento.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosPaciente.cs",
-              "sha": "93fcff913d82b359f86f421f46487e250ef06883",
-              "size": 2607,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosPaciente.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosProcesos.cs",
-              "sha": "eb0a95b10b8ecf8048dd48ff83fc5743cd4d742b",
-              "size": 4536,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosProcesos.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Domain/Entidades/Documento.cs",
-              "sha": "463633bfab987fa8b017093d01e1d52480b7e18b",
-              "size": 3623,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Domain/Entidades/Documento.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Domain/Entidades/Paciente.cs",
-              "sha": "b1ea50361e8546fdf43e847c41daa72ad619b776",
-              "size": 6756,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Domain/Entidades/Paciente.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Domain/Entidades/Procesos.cs",
-              "sha": "beb30618b5d102ee4447b72fbaa633d23dad1e19",
-              "size": 4411,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Domain/Entidades/Procesos.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Domain/Entidades/RegistrosClinicos.cs",
-              "sha": "5e7b2a8351040bee21a833078d047ef4ff6f4273",
-              "size": 3290,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Domain/Entidades/RegistrosClinicos.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Domain/Reglas/Folios.cs",
-              "sha": "444c395fc58e78ff584b7c81953ac1dc7f606c7b",
-              "size": 1279,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Domain/Reglas/Folios.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Domain/Reglas/ReglasDocumentos.cs",
-              "sha": "04c064fba497584228a4fa1e54012de3a44cbf70",
-              "size": 1921,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Domain/Reglas/ReglasDocumentos.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Domain/Reglas/TextoNormalizado.cs",
-              "sha": "4e815ca0ce955df720f2ceca1546bad2da977f00",
-              "size": 1550,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Domain/Reglas/TextoNormalizado.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Domain/TAIH_ExpedienteClinico.Domain.csproj",
-              "sha": "ca3fe9a23d42d5109d2d73d5438bb14bbfdf6140",
-              "size": 305,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Domain/TAIH_ExpedienteClinico.Domain.csproj"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/DependencyInjection.cs",
-              "sha": "6bce133b97c373e1f46e0ede1cbcaee0796667fc",
-              "size": 8013,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/DependencyInjection.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Integraciones/DerechohabienciaClients.cs",
-              "sha": "677a63d4725c39d97890d40e158ed3a0654cd753",
-              "size": 6502,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Integraciones/DerechohabienciaClients.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Integraciones/IntegracionesOpciones.cs",
-              "sha": "acc65a8ff29f18494721b7f2d0433c6946dbabe4",
-              "size": 2606,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Integraciones/IntegracionesOpciones.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Integraciones/PersonalClients.cs",
-              "sha": "6547a020c270b875d3ae8d4b0dd57aa0111a3e25",
-              "size": 2419,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Integraciones/PersonalClients.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Integraciones/TokensServicio.cs",
-              "sha": "faaccfa6134d0b89dd7727fb97baa9ebf59830f7",
-              "size": 3072,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Integraciones/TokensServicio.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/InicializadorMongo.cs",
-              "sha": "015306c73cdb58c05b7972691e0fbabbfcd1e0be",
-              "size": 11599,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/InicializadorMongo.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/MongoContexto.cs",
-              "sha": "adb71c4ab015bf898cc968996c33170ac26f10d7",
-              "size": 2860,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/MongoContexto.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/NombresColecciones.cs",
-              "sha": "9f824e925f014a03f17406c154f49fb4037fb98a",
-              "size": 1004,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/NombresColecciones.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/RepositorioBase.cs",
-              "sha": "b51ab70bbf68736cec2549bc8cb620f73f564cbb",
-              "size": 2646,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/RepositorioBase.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/DocumentosRepositorio.cs",
-              "sha": "75cf8c5ffd0f474c6cede6fbb763c0c20f8e315f",
-              "size": 3474,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/DocumentosRepositorio.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/PacientesRepositorio.cs",
-              "sha": "65fe78c41505022702196c5d68d90bd88768462a",
-              "size": 5170,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/PacientesRepositorio.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/ProcesosRepositorios.cs",
-              "sha": "0d1498a9401746bf0bb5264b12faa7f09d0c5778",
-              "size": 7170,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/ProcesosRepositorios.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/RegistrosClinicosRepositorios.cs",
-              "sha": "d6ea5bf10a5f2e99479d052ff908c8fd95c4a221",
-              "size": 7352,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/RegistrosClinicosRepositorios.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/ReportesLectura.cs",
-              "sha": "96612b323c55029b99bd5ac66d2f7ffd2535b6fc",
-              "size": 4533,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/ReportesLectura.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Semillas/cie10.json",
-              "sha": "43c2281622ea6d282b5b26058e84a7a6e6491b49",
-              "size": 1971,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Semillas/cie10.json"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/ServiciosMongo.cs",
-              "sha": "3ab0c7358e384aa942d26f62a6a59ce2ba812c27",
-              "size": 2445,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/ServiciosMongo.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/UnidadDeTrabajoMongo.cs",
-              "sha": "426fb81a28668871cbd8ba42cccd32e09b6983ce",
-              "size": 1554,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Persistencia/UnidadDeTrabajoMongo.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Servicios/GeneradorPdfQuestPdf.cs",
-              "sha": "c96e8242f0489d4c1c995d763867553953cafc0e",
-              "size": 4030,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Servicios/GeneradorPdfQuestPdf.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Servicios/RelojDurango.cs",
-              "sha": "3c8b7847fb5cb1cd89cb1714aaa0216c087b0b31",
-              "size": 1025,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Servicios/RelojDurango.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Servicios/ServicioRespaldosMongo.cs",
-              "sha": "2b8325520dd22a4ffb302bfcace61117ba2fc8f0",
-              "size": 7139,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Servicios/ServicioRespaldosMongo.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/Servicios/TareasSegundoPlano.cs",
-              "sha": "e180c81e98847752f21ff9dc1172d38d4e3e006a",
-              "size": 4361,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/Servicios/TareasSegundoPlano.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj",
-              "sha": "32c37c9d290d1879bd0f168fc26794d8a1de044e",
-              "size": 1174,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/AlmacenSesiones.cs",
-              "sha": "c3730c609cab775485c34105356fe3adedbaf8e7",
-              "size": 1056,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/AlmacenSesiones.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/ConfiguracionNavegador.cs",
-              "sha": "f00d4965c67f4638ea3bfc9431855aeb3b871c82",
-              "size": 646,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/ConfiguracionNavegador.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/Dockerfile",
-              "sha": "c86502d2f2264d813d07322cf90a67ed4c1008cc",
-              "size": 845,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/Dockerfile"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/Program.cs",
-              "sha": "3d03e69a8944838e5f0a071cd13456cfbe5ddf27",
-              "size": 1471,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/Program.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/Properties/launchSettings.json",
-              "sha": "96570c0c5605cf55c8005a17a8c6ffb99a3363fc",
-              "size": 382,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/Properties/launchSettings.json"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/SesionSeguridad.cs",
-              "sha": "17ae8b3ff5398d9ab0b66dd84a0f97639233846b",
-              "size": 8666,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/SesionSeguridad.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/SsoOpciones.cs",
-              "sha": "b8a1b6bd7541956968733d735fa56deb8b422630",
-              "size": 900,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/SsoOpciones.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/TAIH_ExpedienteClinico.Web.csproj",
-              "sha": "9b6da462c7efb90d631182bda5cac40ad70619d8",
-              "size": 578,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/TAIH_ExpedienteClinico.Web.csproj"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/appsettings.Development.json",
-              "sha": "0c208ae9181e5e5717e47ec1bd59368aebc6066e",
-              "size": 119,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/appsettings.Development.json"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/appsettings.json",
-              "sha": "48f4d4979a12e37034c133d40a093f2f65b23bf7",
-              "size": 455,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/appsettings.json"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/wwwroot/css/expediente.css",
-              "sha": "c8383700e495c9d6ef821f20b8d5b2080900ae5e",
-              "size": 344,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/wwwroot/css/expediente.css"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/wwwroot/index.html",
-              "sha": "b41cd84be859990489eb8fc8e66963fae9c12170",
-              "size": 2086,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/wwwroot/index.html"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/api.js",
-              "sha": "32b659b285da6416bd9b5f38f014477d4bd0d6f6",
-              "size": 6251,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/wwwroot/js/api.js"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/app.js",
-              "sha": "44d6d3cf2007496aab421c63fac1206ea75e9ab3",
-              "size": 4029,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/wwwroot/js/app.js"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/formato-documento.js",
-              "sha": "cd99b59c29ace074908a8adb31a2e467e2854d67",
-              "size": 17092,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/wwwroot/js/formato-documento.js"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/ui.js",
-              "sha": "b3f280b5af7d3bc5881892ded32ee79f62e0c66f",
-              "size": 7664,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/wwwroot/js/ui.js"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-documentos.js",
-              "sha": "cce6bc4738dbf1877b1e65dd4cab61a9ee2c94ed",
-              "size": 17083,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-documentos.js"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-gestion.js",
-              "sha": "a4196716f63bbf61c9025b3e88669f6fd4c3b841",
-              "size": 21235,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-gestion.js"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-pacientes.js",
-              "sha": "08cba4b8a422b19a2e72b9c77f57c06f5bc58aac",
-              "size": 35038,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-pacientes.js"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/wwwroot/lib/bootstrap/bootstrap.bundle.min.js",
-              "sha": "04e9185bd638bb11ef576be7b8439f2a7bdcb05e",
-              "size": 80721,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/wwwroot/lib/bootstrap/bootstrap.bundle.min.js"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.Web/wwwroot/lib/bootstrap/bootstrap.min.css",
-              "sha": "39934146ffdc3af1e17b83657576b2d21f3cbecd",
-              "size": 232803,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.Web/wwwroot/lib/bootstrap/bootstrap.min.css"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico.slnx",
-              "sha": "a6a7b21878abecedded56b6c46def929d531c4a7",
-              "size": 1094,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico.slnx"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/Comun/ApiControllerBase.cs",
-              "sha": "47a151b9eb7d0723ce723729d8ce204a7c96af8e",
-              "size": 2287,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/Comun/ApiControllerBase.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/Comun/AutenticacionSeguridad.cs",
-              "sha": "d1ccd469c57578a3777cc4dc61f214b9d5ea940c",
-              "size": 8493,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/Comun/AutenticacionSeguridad.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/Comun/ConfiguracionApi.cs",
-              "sha": "628b18218d234e19210f06df095b84aaedf038cb",
-              "size": 3476,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/Comun/ConfiguracionApi.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/Comun/FormatoContrato.cs",
-              "sha": "aa115bb353a4fed6e02e035d04a7d860acce658d",
-              "size": 2165,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/Comun/FormatoContrato.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/Comun/UsuarioActualHttp.cs",
-              "sha": "acc086c1dad92b8500f0782c10f5050dfe3bef35",
-              "size": 1063,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/Comun/UsuarioActualHttp.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/Controllers/DocumentosController.cs",
-              "sha": "3af0e4b429858e6c1e0eb959d059e44025fbdcdc",
-              "size": 4851,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/Controllers/DocumentosController.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/Controllers/GestionController.cs",
-              "sha": "1a0a5789539083542c4bfc40ee8e8114d5b2bea9",
-              "size": 5355,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/Controllers/GestionController.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/Controllers/PacientesController.cs",
-              "sha": "00095d0a18a91a958161d38ceb3f9068c7491738",
-              "size": 5843,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/Controllers/PacientesController.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/Dockerfile",
-              "sha": "d7ebada6ca1f1c19abe9d4a10a857ff1f9112f79",
-              "size": 1035,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/Dockerfile"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/Program.cs",
-              "sha": "0fddb2a8b7876f2345f08a79998081b93ce4aa3c",
-              "size": 1558,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/Program.cs"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/Properties/launchSettings.json",
-              "sha": "703714d1c3c468c7c108dbab3c591b5f558826f6",
-              "size": 342,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/Properties/launchSettings.json"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.csproj",
-              "sha": "8bb1c85475813ba40158e36170243e927853c3d1",
-              "size": 1215,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.csproj"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/appsettings.Development.json",
-              "sha": "8af091150fe27b791e57a2a3022d46c58556ba85",
-              "size": 212,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/appsettings.Development.json"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/appsettings.json",
-              "sha": "5a97e4584af4e77dcb75211099f65cd3b071a73b",
-              "size": 1706,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/TAIH_ExpedienteClinico/appsettings.json"
-            },
-            {
-              "path": "coverage.runsettings",
-              "sha": "3e45a74a4b51513a45071ae7155ff0cfb2cef705",
-              "size": 800,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/coverage.runsettings"
-            },
-            {
-              "path": "dependencias/consulta-externa/docker-compose.yml",
-              "sha": "149c83b74614c8f0aceba7a0a3fa873a24be6c3c",
-              "size": 5098,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/consulta-externa/docker-compose.yml"
-            },
-            {
-              "path": "dependencias/farmacia/docker-compose.yml",
-              "sha": "973ed001147a7606da4c5d8bde6db2927b6246b5",
-              "size": 3460,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/farmacia/docker-compose.yml"
-            },
-            {
-              "path": "dependencias/imagenologia/docker-compose.yml",
-              "sha": "ba229f6901dbd6b4f6d2a95598c97347615f6e77",
-              "size": 4453,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/imagenologia/docker-compose.yml"
-            },
-            {
-              "path": "dependencias/imagenologia/enviar-solicitud.ps1",
-              "sha": "16a6421ed6674951b5ed183e8e4f7688e35ceef9",
-              "size": 2821,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/imagenologia/enviar-solicitud.ps1"
-            },
-            {
-              "path": "dependencias/imagenologia/expediente-tls.conf",
-              "sha": "b8affe31f5defb5a27e5524134ddb0acb9d631b9",
-              "size": 524,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/imagenologia/expediente-tls.conf"
-            },
-            {
-              "path": "dependencias/piso/docker-compose.yml",
-              "sha": "4775c1b280ae6f6dcfeef7f44848e8d249a8d556",
-              "size": 3213,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/piso/docker-compose.yml"
-            },
-            {
-              "path": "dependencias/quirofano/docker-compose.yml",
-              "sha": "4b94ee14710539a8ba44045d81a873c9aaa11de1",
-              "size": 5812,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/quirofano/docker-compose.yml"
-            },
-            {
-              "path": "dependencias/quirofano/enviar-solicitud.ps1",
-              "sha": "4502e912944b1af8d2cf5cc0d4b6bec5105bddb1",
-              "size": 2123,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/quirofano/enviar-solicitud.ps1"
-            },
-            {
-              "path": "dependencias/trabajo-social/alta-derechohabiente.ps1",
-              "sha": "c6d633472d6b6bd694b2e119e5483c2b79e345cb",
-              "size": 3582,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/trabajo-social/alta-derechohabiente.ps1"
-            },
-            {
-              "path": "dependencias/trabajo-social/docker-compose.yml",
-              "sha": "0ee50523a42d51f7f02fd5380ecc3ecb1483f9c3",
-              "size": 3221,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/trabajo-social/docker-compose.yml"
-            },
-            {
-              "path": "dependencias/trabajo-social/enviar-nota.ps1",
-              "sha": "137663fdd5c415f28d0bf076389bf1d11fd3cc47",
-              "size": 2430,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/trabajo-social/enviar-nota.ps1"
-            },
-            {
-              "path": "dependencias/urgencias/docker-compose.yml",
-              "sha": "3f2dbda20e4cb8f084a0e9c37f4af8daa8cf9a25",
-              "size": 2382,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/dependencias/urgencias/docker-compose.yml"
-            },
-            {
-              "path": "docker-compose.completo.yml",
-              "sha": "89bba8fc21f315c130b46de9bf89ad0d2502cd03",
-              "size": 3248,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/docker-compose.completo.yml"
-            },
-            {
-              "path": "docker-compose.yml",
-              "sha": "20545a269f561d3e4d4c3406bea0c5cb8b2a2eb4",
-              "size": 1292,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/docker-compose.yml"
-            },
-            {
-              "path": "docker/mongo/iniciar-replica.sh",
-              "sha": "cb24b770e6e0dafa8f269b2c3b24b47ee632cbfb",
-              "size": 2495,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/docker/mongo/iniciar-replica.sh"
-            },
-            {
-              "path": "docs/GUIA-INTEGRACION-EXPEDIENTE.md",
-              "sha": "9557e49696fbc3602c3ba5db19e51ae35bbae84c",
-              "size": 10904,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/docs/GUIA-INTEGRACION-EXPEDIENTE.md"
-            },
-            {
-              "path": "docs/PRESENTACION.md",
-              "sha": "a79b4e1ac84a36e725f49b1472b441b2bdb675aa",
-              "size": 24662,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/docs/PRESENTACION.md"
-            },
-            {
-              "path": "scripts/cobertura.ps1",
-              "sha": "27680e04ef11ae805bc0f4afceac2e2bf1fde34f",
-              "size": 1069,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/scripts/cobertura.ps1"
-            },
-            {
-              "path": "scripts/datos-demo.ps1",
-              "sha": "38bd1f5e7d87c50bf622f5bc2f29c7fe1b0c9a67",
-              "size": 2897,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/scripts/datos-demo.ps1"
-            },
-            {
-              "path": "scripts/demo.ps1",
-              "sha": "cb8c8eaac9d8361bc2a4f3633acdd1ce61b36b67",
-              "size": 9242,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/scripts/demo.ps1"
-            },
-            {
-              "path": "scripts/ejemplo-modulos.ps1",
-              "sha": "6685f31e5fe8b6ff78ec43d393d065597b9992e5",
-              "size": 12156,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/scripts/ejemplo-modulos.ps1"
-            },
-            {
-              "path": "scripts/iniciar.ps1",
-              "sha": "42ae9b9b5f277db237e3ec7d4c69d66887b7de6a",
-              "size": 8120,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/scripts/iniciar.ps1"
-            },
-            {
-              "path": "scripts/modulo-local.ps1",
-              "sha": "1358eb8cedc54a1e30c214f6697ad282512bae27",
-              "size": 17901,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/scripts/modulo-local.ps1"
-            },
-            {
-              "path": "scripts/seguridad-local.ps1",
-              "sha": "f008b42efd333e63d9498f6818b8c5eed2eda951",
-              "size": 12277,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/scripts/seguridad-local.ps1"
-            },
-            {
-              "path": "scripts/tunel.ps1",
-              "sha": "1b76ede1883aafb51a89e1010df5079c448ad8b4",
-              "size": 3901,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/scripts/tunel.ps1"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/CambiosDiciembreTests.cs",
-              "sha": "822ae55fe1b9a1dcff31798f32a08830aa05f9c2",
-              "size": 13882,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/CambiosDiciembreTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/CasosDocumentosTests.cs",
-              "sha": "a7912bfb80ffa41bc404ffd40346fccd3c74e978",
-              "size": 11830,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/CasosDocumentosTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/CasosGestionTests.cs",
-              "sha": "350452240fe36d3cc23561ba2247f223256c98eb",
-              "size": 8339,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/CasosGestionTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/CasosPacienteTests.cs",
-              "sha": "3989004b5349cff86e9ef42617343d03fded3b7b",
-              "size": 9922,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/CasosPacienteTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/ExpedientesAntiguosTests.cs",
-              "sha": "b06a8b12c6ac4be860caa07c2f7ff35dc830d2bf",
-              "size": 4639,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/ExpedientesAntiguosTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/FallecimientoTests.cs",
-              "sha": "d8897bfe609444b0f794d0c2a320195e9221b2b3",
-              "size": 8312,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/FallecimientoTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/FlujoContratoTests.cs",
-              "sha": "bdb160444f7c82a8f0bfab918e4b819190808c46",
-              "size": 8073,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/FlujoContratoTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/ApiFixture.cs",
-              "sha": "71df32c49344fa1677ab118107127f331b494682",
-              "size": 5077,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/ApiFixture.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/Datos.cs",
-              "sha": "6429ce29715d51f78de5c7db0ae78b2d0c6eed07",
-              "size": 3693,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/Datos.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/GeneradorTokensPrueba.cs",
-              "sha": "7c19159c6540d25460174f2a10169b4fbe737516",
-              "size": 2478,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/GeneradorTokensPrueba.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/SeguridadTokensTests.cs",
-              "sha": "7415f5db0aa299964b72b483a39c9690de89e5e6",
-              "size": 11424,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/SeguridadTokensTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/TAIH_ExpedienteClinico.IntegrationTests.csproj",
-              "sha": "65eeb9b1d659b891da73349558e5d107c13ef868",
-              "size": 1240,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.IntegrationTests/TAIH_ExpedienteClinico.IntegrationTests.csproj"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.TokensPrueba/Program.cs",
-              "sha": "79aa70eaab5881f02277defe34ba67fbe3d65df4",
-              "size": 3010,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.TokensPrueba/Program.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.TokensPrueba/TAIH_ExpedienteClinico.TokensPrueba.csproj",
-              "sha": "c080ee5043a61ce09cc02ef13e453e764380fdff",
-              "size": 670,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.TokensPrueba/TAIH_ExpedienteClinico.TokensPrueba.csproj"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ComportamientosTests.cs",
-              "sha": "b47fb2b9b53777f50553954ab948b2158fa8c57e",
-              "size": 6690,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ComportamientosTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/MapeosYEfectosTests.cs",
-              "sha": "8791f23194281e7fe0a98bf86ef11720caf76756",
-              "size": 10939,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/MapeosYEfectosTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ReglasYMapeosAdicionalesTests.cs",
-              "sha": "51ad35f4ebc108405bee786b21531ca869b0048d",
-              "size": 3319,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ReglasYMapeosAdicionalesTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/SeguridadTests.cs",
-              "sha": "d9faa0538f823a84e74aaf62307d13e0ee50f6cd",
-              "size": 7886,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/SeguridadTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ValidadoresTests.cs",
-              "sha": "e2f28f34b638abd3235313ea8a0215f2472875da",
-              "size": 5735,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ValidadoresTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Dominio/DominioTests.cs",
-              "sha": "b80cc181c02a3501a1300862ec8cbe3f0afd0a18",
-              "size": 7286,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.UnitTests/Dominio/DominioTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Infraestructura/InicializacionMongoTests.cs",
-              "sha": "453d6b501db181e1cca95de2aae99d2dfa119b30",
-              "size": 2486,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.UnitTests/Infraestructura/InicializacionMongoTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Infraestructura/IntegracionesTests.cs",
-              "sha": "7fd239dc81ffb7d7fdeb066f3b3138c1429f4444",
-              "size": 13195,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.UnitTests/Infraestructura/IntegracionesTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.UnitTests/TAIH_ExpedienteClinico.UnitTests.csproj",
-              "sha": "d3fdad7ee9ca2d4093b1f4984b77fc00cbd9e7a2",
-              "size": 1057,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.UnitTests/TAIH_ExpedienteClinico.UnitTests.csproj"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.WebTests/SesionSeguridadTests.cs",
-              "sha": "6660021694a99ce59f31c8ffa740fe8be02385c3",
-              "size": 10802,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.WebTests/SesionSeguridadTests.cs"
-            },
-            {
-              "path": "tests/TAIH_ExpedienteClinico.WebTests/TAIH_ExpedienteClinico.WebTests.csproj",
-              "sha": "03045ae7c06abe932a6436120f795beb4146c477",
-              "size": 830,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d/tests/TAIH_ExpedienteClinico.WebTests/TAIH_ExpedienteClinico.WebTests.csproj"
-            }
-          ],
-          "changes": {
-            "added": [
-              "dependencias/trabajo-social/alta-derechohabiente.ps1",
-              "dependencias/trabajo-social/enviar-nota.ps1"
-            ],
-            "modified": [
-              "README.md",
-              "docs/PRESENTACION.md"
-            ],
-            "deleted": []
-          },
-          "lastChangeDetectedAt": "2026-12-14T17:46:03.481Z",
-          "ci": {
-            "status": "observado",
-            "runs": [
-              {
-                "id": 49336138434,
-                "name": "TAIH_ExpedienteClinico",
-                "branch": "features/expediente-clinico",
-                "sha": "eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d",
-                "status": "completed",
-                "conclusion": "success",
-                "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/actions/runs/49336138434",
-                "updatedAt": "2026-12-14T16:36:00Z"
-              }
-            ]
           }
         },
         {
@@ -21224,86 +20171,1221 @@
         },
         {
           "name": "main",
-          "sha": "dafc102dd246cdcb533fcde2e45b2ddd49313f5a",
+          "sha": "1a5c8233d6187714df01a49d6bb8b54343d80bb1",
           "files": [
+            {
+              "path": ".dockerignore",
+              "sha": "251016d463fbd5c23f588da74f98a7f14c6ca8ec",
+              "size": 261,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/.dockerignore"
+            },
+            {
+              "path": ".env.example",
+              "sha": "0d5bf5ec470a953711c1d08e4f3b4c227b5c3647",
+              "size": 1126,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/.env.example"
+            },
+            {
+              "path": ".gitattributes",
+              "sha": "2e26edb3efa7d49e4e7f1cedf732499977faf716",
+              "size": 133,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/.gitattributes"
+            },
             {
               "path": ".github/workflows/actionsvariables.yml",
               "sha": "d0a9acf73864c6d8cf60b4f61ff43ba3cc390ca8",
               "size": 1220,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/.github/workflows/actionsvariables.yml"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/.github/workflows/actionsvariables.yml"
             },
             {
               "path": ".github/workflows/main.yml",
-              "sha": "ab98ea1e758c13b011b72df46b53894af027c91e",
-              "size": 622,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/.github/workflows/main.yml"
+              "sha": "2ff386d3382e1bf7d2f61634236d8509834183d2",
+              "size": 5161,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/.github/workflows/main.yml"
             },
             {
               "path": ".gitignore",
-              "sha": "7282dbf28f33253323523edee3e68f3587b87574",
-              "size": 974,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/.gitignore"
+              "sha": "7e70133518545cc85870b0bbf35bd04104463d5c",
+              "size": 1649,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/.gitignore"
+            },
+            {
+              "path": ".gitmodules",
+              "sha": "ba8ee9ea2ce3bb0e102fe9a87296966f97eabff8",
+              "size": 1002,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/.gitmodules"
+            },
+            {
+              "path": "CLAUDE.md",
+              "sha": "51105e84f948f64eec5ca5aa6f997a0c2f92cabd",
+              "size": 77726,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/CLAUDE.md"
             },
             {
               "path": "LICENSE",
               "sha": "2c013e06eb5e574e90552850e2a7764bb57d5f94",
               "size": 1090,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/LICENSE"
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/LICENSE"
             },
             {
               "path": "README.md",
-              "sha": "a0836488748a7f7fbd8b34a7ea4cb61cf1abda37",
-              "size": 88,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/README.md"
+              "sha": "2a176ecc8bb3c78de52d33c0165d4de8486c05b6",
+              "size": 14873,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/README.md"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Integraciones.cs",
+              "sha": "17173f5580e56d6aecda9e35e4509c9172553fbb",
+              "size": 1463,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Integraciones.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Repositorios.cs",
+              "sha": "889bb017036a7a8bdc2f2360cf7d05d58824b57d",
+              "size": 9450,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Repositorios.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Servicios.cs",
+              "sha": "d77eb152768f606ca11d16ad1001f19dd438d435",
+              "size": 1580,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Servicios.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Comportamientos/AutorizacionBehavior.cs",
+              "sha": "2a61c4cf458ed851963bb8d3e2fddcfd3673a39a",
+              "size": 3923,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Comportamientos/AutorizacionBehavior.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Comportamientos/RegistroBehavior.cs",
+              "sha": "e8ad5ca85263bebca83d6efba2dce26664a74651",
+              "size": 1658,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Comportamientos/RegistroBehavior.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Comportamientos/ValidacionBehavior.cs",
+              "sha": "99967e0176ca277a9fed1a088d0b594c2fe87f63",
+              "size": 2012,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Comportamientos/ValidacionBehavior.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/ConversorJson.cs",
+              "sha": "f9fb2e901710ffc8c9fec0727c558648a75d4afa",
+              "size": 1379,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/ConversorJson.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Opciones.cs",
+              "sha": "d1ad0cd72667ca4b4c2df9949d6bf5c355d10afc",
+              "size": 1092,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Opciones.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Resultados/Errores.cs",
+              "sha": "2959c4f17b6653d0d2f1f1d8d5f218272921fb68",
+              "size": 3680,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Resultados/Errores.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Resultados/Result.cs",
+              "sha": "0f2488d6343d7d1e40e620d05d6d7acf393743bd",
+              "size": 1781,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Resultados/Result.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Seguridad/IUsuarioActual.cs",
+              "sha": "f24247deccd1da6974bd9fa419f892ead6ea8a26",
+              "size": 3171,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Seguridad/IUsuarioActual.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Seguridad/MapaPermisos.cs",
+              "sha": "ce0e580f63c785fd23f60c1d666b09a88dfa9286",
+              "size": 3022,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Seguridad/MapaPermisos.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Seguridad/Permisos.cs",
+              "sha": "b9fc9886958644d8c8f706fcfb25ee103f8c810a",
+              "size": 2605,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Seguridad/Permisos.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Validacion/ReglasValidacion.cs",
+              "sha": "e2ce2a592aa90faea08644fef073bc36c42c881b",
+              "size": 4145,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Validacion/ReglasValidacion.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Comun/Validacion/ValidadorContenido.cs",
+              "sha": "3bd4ea8959bfb66e1b2c29eab1c9f68a30684cd9",
+              "size": 2833,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Validacion/ValidadorContenido.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/DependencyInjection.cs",
+              "sha": "747de807945230644adbd7cf671b55b4c1b7dab9",
+              "size": 1446,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/DependencyInjection.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Addenda/Addenda.cs",
+              "sha": "f2d470384c8a4f27ec08ede81eb2c606ecd68f35",
+              "size": 11093,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Addenda/Addenda.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Alergias/Alergias.cs",
+              "sha": "1e631e37c31dc92817ae692f4a08b85cff528f29",
+              "size": 8840,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Alergias/Alergias.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Diagnosticos/Diagnosticos.cs",
+              "sha": "88519b26293e04c9051b4b7f9d2a502144564dae",
+              "size": 9593,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Diagnosticos/Diagnosticos.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/BorradoresYFirma.cs",
+              "sha": "038555eba470ea8e0fc1c150ab2a942a3d482916",
+              "size": 6059,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Documentos/BorradoresYFirma.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/ConsultarDocumentos.cs",
+              "sha": "a61651d63c8c69bd0ffc92c985ab008c653de3d8",
+              "size": 6198,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Documentos/ConsultarDocumentos.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/DtosDocumentos.cs",
+              "sha": "8fd4853798d3448d99f8921d8efbaa115bc383a3",
+              "size": 4742,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Documentos/DtosDocumentos.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/EfectosDocumento.cs",
+              "sha": "bc1f934a0c6f6170b9627fa9b758c4cdf7fdfc8d",
+              "size": 5799,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Documentos/EfectosDocumento.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/RegistrarDocumentoAdjunto.cs",
+              "sha": "5fd2fd33454e00899c1bd679471cde7c1895c2d6",
+              "size": 11941,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Documentos/RegistrarDocumentoAdjunto.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Documentos/RegistrarDocumentoClinico.cs",
+              "sha": "b113a989f242de876a31c4bdec865189fed66bbb",
+              "size": 7806,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Documentos/RegistrarDocumentoClinico.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Emergencias/AccesosEmergencia.cs",
+              "sha": "9c783f520886ecd97d061a1c47bf3319e101a484",
+              "size": 7095,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Emergencias/AccesosEmergencia.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Fallecimientos/RegistrarFallecimiento.cs",
+              "sha": "7cac87a8a0f2410db0f4b5f4d7dfc21e7c2e9c14",
+              "size": 7686,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Fallecimientos/RegistrarFallecimiento.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Gestion/ClasificacionYDepuracion.cs",
+              "sha": "942b1ce61ee44d75ccca287f503de064c7b17b69",
+              "size": 9128,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Gestion/ClasificacionYDepuracion.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Gestion/Reportes.cs",
+              "sha": "1ff5e31d7197c207c270ebd447387c476626fa81",
+              "size": 3520,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Gestion/Reportes.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Gestion/Respaldos.cs",
+              "sha": "4ff6bce06f55d9f3204571f3197283901c5cb0b4",
+              "size": 6007,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Gestion/Respaldos.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Gestion/SolicitudesInstancia.cs",
+              "sha": "00815701ea95fc810e4040b378e6676a7718345f",
+              "size": 13734,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Gestion/SolicitudesInstancia.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/AbrirExpediente.cs",
+              "sha": "7ee3da48fd99387dff8f6515ec22b636462d17df",
+              "size": 11315,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Pacientes/AbrirExpediente.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/ActualizarPaciente.cs",
+              "sha": "8a3253a05bee16bbfc45aac56f2ffe88a74ddeda",
+              "size": 6813,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Pacientes/ActualizarPaciente.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/BuscarPacientes.cs",
+              "sha": "1ce15d018ef93058f74c4643c8dbf400365384fd",
+              "size": 3080,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Pacientes/BuscarPacientes.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/CompletarIdentidad.cs",
+              "sha": "03bd79c08954e0fee3180c62fda918bf342a05c3",
+              "size": 5527,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Pacientes/CompletarIdentidad.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/DtosPacientes.cs",
+              "sha": "c99b815afe2bf7964fc8a526c259e178582795e8",
+              "size": 6081,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Pacientes/DtosPacientes.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerFichaPaciente.cs",
+              "sha": "c739a787fd5404e3398540ad4362918649c55a92",
+              "size": 2133,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerFichaPaciente.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerHistorialAtenciones.cs",
+              "sha": "ec5e68c456aa23c0903cd646f36c32869e5a4d4b",
+              "size": 4419,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerHistorialAtenciones.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerResumenClinico.cs",
+              "sha": "df8230f41b39ec6b4ab8f2c0285ba31ec462bcec",
+              "size": 4389,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerResumenClinico.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Application/TAIH_ExpedienteClinico.Application.csproj",
+              "sha": "d60868a3234ef92fdfbea65c707d0b1222ef84b5",
+              "size": 887,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/TAIH_ExpedienteClinico.Application.csproj"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosDocumento.cs",
+              "sha": "9585583202356152ddf5a49d28e8fcf8024b06bb",
+              "size": 3329,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosDocumento.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosPaciente.cs",
+              "sha": "93fcff913d82b359f86f421f46487e250ef06883",
+              "size": 2607,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosPaciente.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosProcesos.cs",
+              "sha": "eb0a95b10b8ecf8048dd48ff83fc5743cd4d742b",
+              "size": 4536,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosProcesos.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Domain/Entidades/Documento.cs",
+              "sha": "463633bfab987fa8b017093d01e1d52480b7e18b",
+              "size": 3623,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Domain/Entidades/Documento.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Domain/Entidades/Paciente.cs",
+              "sha": "b1ea50361e8546fdf43e847c41daa72ad619b776",
+              "size": 6756,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Domain/Entidades/Paciente.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Domain/Entidades/Procesos.cs",
+              "sha": "beb30618b5d102ee4447b72fbaa633d23dad1e19",
+              "size": 4411,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Domain/Entidades/Procesos.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Domain/Entidades/RegistrosClinicos.cs",
+              "sha": "5e7b2a8351040bee21a833078d047ef4ff6f4273",
+              "size": 3290,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Domain/Entidades/RegistrosClinicos.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Domain/Reglas/Folios.cs",
+              "sha": "444c395fc58e78ff584b7c81953ac1dc7f606c7b",
+              "size": 1279,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Domain/Reglas/Folios.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Domain/Reglas/ReglasDocumentos.cs",
+              "sha": "04c064fba497584228a4fa1e54012de3a44cbf70",
+              "size": 1921,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Domain/Reglas/ReglasDocumentos.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Domain/Reglas/TextoNormalizado.cs",
+              "sha": "4e815ca0ce955df720f2ceca1546bad2da977f00",
+              "size": 1550,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Domain/Reglas/TextoNormalizado.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Domain/TAIH_ExpedienteClinico.Domain.csproj",
+              "sha": "ca3fe9a23d42d5109d2d73d5438bb14bbfdf6140",
+              "size": 305,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Domain/TAIH_ExpedienteClinico.Domain.csproj"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/DependencyInjection.cs",
+              "sha": "6bce133b97c373e1f46e0ede1cbcaee0796667fc",
+              "size": 8013,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/DependencyInjection.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Integraciones/DerechohabienciaClients.cs",
+              "sha": "677a63d4725c39d97890d40e158ed3a0654cd753",
+              "size": 6502,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Integraciones/DerechohabienciaClients.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Integraciones/IntegracionesOpciones.cs",
+              "sha": "acc65a8ff29f18494721b7f2d0433c6946dbabe4",
+              "size": 2606,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Integraciones/IntegracionesOpciones.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Integraciones/PersonalClients.cs",
+              "sha": "6547a020c270b875d3ae8d4b0dd57aa0111a3e25",
+              "size": 2419,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Integraciones/PersonalClients.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Integraciones/TokensServicio.cs",
+              "sha": "faaccfa6134d0b89dd7727fb97baa9ebf59830f7",
+              "size": 3072,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Integraciones/TokensServicio.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/InicializadorMongo.cs",
+              "sha": "015306c73cdb58c05b7972691e0fbabbfcd1e0be",
+              "size": 11599,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/InicializadorMongo.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/MongoContexto.cs",
+              "sha": "adb71c4ab015bf898cc968996c33170ac26f10d7",
+              "size": 2860,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/MongoContexto.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/NombresColecciones.cs",
+              "sha": "9f824e925f014a03f17406c154f49fb4037fb98a",
+              "size": 1004,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/NombresColecciones.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/RepositorioBase.cs",
+              "sha": "b51ab70bbf68736cec2549bc8cb620f73f564cbb",
+              "size": 2646,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/RepositorioBase.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/DocumentosRepositorio.cs",
+              "sha": "75cf8c5ffd0f474c6cede6fbb763c0c20f8e315f",
+              "size": 3474,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/DocumentosRepositorio.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/PacientesRepositorio.cs",
+              "sha": "65fe78c41505022702196c5d68d90bd88768462a",
+              "size": 5170,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/PacientesRepositorio.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/ProcesosRepositorios.cs",
+              "sha": "0d1498a9401746bf0bb5264b12faa7f09d0c5778",
+              "size": 7170,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/ProcesosRepositorios.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/RegistrosClinicosRepositorios.cs",
+              "sha": "d6ea5bf10a5f2e99479d052ff908c8fd95c4a221",
+              "size": 7352,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/RegistrosClinicosRepositorios.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/ReportesLectura.cs",
+              "sha": "96612b323c55029b99bd5ac66d2f7ffd2535b6fc",
+              "size": 4533,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/ReportesLectura.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Semillas/cie10.json",
+              "sha": "43c2281622ea6d282b5b26058e84a7a6e6491b49",
+              "size": 1971,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/Semillas/cie10.json"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/ServiciosMongo.cs",
+              "sha": "3ab0c7358e384aa942d26f62a6a59ce2ba812c27",
+              "size": 2445,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/ServiciosMongo.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Persistencia/UnidadDeTrabajoMongo.cs",
+              "sha": "426fb81a28668871cbd8ba42cccd32e09b6983ce",
+              "size": 1554,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Persistencia/UnidadDeTrabajoMongo.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Servicios/GeneradorPdfQuestPdf.cs",
+              "sha": "c96e8242f0489d4c1c995d763867553953cafc0e",
+              "size": 4030,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Servicios/GeneradorPdfQuestPdf.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Servicios/RelojDurango.cs",
+              "sha": "3c8b7847fb5cb1cd89cb1714aaa0216c087b0b31",
+              "size": 1025,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Servicios/RelojDurango.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Servicios/ServicioRespaldosMongo.cs",
+              "sha": "2b8325520dd22a4ffb302bfcace61117ba2fc8f0",
+              "size": 7139,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Servicios/ServicioRespaldosMongo.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/Servicios/TareasSegundoPlano.cs",
+              "sha": "e180c81e98847752f21ff9dc1172d38d4e3e006a",
+              "size": 4361,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/Servicios/TareasSegundoPlano.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj",
+              "sha": "32c37c9d290d1879bd0f168fc26794d8a1de044e",
+              "size": 1174,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/AlmacenSesiones.cs",
+              "sha": "c3730c609cab775485c34105356fe3adedbaf8e7",
+              "size": 1056,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/AlmacenSesiones.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/ConfiguracionNavegador.cs",
+              "sha": "f00d4965c67f4638ea3bfc9431855aeb3b871c82",
+              "size": 646,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/ConfiguracionNavegador.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/Dockerfile",
+              "sha": "c86502d2f2264d813d07322cf90a67ed4c1008cc",
+              "size": 845,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/Dockerfile"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/Program.cs",
+              "sha": "3d03e69a8944838e5f0a071cd13456cfbe5ddf27",
+              "size": 1471,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/Program.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/Properties/launchSettings.json",
+              "sha": "96570c0c5605cf55c8005a17a8c6ffb99a3363fc",
+              "size": 382,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/Properties/launchSettings.json"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/SesionSeguridad.cs",
+              "sha": "17ae8b3ff5398d9ab0b66dd84a0f97639233846b",
+              "size": 8666,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/SesionSeguridad.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/SsoOpciones.cs",
+              "sha": "b8a1b6bd7541956968733d735fa56deb8b422630",
+              "size": 900,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/SsoOpciones.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/TAIH_ExpedienteClinico.Web.csproj",
+              "sha": "9b6da462c7efb90d631182bda5cac40ad70619d8",
+              "size": 578,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/TAIH_ExpedienteClinico.Web.csproj"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/appsettings.Development.json",
+              "sha": "0c208ae9181e5e5717e47ec1bd59368aebc6066e",
+              "size": 119,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/appsettings.Development.json"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/appsettings.json",
+              "sha": "48f4d4979a12e37034c133d40a093f2f65b23bf7",
+              "size": 455,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/appsettings.json"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/wwwroot/css/expediente.css",
+              "sha": "c8383700e495c9d6ef821f20b8d5b2080900ae5e",
+              "size": 344,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/wwwroot/css/expediente.css"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/wwwroot/index.html",
+              "sha": "b41cd84be859990489eb8fc8e66963fae9c12170",
+              "size": 2086,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/wwwroot/index.html"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/api.js",
+              "sha": "32b659b285da6416bd9b5f38f014477d4bd0d6f6",
+              "size": 6251,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/wwwroot/js/api.js"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/app.js",
+              "sha": "44d6d3cf2007496aab421c63fac1206ea75e9ab3",
+              "size": 4029,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/wwwroot/js/app.js"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/formato-documento.js",
+              "sha": "cd99b59c29ace074908a8adb31a2e467e2854d67",
+              "size": 17092,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/wwwroot/js/formato-documento.js"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/ui.js",
+              "sha": "b3f280b5af7d3bc5881892ded32ee79f62e0c66f",
+              "size": 7664,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/wwwroot/js/ui.js"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-documentos.js",
+              "sha": "cce6bc4738dbf1877b1e65dd4cab61a9ee2c94ed",
+              "size": 17083,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-documentos.js"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-gestion.js",
+              "sha": "a4196716f63bbf61c9025b3e88669f6fd4c3b841",
+              "size": 21235,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-gestion.js"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-pacientes.js",
+              "sha": "08cba4b8a422b19a2e72b9c77f57c06f5bc58aac",
+              "size": 35038,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-pacientes.js"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/wwwroot/lib/bootstrap/bootstrap.bundle.min.js",
+              "sha": "04e9185bd638bb11ef576be7b8439f2a7bdcb05e",
+              "size": 80721,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/wwwroot/lib/bootstrap/bootstrap.bundle.min.js"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico.Web/wwwroot/lib/bootstrap/bootstrap.min.css",
+              "sha": "39934146ffdc3af1e17b83657576b2d21f3cbecd",
+              "size": 232803,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Web/wwwroot/lib/bootstrap/bootstrap.min.css"
             },
             {
               "path": "TAIH_ExpedienteClinico.slnx",
-              "sha": "b7a803a39f50bc4e5df300ff49de12c8a6094571",
-              "size": 97,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/TAIH_ExpedienteClinico.slnx"
+              "sha": "a6a7b21878abecedded56b6c46def929d531c4a7",
+              "size": 1094,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.slnx"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico/Comun/ApiControllerBase.cs",
+              "sha": "47a151b9eb7d0723ce723729d8ce204a7c96af8e",
+              "size": 2287,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/Comun/ApiControllerBase.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico/Comun/AutenticacionSeguridad.cs",
+              "sha": "d1ccd469c57578a3777cc4dc61f214b9d5ea940c",
+              "size": 8493,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/Comun/AutenticacionSeguridad.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico/Comun/ConfiguracionApi.cs",
+              "sha": "628b18218d234e19210f06df095b84aaedf038cb",
+              "size": 3476,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/Comun/ConfiguracionApi.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico/Comun/FormatoContrato.cs",
+              "sha": "aa115bb353a4fed6e02e035d04a7d860acce658d",
+              "size": 2165,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/Comun/FormatoContrato.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico/Comun/UsuarioActualHttp.cs",
+              "sha": "acc086c1dad92b8500f0782c10f5050dfe3bef35",
+              "size": 1063,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/Comun/UsuarioActualHttp.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico/Controllers/DocumentosController.cs",
+              "sha": "3af0e4b429858e6c1e0eb959d059e44025fbdcdc",
+              "size": 4851,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/Controllers/DocumentosController.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico/Controllers/GestionController.cs",
+              "sha": "1a0a5789539083542c4bfc40ee8e8114d5b2bea9",
+              "size": 5355,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/Controllers/GestionController.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico/Controllers/PacientesController.cs",
+              "sha": "00095d0a18a91a958161d38ceb3f9068c7491738",
+              "size": 5843,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/Controllers/PacientesController.cs"
+            },
+            {
+              "path": "TAIH_ExpedienteClinico/Dockerfile",
+              "sha": "d7ebada6ca1f1c19abe9d4a10a857ff1f9112f79",
+              "size": 1035,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/Dockerfile"
             },
             {
               "path": "TAIH_ExpedienteClinico/Program.cs",
-              "sha": "ee9d65d633f6e9b1eedca4d299dd2ee26cd3884c",
-              "size": 1026,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/TAIH_ExpedienteClinico/Program.cs"
+              "sha": "0fddb2a8b7876f2345f08a79998081b93ce4aa3c",
+              "size": 1558,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/Program.cs"
             },
             {
               "path": "TAIH_ExpedienteClinico/Properties/launchSettings.json",
-              "sha": "e14ec1adb6afb377799144cad58e6dae5f904683",
-              "size": 621,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/TAIH_ExpedienteClinico/Properties/launchSettings.json"
+              "sha": "703714d1c3c468c7c108dbab3c591b5f558826f6",
+              "size": 342,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/Properties/launchSettings.json"
             },
             {
               "path": "TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.csproj",
-              "sha": "1ec420b482c55c62849e01afaef9662aa092c639",
-              "size": 323,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.csproj"
-            },
-            {
-              "path": "TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.http",
-              "sha": "485099bdc0ff25541f7a85463a776601e03ef47a",
-              "size": 149,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.http"
+              "sha": "8bb1c85475813ba40158e36170243e927853c3d1",
+              "size": 1215,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.csproj"
             },
             {
               "path": "TAIH_ExpedienteClinico/appsettings.Development.json",
-              "sha": "0c208ae9181e5e5717e47ec1bd59368aebc6066e",
-              "size": 119,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/TAIH_ExpedienteClinico/appsettings.Development.json"
+              "sha": "8af091150fe27b791e57a2a3022d46c58556ba85",
+              "size": 212,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/appsettings.Development.json"
             },
             {
               "path": "TAIH_ExpedienteClinico/appsettings.json",
-              "sha": "49f84c45cfa810a2de5b6fe24ef6d95be179af7f",
-              "size": 221,
-              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/dafc102dd246cdcb533fcde2e45b2ddd49313f5a/TAIH_ExpedienteClinico/appsettings.json"
+              "sha": "5a97e4584af4e77dcb75211099f65cd3b071a73b",
+              "size": 1706,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico/appsettings.json"
+            },
+            {
+              "path": "coverage.runsettings",
+              "sha": "3e45a74a4b51513a45071ae7155ff0cfb2cef705",
+              "size": 800,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/coverage.runsettings"
+            },
+            {
+              "path": "dependencias/consulta-externa/docker-compose.yml",
+              "sha": "149c83b74614c8f0aceba7a0a3fa873a24be6c3c",
+              "size": 5098,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/consulta-externa/docker-compose.yml"
+            },
+            {
+              "path": "dependencias/farmacia/docker-compose.yml",
+              "sha": "973ed001147a7606da4c5d8bde6db2927b6246b5",
+              "size": 3460,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/farmacia/docker-compose.yml"
+            },
+            {
+              "path": "dependencias/imagenologia/docker-compose.yml",
+              "sha": "ba229f6901dbd6b4f6d2a95598c97347615f6e77",
+              "size": 4453,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/imagenologia/docker-compose.yml"
+            },
+            {
+              "path": "dependencias/imagenologia/enviar-solicitud.ps1",
+              "sha": "16a6421ed6674951b5ed183e8e4f7688e35ceef9",
+              "size": 2821,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/imagenologia/enviar-solicitud.ps1"
+            },
+            {
+              "path": "dependencias/imagenologia/expediente-tls.conf",
+              "sha": "b8affe31f5defb5a27e5524134ddb0acb9d631b9",
+              "size": 524,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/imagenologia/expediente-tls.conf"
+            },
+            {
+              "path": "dependencias/piso/docker-compose.yml",
+              "sha": "4775c1b280ae6f6dcfeef7f44848e8d249a8d556",
+              "size": 3213,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/piso/docker-compose.yml"
+            },
+            {
+              "path": "dependencias/quirofano/docker-compose.yml",
+              "sha": "4b94ee14710539a8ba44045d81a873c9aaa11de1",
+              "size": 5812,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/quirofano/docker-compose.yml"
+            },
+            {
+              "path": "dependencias/quirofano/enviar-solicitud.ps1",
+              "sha": "4502e912944b1af8d2cf5cc0d4b6bec5105bddb1",
+              "size": 2123,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/quirofano/enviar-solicitud.ps1"
+            },
+            {
+              "path": "dependencias/trabajo-social/alta-derechohabiente.ps1",
+              "sha": "c6d633472d6b6bd694b2e119e5483c2b79e345cb",
+              "size": 3582,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/trabajo-social/alta-derechohabiente.ps1"
+            },
+            {
+              "path": "dependencias/trabajo-social/docker-compose.yml",
+              "sha": "0ee50523a42d51f7f02fd5380ecc3ecb1483f9c3",
+              "size": 3221,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/trabajo-social/docker-compose.yml"
+            },
+            {
+              "path": "dependencias/trabajo-social/enviar-nota.ps1",
+              "sha": "137663fdd5c415f28d0bf076389bf1d11fd3cc47",
+              "size": 2430,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/trabajo-social/enviar-nota.ps1"
+            },
+            {
+              "path": "dependencias/urgencias/docker-compose.yml",
+              "sha": "3f2dbda20e4cb8f084a0e9c37f4af8daa8cf9a25",
+              "size": 2382,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/dependencias/urgencias/docker-compose.yml"
+            },
+            {
+              "path": "docker-compose.completo.yml",
+              "sha": "89bba8fc21f315c130b46de9bf89ad0d2502cd03",
+              "size": 3248,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/docker-compose.completo.yml"
+            },
+            {
+              "path": "docker-compose.yml",
+              "sha": "20545a269f561d3e4d4c3406bea0c5cb8b2a2eb4",
+              "size": 1292,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/docker-compose.yml"
+            },
+            {
+              "path": "docker/mongo/iniciar-replica.sh",
+              "sha": "cb24b770e6e0dafa8f269b2c3b24b47ee632cbfb",
+              "size": 2495,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/docker/mongo/iniciar-replica.sh"
+            },
+            {
+              "path": "docs/GUIA-INTEGRACION-EXPEDIENTE.md",
+              "sha": "9557e49696fbc3602c3ba5db19e51ae35bbae84c",
+              "size": 10904,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/docs/GUIA-INTEGRACION-EXPEDIENTE.md"
+            },
+            {
+              "path": "docs/PRESENTACION.md",
+              "sha": "a79b4e1ac84a36e725f49b1472b441b2bdb675aa",
+              "size": 24662,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/docs/PRESENTACION.md"
+            },
+            {
+              "path": "scripts/cobertura.ps1",
+              "sha": "27680e04ef11ae805bc0f4afceac2e2bf1fde34f",
+              "size": 1069,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/scripts/cobertura.ps1"
+            },
+            {
+              "path": "scripts/datos-demo.ps1",
+              "sha": "38bd1f5e7d87c50bf622f5bc2f29c7fe1b0c9a67",
+              "size": 2897,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/scripts/datos-demo.ps1"
+            },
+            {
+              "path": "scripts/demo.ps1",
+              "sha": "cb8c8eaac9d8361bc2a4f3633acdd1ce61b36b67",
+              "size": 9242,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/scripts/demo.ps1"
+            },
+            {
+              "path": "scripts/ejemplo-modulos.ps1",
+              "sha": "6685f31e5fe8b6ff78ec43d393d065597b9992e5",
+              "size": 12156,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/scripts/ejemplo-modulos.ps1"
+            },
+            {
+              "path": "scripts/iniciar.ps1",
+              "sha": "42ae9b9b5f277db237e3ec7d4c69d66887b7de6a",
+              "size": 8120,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/scripts/iniciar.ps1"
+            },
+            {
+              "path": "scripts/modulo-local.ps1",
+              "sha": "1358eb8cedc54a1e30c214f6697ad282512bae27",
+              "size": 17901,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/scripts/modulo-local.ps1"
+            },
+            {
+              "path": "scripts/seguridad-local.ps1",
+              "sha": "f008b42efd333e63d9498f6818b8c5eed2eda951",
+              "size": 12277,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/scripts/seguridad-local.ps1"
+            },
+            {
+              "path": "scripts/tunel.ps1",
+              "sha": "1b76ede1883aafb51a89e1010df5079c448ad8b4",
+              "size": 3901,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/scripts/tunel.ps1"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/CambiosDiciembreTests.cs",
+              "sha": "822ae55fe1b9a1dcff31798f32a08830aa05f9c2",
+              "size": 13882,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/CambiosDiciembreTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/CasosDocumentosTests.cs",
+              "sha": "a7912bfb80ffa41bc404ffd40346fccd3c74e978",
+              "size": 11830,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/CasosDocumentosTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/CasosGestionTests.cs",
+              "sha": "350452240fe36d3cc23561ba2247f223256c98eb",
+              "size": 8339,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/CasosGestionTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/CasosPacienteTests.cs",
+              "sha": "3989004b5349cff86e9ef42617343d03fded3b7b",
+              "size": 9922,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/CasosPacienteTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/ExpedientesAntiguosTests.cs",
+              "sha": "b06a8b12c6ac4be860caa07c2f7ff35dc830d2bf",
+              "size": 4639,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/ExpedientesAntiguosTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/FallecimientoTests.cs",
+              "sha": "d8897bfe609444b0f794d0c2a320195e9221b2b3",
+              "size": 8312,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/FallecimientoTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/FlujoContratoTests.cs",
+              "sha": "bdb160444f7c82a8f0bfab918e4b819190808c46",
+              "size": 8073,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/FlujoContratoTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/ApiFixture.cs",
+              "sha": "71df32c49344fa1677ab118107127f331b494682",
+              "size": 5077,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/ApiFixture.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/Datos.cs",
+              "sha": "6429ce29715d51f78de5c7db0ae78b2d0c6eed07",
+              "size": 3693,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/Datos.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/GeneradorTokensPrueba.cs",
+              "sha": "7c19159c6540d25460174f2a10169b4fbe737516",
+              "size": 2478,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/GeneradorTokensPrueba.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/SeguridadTokensTests.cs",
+              "sha": "7415f5db0aa299964b72b483a39c9690de89e5e6",
+              "size": 11424,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/SeguridadTokensTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.IntegrationTests/TAIH_ExpedienteClinico.IntegrationTests.csproj",
+              "sha": "65eeb9b1d659b891da73349558e5d107c13ef868",
+              "size": 1240,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.IntegrationTests/TAIH_ExpedienteClinico.IntegrationTests.csproj"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.TokensPrueba/Program.cs",
+              "sha": "79aa70eaab5881f02277defe34ba67fbe3d65df4",
+              "size": 3010,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.TokensPrueba/Program.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.TokensPrueba/TAIH_ExpedienteClinico.TokensPrueba.csproj",
+              "sha": "c080ee5043a61ce09cc02ef13e453e764380fdff",
+              "size": 670,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.TokensPrueba/TAIH_ExpedienteClinico.TokensPrueba.csproj"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ComportamientosTests.cs",
+              "sha": "b47fb2b9b53777f50553954ab948b2158fa8c57e",
+              "size": 6690,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ComportamientosTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/MapeosYEfectosTests.cs",
+              "sha": "8791f23194281e7fe0a98bf86ef11720caf76756",
+              "size": 10939,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/MapeosYEfectosTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ReglasYMapeosAdicionalesTests.cs",
+              "sha": "51ad35f4ebc108405bee786b21531ca869b0048d",
+              "size": 3319,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ReglasYMapeosAdicionalesTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/SeguridadTests.cs",
+              "sha": "d9faa0538f823a84e74aaf62307d13e0ee50f6cd",
+              "size": 7886,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/SeguridadTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ValidadoresTests.cs",
+              "sha": "e2f28f34b638abd3235313ea8a0215f2472875da",
+              "size": 5735,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ValidadoresTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Dominio/DominioTests.cs",
+              "sha": "b80cc181c02a3501a1300862ec8cbe3f0afd0a18",
+              "size": 7286,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.UnitTests/Dominio/DominioTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Infraestructura/InicializacionMongoTests.cs",
+              "sha": "453d6b501db181e1cca95de2aae99d2dfa119b30",
+              "size": 2486,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.UnitTests/Infraestructura/InicializacionMongoTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.UnitTests/Infraestructura/IntegracionesTests.cs",
+              "sha": "7fd239dc81ffb7d7fdeb066f3b3138c1429f4444",
+              "size": 13195,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.UnitTests/Infraestructura/IntegracionesTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.UnitTests/TAIH_ExpedienteClinico.UnitTests.csproj",
+              "sha": "d3fdad7ee9ca2d4093b1f4984b77fc00cbd9e7a2",
+              "size": 1057,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.UnitTests/TAIH_ExpedienteClinico.UnitTests.csproj"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.WebTests/SesionSeguridadTests.cs",
+              "sha": "6660021694a99ce59f31c8ffa740fe8be02385c3",
+              "size": 10802,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.WebTests/SesionSeguridadTests.cs"
+            },
+            {
+              "path": "tests/TAIH_ExpedienteClinico.WebTests/TAIH_ExpedienteClinico.WebTests.csproj",
+              "sha": "03045ae7c06abe932a6436120f795beb4146c477",
+              "size": 830,
+              "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/tests/TAIH_ExpedienteClinico.WebTests/TAIH_ExpedienteClinico.WebTests.csproj"
             }
           ],
-          "changes": null,
-          "lastChangeDetectedAt": "2026-12-11T08:26:48.638Z",
+          "changes": {
+            "added": [
+              ".dockerignore",
+              ".env.example",
+              ".gitattributes",
+              ".gitmodules",
+              "CLAUDE.md",
+              "TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Integraciones.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Repositorios.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Abstracciones/Servicios.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Comportamientos/AutorizacionBehavior.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Comportamientos/RegistroBehavior.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Comportamientos/ValidacionBehavior.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/ConversorJson.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Opciones.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Resultados/Errores.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Resultados/Result.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Seguridad/IUsuarioActual.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Seguridad/MapaPermisos.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Seguridad/Permisos.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Validacion/ReglasValidacion.cs",
+              "TAIH_ExpedienteClinico.Application/Comun/Validacion/ValidadorContenido.cs",
+              "TAIH_ExpedienteClinico.Application/DependencyInjection.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Addenda/Addenda.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Alergias/Alergias.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Diagnosticos/Diagnosticos.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Documentos/BorradoresYFirma.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Documentos/ConsultarDocumentos.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Documentos/DtosDocumentos.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Documentos/EfectosDocumento.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Documentos/RegistrarDocumentoAdjunto.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Documentos/RegistrarDocumentoClinico.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Emergencias/AccesosEmergencia.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Fallecimientos/RegistrarFallecimiento.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Gestion/ClasificacionYDepuracion.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Gestion/Reportes.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Gestion/Respaldos.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Gestion/SolicitudesInstancia.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Pacientes/AbrirExpediente.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Pacientes/ActualizarPaciente.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Pacientes/BuscarPacientes.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Pacientes/CompletarIdentidad.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Pacientes/DtosPacientes.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerFichaPaciente.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerHistorialAtenciones.cs",
+              "TAIH_ExpedienteClinico.Application/Features/Pacientes/ObtenerResumenClinico.cs",
+              "TAIH_ExpedienteClinico.Application/TAIH_ExpedienteClinico.Application.csproj",
+              "TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosDocumento.cs",
+              "TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosPaciente.cs",
+              "TAIH_ExpedienteClinico.Domain/Catalogos/CatalogosProcesos.cs",
+              "TAIH_ExpedienteClinico.Domain/Entidades/Documento.cs",
+              "TAIH_ExpedienteClinico.Domain/Entidades/Paciente.cs",
+              "TAIH_ExpedienteClinico.Domain/Entidades/Procesos.cs",
+              "TAIH_ExpedienteClinico.Domain/Entidades/RegistrosClinicos.cs",
+              "TAIH_ExpedienteClinico.Domain/Reglas/Folios.cs",
+              "TAIH_ExpedienteClinico.Domain/Reglas/ReglasDocumentos.cs",
+              "TAIH_ExpedienteClinico.Domain/Reglas/TextoNormalizado.cs",
+              "TAIH_ExpedienteClinico.Domain/TAIH_ExpedienteClinico.Domain.csproj",
+              "TAIH_ExpedienteClinico.Infrastructure/DependencyInjection.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Integraciones/DerechohabienciaClients.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Integraciones/IntegracionesOpciones.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Integraciones/PersonalClients.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Integraciones/TokensServicio.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/InicializadorMongo.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/MongoContexto.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/NombresColecciones.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/RepositorioBase.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/DocumentosRepositorio.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/PacientesRepositorio.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/ProcesosRepositorios.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/RegistrosClinicosRepositorios.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Repositorios/ReportesLectura.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/Semillas/cie10.json",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/ServiciosMongo.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Persistencia/UnidadDeTrabajoMongo.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Servicios/GeneradorPdfQuestPdf.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Servicios/RelojDurango.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Servicios/ServicioRespaldosMongo.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/Servicios/TareasSegundoPlano.cs",
+              "TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj",
+              "TAIH_ExpedienteClinico.Web/AlmacenSesiones.cs",
+              "TAIH_ExpedienteClinico.Web/ConfiguracionNavegador.cs",
+              "TAIH_ExpedienteClinico.Web/Dockerfile",
+              "TAIH_ExpedienteClinico.Web/Program.cs",
+              "TAIH_ExpedienteClinico.Web/Properties/launchSettings.json",
+              "TAIH_ExpedienteClinico.Web/SesionSeguridad.cs",
+              "TAIH_ExpedienteClinico.Web/SsoOpciones.cs",
+              "TAIH_ExpedienteClinico.Web/TAIH_ExpedienteClinico.Web.csproj",
+              "TAIH_ExpedienteClinico.Web/appsettings.Development.json",
+              "TAIH_ExpedienteClinico.Web/appsettings.json",
+              "TAIH_ExpedienteClinico.Web/wwwroot/css/expediente.css",
+              "TAIH_ExpedienteClinico.Web/wwwroot/index.html",
+              "TAIH_ExpedienteClinico.Web/wwwroot/js/api.js",
+              "TAIH_ExpedienteClinico.Web/wwwroot/js/app.js",
+              "TAIH_ExpedienteClinico.Web/wwwroot/js/formato-documento.js",
+              "TAIH_ExpedienteClinico.Web/wwwroot/js/ui.js",
+              "TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-documentos.js",
+              "TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-gestion.js",
+              "TAIH_ExpedienteClinico.Web/wwwroot/js/vistas-pacientes.js",
+              "TAIH_ExpedienteClinico.Web/wwwroot/lib/bootstrap/bootstrap.bundle.min.js",
+              "TAIH_ExpedienteClinico.Web/wwwroot/lib/bootstrap/bootstrap.min.css",
+              "TAIH_ExpedienteClinico/Comun/ApiControllerBase.cs",
+              "TAIH_ExpedienteClinico/Comun/AutenticacionSeguridad.cs",
+              "TAIH_ExpedienteClinico/Comun/ConfiguracionApi.cs",
+              "TAIH_ExpedienteClinico/Comun/FormatoContrato.cs",
+              "TAIH_ExpedienteClinico/Comun/UsuarioActualHttp.cs",
+              "TAIH_ExpedienteClinico/Controllers/DocumentosController.cs",
+              "TAIH_ExpedienteClinico/Controllers/GestionController.cs",
+              "TAIH_ExpedienteClinico/Controllers/PacientesController.cs",
+              "TAIH_ExpedienteClinico/Dockerfile",
+              "coverage.runsettings",
+              "dependencias/consulta-externa/docker-compose.yml",
+              "dependencias/farmacia/docker-compose.yml",
+              "dependencias/imagenologia/docker-compose.yml",
+              "dependencias/imagenologia/enviar-solicitud.ps1",
+              "dependencias/imagenologia/expediente-tls.conf",
+              "dependencias/piso/docker-compose.yml",
+              "dependencias/quirofano/docker-compose.yml",
+              "dependencias/quirofano/enviar-solicitud.ps1",
+              "dependencias/trabajo-social/alta-derechohabiente.ps1",
+              "dependencias/trabajo-social/docker-compose.yml",
+              "dependencias/trabajo-social/enviar-nota.ps1",
+              "dependencias/urgencias/docker-compose.yml",
+              "docker-compose.completo.yml",
+              "docker-compose.yml",
+              "docker/mongo/iniciar-replica.sh",
+              "docs/GUIA-INTEGRACION-EXPEDIENTE.md",
+              "docs/PRESENTACION.md",
+              "scripts/cobertura.ps1",
+              "scripts/datos-demo.ps1",
+              "scripts/demo.ps1",
+              "scripts/ejemplo-modulos.ps1",
+              "scripts/iniciar.ps1",
+              "scripts/modulo-local.ps1",
+              "scripts/seguridad-local.ps1",
+              "scripts/tunel.ps1",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/CambiosDiciembreTests.cs",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/CasosDocumentosTests.cs",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/CasosGestionTests.cs",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/CasosPacienteTests.cs",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/ExpedientesAntiguosTests.cs",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/FallecimientoTests.cs",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/FlujoContratoTests.cs",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/ApiFixture.cs",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/Datos.cs",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/Infraestructura/GeneradorTokensPrueba.cs",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/SeguridadTokensTests.cs",
+              "tests/TAIH_ExpedienteClinico.IntegrationTests/TAIH_ExpedienteClinico.IntegrationTests.csproj",
+              "tests/TAIH_ExpedienteClinico.TokensPrueba/Program.cs",
+              "tests/TAIH_ExpedienteClinico.TokensPrueba/TAIH_ExpedienteClinico.TokensPrueba.csproj",
+              "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ComportamientosTests.cs",
+              "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/MapeosYEfectosTests.cs",
+              "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ReglasYMapeosAdicionalesTests.cs",
+              "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/SeguridadTests.cs",
+              "tests/TAIH_ExpedienteClinico.UnitTests/Aplicacion/ValidadoresTests.cs",
+              "tests/TAIH_ExpedienteClinico.UnitTests/Dominio/DominioTests.cs",
+              "tests/TAIH_ExpedienteClinico.UnitTests/Infraestructura/InicializacionMongoTests.cs",
+              "tests/TAIH_ExpedienteClinico.UnitTests/Infraestructura/IntegracionesTests.cs",
+              "tests/TAIH_ExpedienteClinico.UnitTests/TAIH_ExpedienteClinico.UnitTests.csproj",
+              "tests/TAIH_ExpedienteClinico.WebTests/SesionSeguridadTests.cs",
+              "tests/TAIH_ExpedienteClinico.WebTests/TAIH_ExpedienteClinico.WebTests.csproj"
+            ],
+            "modified": [
+              ".github/workflows/main.yml",
+              ".gitignore",
+              "README.md",
+              "TAIH_ExpedienteClinico.slnx",
+              "TAIH_ExpedienteClinico/Program.cs",
+              "TAIH_ExpedienteClinico/Properties/launchSettings.json",
+              "TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.csproj",
+              "TAIH_ExpedienteClinico/appsettings.Development.json",
+              "TAIH_ExpedienteClinico/appsettings.json"
+            ],
+            "deleted": [
+              "TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.http"
+            ]
+          },
+          "lastChangeDetectedAt": "2026-12-14T19:00:52.299Z",
           "ci": {
-            "status": "sin_ejecucion_observada",
-            "runs": []
+            "status": "observado",
+            "runs": [
+              {
+                "id": 49352716421,
+                "name": "TAIH_ExpedienteClinico",
+                "branch": "main",
+                "sha": "1a5c8233d6187714df01a49d6bb8b54343d80bb1",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/actions/runs/49352716421",
+                "updatedAt": "2026-12-14T17:53:46Z"
+              }
+            ]
           }
         },
         {
@@ -21394,6 +21476,18 @@
       "issues": [],
       "pulls": [
         {
+          "number": 3,
+          "title": "Features/expediente clinico",
+          "state": "closed",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/pull/3",
+          "updatedAt": "2026-12-14T17:50:33Z",
+          "labels": [],
+          "assignees": [],
+          "mergedAt": "2026-12-14T17:50:26Z",
+          "headSha": "eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d",
+          "base": "main"
+        },
+        {
           "number": 2,
           "title": "Develop",
           "state": "closed",
@@ -21419,6 +21513,26 @@
         }
       ],
       "recentRuns": [
+        {
+          "id": 49352716421,
+          "name": "TAIH_ExpedienteClinico",
+          "branch": "main",
+          "sha": "1a5c8233d6187714df01a49d6bb8b54343d80bb1",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/actions/runs/49352716421",
+          "updatedAt": "2026-12-14T17:53:46Z"
+        },
+        {
+          "id": 49352663498,
+          "name": "TAIH_ExpedienteClinico",
+          "branch": "features/expediente-clinico",
+          "sha": "eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/actions/runs/49352663498",
+          "updatedAt": "2026-12-14T17:53:51Z"
+        },
         {
           "id": 49336138434,
           "name": "TAIH_ExpedienteClinico",
@@ -21514,8 +21628,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T17:46:03.481Z",
-      "lastAttemptAt": "2026-12-14T17:46:03.481Z",
+      "indexedAt": "2026-12-14T19:00:52.299Z",
+      "lastAttemptAt": "2026-12-14T19:00:52.299Z",
       "branches": [
         {
           "name": "develop",
@@ -39575,8 +39689,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T17:46:03.481Z",
-      "lastAttemptAt": "2026-12-14T17:46:03.481Z",
+      "indexedAt": "2026-12-14T19:00:52.299Z",
+      "lastAttemptAt": "2026-12-14T19:00:52.299Z",
       "branches": [
         {
           "name": "develop",
@@ -40792,8 +40906,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T17:46:03.481Z",
-      "lastAttemptAt": "2026-12-14T17:46:03.481Z",
+      "indexedAt": "2026-12-14T19:00:52.299Z",
+      "lastAttemptAt": "2026-12-14T19:00:52.299Z",
       "branches": [
         {
           "name": "develop",
@@ -65254,8 +65368,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T17:46:03.481Z",
-      "lastAttemptAt": "2026-12-14T17:46:03.481Z",
+      "indexedAt": "2026-12-14T19:00:52.299Z",
+      "lastAttemptAt": "2026-12-14T19:00:52.299Z",
       "branches": [
         {
           "name": "develop",
@@ -71175,8 +71289,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T17:46:03.481Z",
-      "lastAttemptAt": "2026-12-14T17:46:03.481Z",
+      "indexedAt": "2026-12-14T19:00:52.299Z",
+      "lastAttemptAt": "2026-12-14T19:00:52.299Z",
       "branches": [
         {
           "name": "develop",
@@ -88855,8 +88969,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T17:46:03.481Z",
-      "lastAttemptAt": "2026-12-14T17:46:03.481Z",
+      "indexedAt": "2026-12-14T19:00:52.299Z",
+      "lastAttemptAt": "2026-12-14T19:00:52.299Z",
       "branches": [
         {
           "name": "develop",
