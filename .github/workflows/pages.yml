@@ -1,5 +1,8 @@
 name: Publicar tablero Spider
 on:
+  push:
+    branches: [main]
+    paths: ['docs/**', 'scripts/validar-seo.mjs', '.github/workflows/pages.yml']
   workflow_dispatch:
   workflow_run:
     workflows: ['Actualizar Spider']
@@ -20,6 +23,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Comprobar SEO publico antes de publicar
+        run: node scripts/validar-seo.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

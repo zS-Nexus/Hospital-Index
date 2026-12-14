@@ -17,6 +17,7 @@ El panel amplía la pantalla de login sin modificar la repo del profesor. La cop
 | Bitácora | Consulta por actor, módulo y acción, con paginación |
 | Incidentes | Registro manual, consulta, cierre y exportación JSON con límite visible de 1000 registros |
 | Hallazgos y pruebas | Registrar hallazgos por vulnerabilidad, resolverlos y registrar resultados manuales con evidencia; no ejecuta ataques ni carga |
+| Riesgos de Seguridad | Los 23 riesgos aportados, controles observados y pendientes; Back attack por aclarar y punto 24 sin definir |
 | Requisitos | 32 entradas, búsqueda y referencia al commit histórico de evidencia |
 | Contratos y guías | Contrato de integración, guía para consumidores y retro de UUID/BD |
 | Plan de integración | Pendientes y conexiones versionadas entre equipos |
