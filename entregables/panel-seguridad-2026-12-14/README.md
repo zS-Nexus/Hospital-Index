@@ -37,3 +37,7 @@ Se necesita PowerShell 7 y Docker. El lanzador `.cmd` usa PowerShell 7 instalado
 Se verificaron manualmente las trece vistas en navegador contra la BD local. La batería local pasó 62 pruebas unitarias y 26 de integración; las tres pruebas de interfaz comprueban separación por rol, respuestas tardías tras logout y renderizado como texto. La última revisión del reporte se valida además en GitHub porque Windows Application Control bloqueó la carga local del ensamblado de pruebas actualizado. Consultar el resultado del workflow, no asumir éxito por este documento.
 
 Falta acordar URLs/clientes reales, permisos clínicos, UUID definitivos e integración con los demás módulos. No se presentan los 32 requisitos como aceptados ni se certifica seguridad productiva completa. Ver las limitaciones detalladas en el documento de alcance.
+
+## Validación completada
+
+[Workflow 49304727020 aprobado](https://github.com/zS-Nexus/Hospital-Index/actions/runs/49304727020): 91 pruebas (3 de interfaz, 62 unitarias y 26 de integración), Docker y catálogo inicial verificados. El contenedor local existente debe reconstruirse con el lanzador para mostrar las pantallas nuevas.

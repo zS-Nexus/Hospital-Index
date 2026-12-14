@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "sourceRepository": "ITD-CoordinacionCC/TAIH_Seguridad",
+  "sourceCommit": "d5b78275b19212cdd0fac759dc00d05ce9090915",
+  "implementationCommit": "c550413",
+  "proposalCommit": "035b5055ea697cc59f297d072af184b8fa420b92",
+  "workflowRunId": 49304727020,
+  "workflowUrl": "https://github.com/zS-Nexus/Hospital-Index/actions/runs/49304727020",
+  "completedAt": "2026-12-14T14:08:30Z",
+  "tests": {
+    "interface": 3,
+    "unit": 62,
+    "integration": 26,
+    "passed": 91,
+    "failed": 0,
+    "skipped": 0
+  },
+  "verified": [
+    "Trece vistas revisadas en navegador",
+    "Separación de acceso SEG_ADMIN",
+    "Respuestas tardías tras logout y texto sin interpretar HTML",
+    "Compilación TypeScript y sincronía del JS publicado",
+    "Catálogo idempotente de 16 permisos administrativos SEG",
+    "API y pruebas PostgreSQL 16",
+    "Stack Docker con primaria y réplica",
+    "Login, cookie SSO, catálogo de 11 módulos y contexto de 32 requisitos",
+    "Incidentes y exportación JSON"
+  ],
+  "localDeployment": "Requiere reconstruir contenedor actual con scripts/iniciar-retro.cmd; la sesión del agente no accede al motor Docker local.",
+  "scope": "Panel administrativo de propuesta; no certifica aceptación de los 32 requisitos, políticas clínicas ni integración con todos los equipos."
+}

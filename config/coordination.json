@@ -165,8 +165,8 @@
       "priority": "P0",
       "title": "Validar centro de control administrativo y desplegar pantallas nuevas",
       "owner": null,
-      "status": "implementado_pendiente_validacion_docker",
-      "reason": "Propuesta local c550413 basada en fuente d5b7827. Trece vistas, 16 permisos administrativos SEG, usuarios/roles, aplicaciones, sesiones, bitácora, incidentes/reporte y documentación. No sustituye aceptación de los 32 requisitos. Ver entregables/panel-seguridad-2026-12-14 y Actions."
+      "status": "validado_pendiente_actualizacion_local",
+      "reason": "Validación 49304727020 aprobada: 3 pruebas de interfaz, 62 unitarias y 26 de integración; Docker, login, cookie SSO, 32 requisitos y catálogo SEG verificados. Panel preparado en copia local; reconstruir el contenedor con scripts/iniciar-retro.cmd. No acredita aceptación clínica ni integración con todos los consumidores."
     }
   ],
   "contracts": [
