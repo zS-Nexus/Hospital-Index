@@ -1,0 +1,4 @@
+# El robots efectivo del host se consulta en https://zs-nexus.github.io/robots.txt
+User-agent: *
+Allow: /Hospital-Index/
+Sitemap: https://zs-nexus.github.io/Hospital-Index/sitemap.xml
