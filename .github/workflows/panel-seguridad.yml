@@ -1,0 +1,75 @@
+name: Validar panel de Seguridad
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'entregables/panel-seguridad-2026-12-14/panel-seguridad.patch'
+      - '.github/workflows/panel-seguridad.yml'
+permissions:
+  contents: read
+concurrency:
+  group: panel-seguridad-validacion
+  cancel-in-progress: false
+jobs:
+  panel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: hospital_seguridad_panel_test
+          POSTGRES_USER: seguridad_test
+          POSTGRES_PASSWORD: panel_ci_test_only
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U seguridad_test -d hospital_seguridad_panel_test"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Aplicar propuesta a fuente de solo lectura
+        run: |
+          git clone --no-checkout https://github.com/ITD-CoordinacionCC/TAIH_Seguridad.git trabajo-panel
+          git -C trabajo-panel checkout --detach d5b78275b19212cdd0fac759dc00d05ce9090915
+          git -C trabajo-panel remote set-url --push origin DISABLED_READ_ONLY
+          git -C trabajo-panel apply --check ../entregables/panel-seguridad-2026-12-14/panel-seguridad.patch
+          git -C trabajo-panel apply ../entregables/panel-seguridad-2026-12-14/panel-seguridad.patch
+      - name: Compilar interfaz y probar controles de sesión y XSS
+        working-directory: trabajo-panel/frontend/login
+        run: |
+          sha256sum ../../src/TAIH.Seguridad.Api/wwwroot/js/login.js ../../src/TAIH.Seguridad.Api/wwwroot/js/panel.js > /tmp/panel-js.sha256
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm test
+          sha256sum --check /tmp/panel-js.sha256
+      - name: Compilar y probar API con PostgreSQL 16
+        working-directory: trabajo-panel
+        env:
+          ConnectionStrings__Seguridad_Test: Host=127.0.0.1;Port=5432;Database=hospital_seguridad_panel_test;Username=seguridad_test;Password=panel_ci_test_only
+        run: dotnet test TAIH.Seguridad.slnx --logger trx --results-directory TestResults/panel-ci
+      - name: Construir y levantar Docker
+        working-directory: trabajo-panel
+        shell: pwsh
+        run: ./scripts/preparar-retro-local.ps1 -Iniciar
+      - name: Configurar catálogo SEG y comprobar panel
+        working-directory: trabajo-panel
+        shell: pwsh
+        run: |
+          ./scripts/configurar-panel-local.ps1
+          ./scripts/probar-demo-retro.ps1
+      - name: Diagnóstico de Docker si falla
+        if: failure()
+        working-directory: trabajo-panel
+        run: |
+          if [ -f .env ]; then docker compose -p silerio-seguridad-retro logs --tail=100; fi
+      - name: Detener solo el entorno de pruebas
+        if: always()
+        working-directory: trabajo-panel
+        run: |
+          if [ -f .env ]; then docker compose -p silerio-seguridad-retro down; fi
