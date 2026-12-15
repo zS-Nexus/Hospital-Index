@@ -1,6 +1,6 @@
 # Revision integral de SILERIO
 
-Revision estatica: 2026-12-15T01:45:21.165Z. 11 repos, 95 ramas inventariadas, 4043 archivos inventariados en las ramas seleccionadas y 74 manifiestos.
+Revision estatica: 2026-12-15T13:59:40.025Z. 11 repos, 95 ramas inventariadas, 4047 archivos inventariados en las ramas seleccionadas y 74 manifiestos.
 
 Lectura estatica de clones fijados por SHA; sin ejecutar codigo de los equipos ni ataques.
 Coincidencias son referencias para revision, no pruebas de seguridad ni de compatibilidad. No se copian valores de configuracion, secretos, logs o datos clinicos.
@@ -15,7 +15,7 @@ Las repos del profesor permanecen de solo lectura. No se ejecutaron aplicaciones
 | ALM | [ITD-CoordinacionCC/TAIH_Almacen e9972e1](https://github.com/ITD-CoordinacionCC/TAIH_Almacen/tree/e9972e1b1318b7bf4e3e8bfb5e14ffcb27a4b977) | develop | 387 | 6 |
 | CE | [ITD-CoordinacionCC/TAIH_ConsultaExterna 1e296e4](https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/tree/1e296e416166dccdc0f1f4b47967300439dd6b88) | main | 668 | 7 |
 | EXP | [ITD-CoordinacionCC/TAIH_ExpedienteClinico 1a5c823](https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/tree/1a5c8233d6187714df01a49d6bb8b54343d80bb1) | main | 178 | 9 |
-| FAR | [ITD-CoordinacionCC/TAIH_Farmacias 8487e68](https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/tree/8487e68b93dca1ea4fccb397662ec39ff8e42954) | develop | 341 | 7 |
+| FAR | [ITD-CoordinacionCC/TAIH_Farmacias 103f209](https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/tree/103f20911a2953d4d9d6dfbe41e51e8f073a1431) | develop | 345 | 7 |
 | IMG | [ITD-CoordinacionCC/TAIH_Imagenologia d8cd2ca](https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/tree/d8cd2caa81e5f9a11db91b04998d92b20235d250) | develop | 129 | 5 |
 | HOS | [ITD-CoordinacionCC/TAIH_PisoHospitalario f187e39](https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/tree/f187e3985f2e5d94a30ccf938fc49936f9f892b5) | develop | 199 | 6 |
 | QX | [ITD-CoordinacionCC/TAIH_Quirofano 8dd55e4](https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/tree/8dd55e4e6850d26363053941744bd7754b2c2ad9) | develop | 740 | 7 |
@@ -42,7 +42,7 @@ Banco de Sangre se encontro como TAHI_BancoSangre. Once repos no implican once e
 - **P1 Verificar permisos efectivos con cuentas reales.** El catalogo vigente ya contiene los cinco roles EXP observados. El mapa de permisos se resuelve en Expediente; falta probar sus recursos con cuentas y clientes reales. EXP_ADMIN no equivale a SEG_ADMIN. [Fuente inmutable](https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/blob/1a5c8233d6187714df01a49d6bb8b54343d80bb1/TAIH_ExpedienteClinico.Application/Comun/Seguridad/MapaPermisos.cs).
 ### FAR - Farmacia
 
-- **P0 Confirmar modo de autenticacion e integraciones.** La documentacion describe integraciones salientes simuladas y SSO desactivado por defecto. El bloque de llave compartida debe contrastarse con el modo RS256 de integracion y la configuracion real. [Fuente inmutable](https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/8487e68b93dca1ea4fccb397662ec39ff8e42954/README.md).
+- **P0 Confirmar modo de autenticacion e integraciones.** La documentacion describe integraciones salientes simuladas y SSO desactivado por defecto. El bloque de llave compartida debe contrastarse con el modo RS256 de integracion y la configuracion real. En 103f209 se incorporan primaria/replica y superficies de API interna e intermodular; no cambia por si solo la validacion de autenticacion ni acredita despliegue real. [Fuente inmutable](https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/103f20911a2953d4d9d6dfbe41e51e8f073a1431/README.md).
 ### IMG - Imagenología
 
 - **P0 Confirmar TLS y almacenamiento de tickets SSO.** La fuente tiene Discovery/JWKS y SSO; advierte que los tickets estan en memoria. Validar certificados, URLs registradas y una instancia antes de escalar. [Fuente inmutable](https://github.com/ITD-CoordinacionCC/TAIH_Imagenologia/blob/d8cd2caa81e5f9a11db91b04998d92b20235d250/README.md).
@@ -65,7 +65,7 @@ Banco de Sangre se encontro como TAHI_BancoSangre. Once repos no implican once e
 
 ## Paquetes
 
-Consulta oficial: 2026-12-15T01:38:04.672Z. Estado de fuentes de avisos NuGet: ok.
+Consulta oficial: 2026-12-15T14:00:01.714Z. Estado de fuentes de avisos NuGet: ok.
 
 Consulta de metadatos oficiales, sin restaurar ni ejecutar proyectos externos. No certifica transitivas ni ausencia de vulnerabilidades. Version nueva no implica compatibilidad; no se actualizan repos del profesor.
 

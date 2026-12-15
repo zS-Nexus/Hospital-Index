@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "version": "2026-12-15.1",
+  "status": "validado_ci_pendiente_actualizacion_local_e_integraciones",
+  "validatedAt": "2026-12-15T13:59:25Z",
+  "implementationCommit": "15ab18cf0db61b6c167c3a46b62a630940d71e3f",
+  "sourceBase": "d5b78275b19212cdd0fac759dc00d05ce9090915",
+  "patchCommit": "62d095e4c99fd448e4ce8517ae3e833d28ace337",
+  "path": "entregables/seguridad-integral-2026-12-15",
+  "workflow": ".github/workflows/seguridad-integral.yml",
+  "run": {
+    "id": 49556793236,
+    "url": "https://github.com/zS-Nexus/Hospital-Index/actions/runs/49556793236",
+    "conclusion": "success"
+  },
+  "artifact": {
+    "id": 16888211368,
+    "url": "https://github.com/zS-Nexus/Hospital-Index/actions/runs/49556793236/artifacts/16888211368",
+    "bytes": 335933,
+    "digest": "sha256:d8cf4f6d2a62c3681b9e251cbbc4522e8fdf2007d96e78ec00820d36a1547fb9",
+    "expiresAt": "2026-12-29T13:59:25Z"
+  },
+  "tests": {
+    "ui": 5,
+    "unit": 69,
+    "integration": 31,
+    "cryptoChecks": 4
+  },
+  "verified": [
+    "JavaScript compilado coincide con TypeScript",
+    "npm audit y NuGet resuelto directo/transitivo sin avisos moderados, altos o criticos detectados por las verificaciones de CI",
+    "API y persistencia PostgreSQL",
+    "HTTPS y proxy confiable",
+    "Docker, login, once UUID y cookie SSO",
+    "Cifrado y restauracion en PostgreSQL aislado sin red",
+    "Archivo de codigo excluye secretos y datos locales"
+  ],
+  "limits": [
+    "Actualizacion del contenedor de la PC pendiente de ejecutar el lanzador",
+    "Integraciones clinicas reales y aceptacion de Silerio pendientes",
+    "Dominio TLS, clientes y permisos reales por confirmar",
+    "Modelo RLS, revocacion entre consumidores y contrato de eventos QX pendientes",
+    "Copia externa y respaldo separado de llaves RSA/SSO pendientes"
+  ]
+}

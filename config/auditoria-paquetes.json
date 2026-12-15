@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T01:38:04.672Z",
+  "checkedAt": "2026-12-15T14:00:01.714Z",
   "sources": [
     "https://api.nuget.org/v3-flatcontainer/",
     "https://api.nuget.org/v3/vulnerabilities/index.json"
@@ -959,7 +959,7 @@
     {
       "module": "FAR",
       "repository": "ITD-CoordinacionCC/TAIH_Farmacias",
-      "sha": "8487e68b93dca1ea4fccb397662ec39ff8e42954",
+      "sha": "103f20911a2953d4d9d6dfbe41e51e8f073a1431",
       "packages": [
         {
           "manifest": "src/Farmacia.Dispensacion.Api/Farmacia.Dispensacion.Api.csproj",

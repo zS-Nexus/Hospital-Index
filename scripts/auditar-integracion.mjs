@@ -20,10 +20,25 @@ for(const repo of project.repositories){
  const workingHead=git(dir,'rev-parse','HEAD');
  const clean=git(dir,'status','--porcelain')==='';
  const files=git(dir,'ls-tree','-r','--name-only',selected.sha).split('\n');
+ const contents=new Map();
+ if(workingHead!==selected.sha||!clean){
+  const paths=files.filter(path=>textFile.test(path)&&!/(^|\/)(node_modules|bin|obj)\/|package-lock\.json|\.min\.|\.log$|(^|\/)\.env($|\.)|\.pem$|\.key$/i.test(path));
+  const batch=execFileSync('git',['-C',dir,'cat-file','--batch'],{input:paths.map(path=>`${selected.sha}:${path}\n`).join(''),maxBuffer:64*1024*1024,windowsHide:true});
+  let offset=0;
+  for(const path of paths){
+   const end=batch.indexOf(10,offset);if(end<0)throw Error('Respuesta git incompleta');
+   const header=batch.subarray(offset,end).toString('utf8'),match=/^[0-9a-f]+ blob (\d+)$/.exec(header);
+   if(!match)throw Error('Objeto no disponible: '+path);
+   const size=Number(match[1]);offset=end+1;
+   if(offset+size>=batch.length)throw Error('Objeto truncado: '+path);
+   if(size<=1000000)contents.set(path,batch.subarray(offset,offset+size).toString('utf8'));
+   offset+=size+1;
+  }
+ }
  const manifests=[],evidence=Object.fromEntries(Object.keys(patterns).map(x=>[x,[]]));
  for(const path of files){
   if(!textFile.test(path)||/(^|\/)(node_modules|bin|obj)\/|package-lock\.json|\.min\.|\.log$|(^|\/)\.env($|\.)|\.pem$|\.key$/i.test(path))continue;
-  let content;try{content=workingHead===selected.sha&&clean?readFileSync(resolve(dir,path),'utf8'):git(dir,'show',selected.sha+':'+path);}catch{continue;}if(content.length>1000000)continue;
+  let content;try{content=workingHead===selected.sha&&clean?readFileSync(resolve(dir,path),'utf8'):contents.get(path);}catch{continue;}if(content===undefined||content.length>1000000)continue;
   if(path.endsWith('.csproj')){
    const packages=[...content.matchAll(/<PackageReference\s+Include="([^"]+)"[^>]*Version="([^"]+)"/g)].map(m=>({name:m[1],version:m[2]}));
    manifests.push({path,type:'nuget',frameworks:[...content.matchAll(/<TargetFrameworks?>([^<]+)</g)].map(m=>m[1]),packages});

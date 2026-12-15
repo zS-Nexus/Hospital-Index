@@ -165,8 +165,8 @@
       "priority": "P0",
       "title": "Validar centro de control administrativo y desplegar pantallas nuevas",
       "owner": null,
-      "status": "validado_local_integraciones_pendientes",
-      "reason": "Revision 2026-12-14.3 comprobada por HTTP: 15 vistas implementadas, 32 requisitos, 23 riesgos, 40 roles y 16 permisos; primaria/replica Healthy. Spider devuelve 10 repos. Ejecucion 49384002760 aprobada con 100 pruebas y Docker. No hay aplicaciones externas registradas; faltan conexiones, TLS, RLS, respaldo/restauracion y aceptacion conjunta."
+      "status": "validado_ci_actualizacion_local_pendiente",
+      "reason": "Entrega 2026-12-15.1 validada en ejecucion 49556793236: 105 tests, Docker, login, once UUID, cifrado y restauracion aislada. La PC conserva la version previa hasta ejecutar el lanzador; integraciones y aceptacion pendientes."
     },
     {
       "id": "SEG-RISK-001",
@@ -239,6 +239,14 @@
       "owner": null,
       "status": "pendiente_acuerdo",
       "reason": "Falta decidir limites por departamento, recurso y propietario antes de imponer politicas que afecten los otros modulos."
+    },
+    {
+      "id": "SEG-RESPALDO-OPERACION",
+      "priority": "P1",
+      "title": "Acordar operacion y destino externo de respaldos",
+      "owner": null,
+      "status": "pendiente_acuerdo",
+      "reason": "Cifrado y restauracion aislada comprobados en CI; falta copia externa, respaldo separado de llaves RSA/SSO, retencion, responsables y RPO/RTO."
     }
   ],
   "contracts": [
