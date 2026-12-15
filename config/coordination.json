@@ -11,10 +11,10 @@
     {
       "id": "SP-002",
       "priority": "P0",
-      "title": "Confirmar responsables y localizar la repo de Banco de Sangre",
+      "title": "Confirmar responsables de los once modulos",
       "owner": null,
       "status": "parcial",
-      "reason": "Diez repos públicas registradas; responsables por confirmar. El contrato enumera once módulos."
+      "reason": "Banco de Sangre localizado en TAHI_BancoSangre. Once repos de modulos registradas; asignacion de diez equipos y responsables pendiente."
     },
     {
       "id": "SP-003",
@@ -207,6 +207,38 @@
       "owner": null,
       "status": "en_revision",
       "reason": "Propiedad de Search Console verificada en la cuenta institucional; cuatro solicitudes de indexacion aceptadas. Sitemap enviado pero Google mostro No se ha podido obtener. XML publico comprobado: HTTP 200, application/xml y cuatro URLs; no se declara indexacion completada."
+    },
+    {
+      "id": "SEG-CE-COMPAT",
+      "priority": "P0",
+      "title": "Acordar compatibilidad de Consulta Externa",
+      "owner": null,
+      "status": "pendiente_acuerdo",
+      "reason": "La rama main usa clave simetrica y CE_JEFE_SERVICIO; Seguridad usa RS256 y el catalogo CE_ADMIN. El equipo debe acordar algoritmo y rol."
+    },
+    {
+      "id": "SEG-QX-EVENTOS",
+      "priority": "P0",
+      "title": "Completar contrato de bitacora de Quirofano",
+      "owner": null,
+      "status": "pendiente_acuerdo",
+      "reason": "La consulta actual no aporta ID estable, zona horaria ni paginacion; no se implementa importacion que pueda perder duplicados legitimos."
+    },
+    {
+      "id": "SEG-DESPLIEGUE",
+      "priority": "P0",
+      "title": "Confirmar URLs HTTPS, proxy y clientes reales",
+      "owner": null,
+      "status": "pendiente_acuerdo",
+      "reason": "Controles preparados; faltan dominio, certificados, IP de proxy confiable y callbacks autorizados."
+    },
+    {
+      "id": "SEG-RLS-MODELO",
+      "priority": "P0",
+      "title": "Definir aislamiento y RLS",
+      "owner": null,
+      "status": "pendiente_acuerdo",
+      "reason": "Falta decidir limites por departamento, recurso y propietario antes de imponer politicas que afecten los otros modulos."
     }
   ],
   "contracts": [

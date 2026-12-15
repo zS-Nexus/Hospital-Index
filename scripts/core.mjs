@@ -123,7 +123,7 @@ export function freshness(repo, minutes, date=Date.now()) {
 export function buildMarkdown(snapshot) {
   const lines=['# Estado observado de SILERIO', '',`Generado: ${snapshot.generatedAt}. Cada repo conserva su fecha de consulta.`, '', '## Repositorios', '', '| Módulo | Consulta | Estado | Ramas |', '| --- | --- | --- | --- |'];
   for(const r of snapshot.repositories) lines.push(`| ${r.name} | ${r.indexedAt||'sin consulta exitosa'} | ${r.status} | ${r.branches.map(b=>`${b.name}: ${b.sha.slice(0,7)}`).join('; ')} |`);
-  lines.push('',`Repos registradas: ${snapshot.repositories.length}/${snapshot.project.expectedTeams} equipos esperados. No se infiere el avance de equipos no registrados.`, '', '## Requisitos de seguridad', '');
+  lines.push('',`Repos registradas: ${snapshot.repositories.length}. Módulos esperados: ${snapshot.project.expectedModules??snapshot.project.repositories.length}. Equipos informados: ${snapshot.project.expectedTeams}; sus asignaciones a módulos están por confirmar. No se infiere avance por contar repos.`, '', '## Requisitos de seguridad', '');
   for(const q of snapshot.requirements) lines.push(`- ${q.id}: ${q.title}. Estado: ${q.status}.`);
   lines.push('', '## Pendientes de coordinación', '');
   for(const t of snapshot.coordination.tasks) lines.push(`- ${t.id} [${t.priority}; ${t.status}] ${t.title}. Responsable: ${t.owner||'por asignar'}. ${t.reason}`);

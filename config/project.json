@@ -102,13 +102,23 @@
       "branches": "all",
       "integrationBranch": "develop",
       "integrationBranchStatus": "rama de trabajo observada; aceptación por confirmar"
+    },
+    {
+      "id": "banco-sangre",
+      "name": "Banco de Sangre",
+      "module": "BS",
+      "repository": "ITD-CoordinacionCC/TAHI_BancoSangre",
+      "team": "Responsable por confirmar",
+      "branches": "all",
+      "integrationBranch": "develop",
+      "integrationBranchStatus": "Rama de trabajo observada; aceptacion por confirmar. Prefijo TAHI confirmado por busqueda publica."
     }
   ],
   "documents": [
     {
       "id": "contrato-vigente",
       "title": "Contrato de integración de Seguridad v1.3",
-      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/docs/INTEGRACION_SEGURIDAD.md",
+      "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/d5b78275b19212cdd0fac759dc00d05ce9090915/docs/INTEGRACION_SEGURIDAD.md",
       "readStatus": "leido",
       "scope": "Fuente vigente para roles, SSO, tokens de servicio, bitácora y decisión de no usar refresh_token por ahora."
     },
@@ -157,11 +167,12 @@
     }
   ],
   "expectedModules": 11,
-  "missingModules": [
+  "missingModules": [],
+  "documentRepositories": [
     {
-      "module": "BS",
-      "name": "Banco de Sangre",
-      "reason": "No se localizó una repo pública en la búsqueda TAIH de la organización; enlace pendiente de confirmar."
+      "id": "itd-siit-docs",
+      "name": "Documentacion institucional SIIT",
+      "repository": "ITD-CoordinacionCC/itd.siit.docs"
     }
   ]
 }

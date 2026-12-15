@@ -1,0 +1,2129 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-15T01:38:04.672Z",
+  "sources": [
+    "https://api.nuget.org/v3-flatcontainer/",
+    "https://api.nuget.org/v3/vulnerabilities/index.json"
+  ],
+  "vulnerabilityStatus": "ok",
+  "limitations": "Consulta de metadatos oficiales, sin restaurar ni ejecutar proyectos externos. No certifica transitivas ni ausencia de vulnerabilidades. Version nueva no implica compatibilidad; no se actualizan repos del profesor.",
+  "repositories": [
+    {
+      "module": "SEG",
+      "repository": "ITD-CoordinacionCC/TAIH_Seguridad",
+      "sha": "d5b78275b19212cdd0fac759dc00d05ce9090915",
+      "packages": [
+        {
+          "manifest": "src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj",
+          "name": "Microsoft.AspNetCore.OpenApi",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj",
+          "name": "Microsoft.Bcl.Cryptography",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/TAIH.Seguridad.Api/TAIH.Seguridad.Api.csproj",
+          "name": "Microsoft.EntityFrameworkCore.Design",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/TAIH.Seguridad.Application/TAIH.Seguridad.Application.csproj",
+          "name": "FluentValidation",
+          "declared": "12.2.0",
+          "registryStatus": "ok",
+          "latestStable": "12.2.0",
+          "latestInCurrentMinor": "12.2.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/TAIH.Seguridad.Application/TAIH.Seguridad.Application.csproj",
+          "name": "FluentValidation.DependencyInjectionExtensions",
+          "declared": "12.2.0",
+          "registryStatus": "ok",
+          "latestStable": "12.2.0",
+          "latestInCurrentMinor": "12.2.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/TAIH.Seguridad.Application/TAIH.Seguridad.Application.csproj",
+          "name": "MediatR",
+          "declared": "12.5.0",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.5.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/TAIH.Seguridad.Infrastructure/TAIH.Seguridad.Infrastructure.csproj",
+          "name": "Microsoft.EntityFrameworkCore",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/TAIH.Seguridad.Infrastructure/TAIH.Seguridad.Infrastructure.csproj",
+          "name": "Microsoft.EntityFrameworkCore.Design",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/TAIH.Seguridad.Infrastructure/TAIH.Seguridad.Infrastructure.csproj",
+          "name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "declared": "10.0.4",
+          "registryStatus": "ok",
+          "latestStable": "11.0.0",
+          "latestInCurrentMinor": "10.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/TAIH.Seguridad.WebJobs/TAIH.Seguridad.WebJobs.csproj",
+          "name": "Microsoft.Extensions.Hosting",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/TAIH.Seguridad.WebJobs/TAIH.Seguridad.WebJobs.csproj",
+          "name": "Microsoft.EntityFrameworkCore.Relational",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH.Seguridad.IntegrationTests/TAIH.Seguridad.IntegrationTests.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH.Seguridad.IntegrationTests/TAIH.Seguridad.IntegrationTests.csproj",
+          "name": "Microsoft.EntityFrameworkCore.Relational",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH.Seguridad.IntegrationTests/TAIH.Seguridad.IntegrationTests.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.2",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH.Seguridad.IntegrationTests/TAIH.Seguridad.IntegrationTests.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH.Seguridad.IntegrationTests/TAIH.Seguridad.IntegrationTests.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.5",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH.Seguridad.UnitTests/TAIH.Seguridad.UnitTests.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH.Seguridad.UnitTests/TAIH.Seguridad.UnitTests.csproj",
+          "name": "Microsoft.AspNetCore.TestHost",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH.Seguridad.UnitTests/TAIH.Seguridad.UnitTests.csproj",
+          "name": "Microsoft.EntityFrameworkCore.Relational",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH.Seguridad.UnitTests/TAIH.Seguridad.UnitTests.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.2",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH.Seguridad.UnitTests/TAIH.Seguridad.UnitTests.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH.Seguridad.UnitTests/TAIH.Seguridad.UnitTests.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.5",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        }
+      ]
+    },
+    {
+      "module": "ALM",
+      "repository": "ITD-CoordinacionCC/TAIH_Almacen",
+      "sha": "e9972e1b1318b7bf4e3e8bfb5e14ffcb27a4b977",
+      "packages": [
+        {
+          "manifest": "TAIH_Almacen.Api.Infraestructura/TAIH_Almacen.Api.Infraestructura.csproj",
+          "name": "Npgsql",
+          "declared": "10.0.3",
+          "registryStatus": "ok",
+          "latestStable": "11.0.0",
+          "latestInCurrentMinor": "10.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Almacen.Api.Presenters/TAIH_Almacen.Api.Presenters.csproj",
+          "name": "MediatR",
+          "declared": "12.5.0",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.5.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Almacen.Api.Test/TAIH_Almacen.Api.Test.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.12.0",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.12.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Almacen.Api.Test/TAIH_Almacen.Api.Test.csproj",
+          "name": "xunit",
+          "declared": "2.9.2",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Almacen.Api.Test/TAIH_Almacen.Api.Test.csproj",
+          "name": "Microsoft.AspNetCore.Mvc.Testing",
+          "declared": "10.0.12",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Almacen.Api.Test/TAIH_Almacen.Api.Test.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "2.8.2",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "2.8.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Almacen.Api.Test/TAIH_Almacen.Api.Test.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.2",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Almacen.Api/TAIH_Almacen.Api.csproj",
+          "name": "Microsoft.Bcl.Cryptography",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Almacen.Api/TAIH_Almacen.Api.csproj",
+          "name": "Swashbuckle.AspNetCore",
+          "declared": "7.2.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "7.2.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Almacen.Api/TAIH_Almacen.Api.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "declared": "10.0.12",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        }
+      ]
+    },
+    {
+      "module": "CE",
+      "repository": "ITD-CoordinacionCC/TAIH_ConsultaExterna",
+      "sha": "1e296e416166dccdc0f1f4b47967300439dd6b88",
+      "packages": [
+        {
+          "manifest": "ConsultaExterna.Api.Application/ConsultaExterna.Api.Application.csproj",
+          "name": "MediatR",
+          "declared": "12.5.0",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.5.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api.Infrastructure/ConsultaExterna.Api.Infrastructure.csproj",
+          "name": "Dapper",
+          "declared": "2.1.100",
+          "registryStatus": "ok",
+          "latestStable": "2.1.100",
+          "latestInCurrentMinor": "2.1.100",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api.Infrastructure/ConsultaExterna.Api.Infrastructure.csproj",
+          "name": "Microsoft.IdentityModel.JsonWebTokens",
+          "declared": "8.19.2",
+          "registryStatus": "ok",
+          "latestStable": "8.25.0",
+          "latestInCurrentMinor": "8.19.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api.Infrastructure/ConsultaExterna.Api.Infrastructure.csproj",
+          "name": "Microsoft.Bcl.Cryptography",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api.Infrastructure/ConsultaExterna.Api.Infrastructure.csproj",
+          "name": "Npgsql",
+          "declared": "10.0.4",
+          "registryStatus": "ok",
+          "latestStable": "11.0.0",
+          "latestInCurrentMinor": "10.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api.Test/ConsultaExterna.Api.Test.csproj",
+          "name": "coverlet.msbuild",
+          "declared": "10.1.1",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "10.1.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api.Test/ConsultaExterna.Api.Test.csproj",
+          "name": "Microsoft.AspNetCore.Mvc.Testing",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api.Test/ConsultaExterna.Api.Test.csproj",
+          "name": "Microsoft.AspNetCore.SignalR.Client",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api.Test/ConsultaExterna.Api.Test.csproj",
+          "name": "Microsoft.Extensions.TimeProvider.Testing",
+          "declared": "10.11.1",
+          "registryStatus": "ok",
+          "latestStable": "11.1.0",
+          "latestInCurrentMinor": "10.11.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api.Test/ConsultaExterna.Api.Test.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "18.13.0",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "18.13.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api.Test/ConsultaExterna.Api.Test.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api.Test/ConsultaExterna.Api.Test.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "4.0.2",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "4.0.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api/ConsultaExterna.Api.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Api/ConsultaExterna.Api.csproj",
+          "name": "Swashbuckle.AspNetCore",
+          "declared": "10.3.1",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.3.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Web.Test/ConsultaExterna.Web.Test.csproj",
+          "name": "coverlet.msbuild",
+          "declared": "10.1.1",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "10.1.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Web.Test/ConsultaExterna.Web.Test.csproj",
+          "name": "Microsoft.AspNetCore.Mvc.Testing",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Web.Test/ConsultaExterna.Web.Test.csproj",
+          "name": "Microsoft.Extensions.TimeProvider.Testing",
+          "declared": "10.11.1",
+          "registryStatus": "ok",
+          "latestStable": "11.1.0",
+          "latestInCurrentMinor": "10.11.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Web.Test/ConsultaExterna.Web.Test.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "18.13.0",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "18.13.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Web.Test/ConsultaExterna.Web.Test.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Web.Test/ConsultaExterna.Web.Test.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "4.0.2",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "4.0.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "ConsultaExterna.Web/ConsultaExterna.Web.csproj",
+          "name": "Yarp.ReverseProxy",
+          "declared": "2.3.0",
+          "registryStatus": "ok",
+          "latestStable": "2.3.0",
+          "latestInCurrentMinor": "2.3.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        }
+      ]
+    },
+    {
+      "module": "EXP",
+      "repository": "ITD-CoordinacionCC/TAIH_ExpedienteClinico",
+      "sha": "1a5c8233d6187714df01a49d6bb8b54343d80bb1",
+      "packages": [
+        {
+          "manifest": "TAIH_ExpedienteClinico.Application/TAIH_ExpedienteClinico.Application.csproj",
+          "name": "FluentValidation",
+          "declared": "12.2.0",
+          "registryStatus": "ok",
+          "latestStable": "12.2.0",
+          "latestInCurrentMinor": "12.2.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Application/TAIH_ExpedienteClinico.Application.csproj",
+          "name": "FluentValidation.DependencyInjectionExtensions",
+          "declared": "12.2.0",
+          "registryStatus": "ok",
+          "latestStable": "12.2.0",
+          "latestInCurrentMinor": "12.2.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Application/TAIH_ExpedienteClinico.Application.csproj",
+          "name": "MediatR",
+          "declared": "12.5.0",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.5.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Application/TAIH_ExpedienteClinico.Application.csproj",
+          "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Application/TAIH_ExpedienteClinico.Application.csproj",
+          "name": "Microsoft.Extensions.Logging.Abstractions",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Application/TAIH_ExpedienteClinico.Application.csproj",
+          "name": "Microsoft.Extensions.Options",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Domain/TAIH_ExpedienteClinico.Domain.csproj",
+          "name": "MongoDB.Bson",
+          "declared": "3.14.1",
+          "registryStatus": "ok",
+          "latestStable": "3.14.1",
+          "latestInCurrentMinor": "3.14.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj",
+          "name": "Microsoft.Bcl.Cryptography",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj",
+          "name": "Microsoft.Extensions.Diagnostics.HealthChecks",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj",
+          "name": "Microsoft.Extensions.Hosting.Abstractions",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj",
+          "name": "Microsoft.Extensions.Http",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj",
+          "name": "Microsoft.Extensions.Options.ConfigurationExtensions",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj",
+          "name": "MongoDB.Driver",
+          "declared": "3.14.1",
+          "registryStatus": "ok",
+          "latestStable": "3.14.1",
+          "latestInCurrentMinor": "3.14.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Infrastructure/TAIH_ExpedienteClinico.Infrastructure.csproj",
+          "name": "QuestPDF",
+          "declared": "2026.9.2",
+          "registryStatus": "ok",
+          "latestStable": "2026.9.2",
+          "latestInCurrentMinor": "2026.9.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Web/TAIH_ExpedienteClinico.Web.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Web/TAIH_ExpedienteClinico.Web.csproj",
+          "name": "Microsoft.Bcl.Cryptography",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico.Web/TAIH_ExpedienteClinico.Web.csproj",
+          "name": "Yarp.ReverseProxy",
+          "declared": "2.3.0",
+          "registryStatus": "ok",
+          "latestStable": "2.3.0",
+          "latestInCurrentMinor": "2.3.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.csproj",
+          "name": "Microsoft.AspNetCore.OpenApi",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_ExpedienteClinico/TAIH_ExpedienteClinico.csproj",
+          "name": "Scalar.AspNetCore",
+          "declared": "3.4.4",
+          "registryStatus": "ok",
+          "latestStable": "3.5.0",
+          "latestInCurrentMinor": "3.4.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.IntegrationTests/TAIH_ExpedienteClinico.IntegrationTests.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.IntegrationTests/TAIH_ExpedienteClinico.IntegrationTests.csproj",
+          "name": "EphemeralMongo",
+          "declared": "3.4.0",
+          "registryStatus": "ok",
+          "latestStable": "3.4.0",
+          "latestInCurrentMinor": "3.4.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.IntegrationTests/TAIH_ExpedienteClinico.IntegrationTests.csproj",
+          "name": "Microsoft.AspNetCore.Mvc.Testing",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.IntegrationTests/TAIH_ExpedienteClinico.IntegrationTests.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.1",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.IntegrationTests/TAIH_ExpedienteClinico.IntegrationTests.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.IntegrationTests/TAIH_ExpedienteClinico.IntegrationTests.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.4",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.TokensPrueba/TAIH_ExpedienteClinico.TokensPrueba.csproj",
+          "name": "Microsoft.Bcl.Cryptography",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.TokensPrueba/TAIH_ExpedienteClinico.TokensPrueba.csproj",
+          "name": "Microsoft.IdentityModel.JsonWebTokens",
+          "declared": "8.25.0",
+          "registryStatus": "ok",
+          "latestStable": "8.25.0",
+          "latestInCurrentMinor": "8.25.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.UnitTests/TAIH_ExpedienteClinico.UnitTests.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.UnitTests/TAIH_ExpedienteClinico.UnitTests.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.1",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.UnitTests/TAIH_ExpedienteClinico.UnitTests.csproj",
+          "name": "NSubstitute",
+          "declared": "6.2.0",
+          "registryStatus": "ok",
+          "latestStable": "6.2.0",
+          "latestInCurrentMinor": "6.2.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.UnitTests/TAIH_ExpedienteClinico.UnitTests.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.UnitTests/TAIH_ExpedienteClinico.UnitTests.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.4",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.WebTests/TAIH_ExpedienteClinico.WebTests.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.WebTests/TAIH_ExpedienteClinico.WebTests.csproj",
+          "name": "Microsoft.AspNetCore.Mvc.Testing",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.WebTests/TAIH_ExpedienteClinico.WebTests.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.1",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.WebTests/TAIH_ExpedienteClinico.WebTests.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/TAIH_ExpedienteClinico.WebTests/TAIH_ExpedienteClinico.WebTests.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.4",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        }
+      ]
+    },
+    {
+      "module": "FAR",
+      "repository": "ITD-CoordinacionCC/TAIH_Farmacias",
+      "sha": "8487e68b93dca1ea4fccb397662ec39ff8e42954",
+      "packages": [
+        {
+          "manifest": "src/Farmacia.Dispensacion.Api/Farmacia.Dispensacion.Api.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "declared": "10.0.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Dispensacion.Api/Farmacia.Dispensacion.Api.csproj",
+          "name": "Microsoft.AspNetCore.OpenApi",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Dispensacion.Api/Farmacia.Dispensacion.Api.csproj",
+          "name": "Swashbuckle.AspNetCore",
+          "declared": "10.0.1",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Dispensacion.Application/Farmacia.Dispensacion.Application.csproj",
+          "name": "FluentValidation",
+          "declared": "11.11.0",
+          "registryStatus": "ok",
+          "latestStable": "12.2.0",
+          "latestInCurrentMinor": "11.11.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Dispensacion.Application/Farmacia.Dispensacion.Application.csproj",
+          "name": "FluentValidation.DependencyInjectionExtensions",
+          "declared": "11.11.0",
+          "registryStatus": "ok",
+          "latestStable": "12.2.0",
+          "latestInCurrentMinor": "11.11.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Dispensacion.Application/Farmacia.Dispensacion.Application.csproj",
+          "name": "MediatR",
+          "declared": "12.4.1",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.4.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Dispensacion.Application/Farmacia.Dispensacion.Application.csproj",
+          "name": "Microsoft.EntityFrameworkCore",
+          "declared": "10.0.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Dispensacion.Infrastructure/Farmacia.Dispensacion.Infrastructure.csproj",
+          "name": "Microsoft.EntityFrameworkCore.InMemory",
+          "declared": "10.0.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Dispensacion.Infrastructure/Farmacia.Dispensacion.Infrastructure.csproj",
+          "name": "Microsoft.Extensions.Http",
+          "declared": "10.0.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Dispensacion.Infrastructure/Farmacia.Dispensacion.Infrastructure.csproj",
+          "name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "declared": "10.0.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.0",
+          "latestInCurrentMinor": "10.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Dispensacion.Infrastructure/Farmacia.Dispensacion.Infrastructure.csproj",
+          "name": "System.IdentityModel.Tokens.Jwt",
+          "declared": "8.0.1",
+          "registryStatus": "ok",
+          "latestStable": "8.25.0",
+          "latestInCurrentMinor": "8.0.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Web/Farmacia.Web.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+          "declared": "10.0.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/Farmacia.Web/Farmacia.Web.csproj",
+          "name": "Microsoft.AspNetCore.SignalR.Client",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Dispensacion.UnitTests/Farmacia.Dispensacion.UnitTests.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Dispensacion.UnitTests/Farmacia.Dispensacion.UnitTests.csproj",
+          "name": "Microsoft.AspNetCore.Mvc.Testing",
+          "declared": "10.0.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Dispensacion.UnitTests/Farmacia.Dispensacion.UnitTests.csproj",
+          "name": "Microsoft.AspNetCore.SignalR.Client",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Dispensacion.UnitTests/Farmacia.Dispensacion.UnitTests.csproj",
+          "name": "Microsoft.EntityFrameworkCore.InMemory",
+          "declared": "10.0.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Dispensacion.UnitTests/Farmacia.Dispensacion.UnitTests.csproj",
+          "name": "Microsoft.EntityFrameworkCore.Sqlite",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Dispensacion.UnitTests/Farmacia.Dispensacion.UnitTests.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.1",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Dispensacion.UnitTests/Farmacia.Dispensacion.UnitTests.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Dispensacion.UnitTests/Farmacia.Dispensacion.UnitTests.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.4",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Web.Tests/Farmacia.Web.Tests.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Web.Tests/Farmacia.Web.Tests.csproj",
+          "name": "Microsoft.AspNetCore.Mvc.Testing",
+          "declared": "10.0.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Web.Tests/Farmacia.Web.Tests.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.1",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Web.Tests/Farmacia.Web.Tests.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/Farmacia.Web.Tests/Farmacia.Web.Tests.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.4",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        }
+      ]
+    },
+    {
+      "module": "IMG",
+      "repository": "ITD-CoordinacionCC/TAIH_Imagenologia",
+      "sha": "d8cd2caa81e5f9a11db91b04998d92b20235d250",
+      "packages": [
+        {
+          "manifest": "TAIH_Imagenologia.Api/TAIH_Imagenologia.Api.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Api/TAIH_Imagenologia.Api.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Api/TAIH_Imagenologia.Api.csproj",
+          "name": "MediatR",
+          "declared": "12.5.0",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.5.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Api/TAIH_Imagenologia.Api.csproj",
+          "name": "Microsoft.Bcl.Cryptography",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Api/TAIH_Imagenologia.Api.csproj",
+          "name": "Swashbuckle.AspNetCore",
+          "declared": "11.0.1",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "11.0.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Application/TAIH_Imagenologia.Application.csproj",
+          "name": "MediatR",
+          "declared": "12.5.0",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.5.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Infraestructura/TAIH_Imagenologia.Infraestructura.csproj",
+          "name": "Microsoft.Extensions.Hosting.Abstractions",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Infraestructura/TAIH_Imagenologia.Infraestructura.csproj",
+          "name": "Microsoft.Extensions.Http",
+          "declared": "10.0.14",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Infraestructura/TAIH_Imagenologia.Infraestructura.csproj",
+          "name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "declared": "10.0.3",
+          "registryStatus": "ok",
+          "latestStable": "11.0.0",
+          "latestInCurrentMinor": "10.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Test/TAIH_Imagenologia.Test.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Test/TAIH_Imagenologia.Test.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.1",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Test/TAIH_Imagenologia.Test.csproj",
+          "name": "Moq",
+          "declared": "4.21.0",
+          "registryStatus": "ok",
+          "latestStable": "4.21.0",
+          "latestInCurrentMinor": "4.21.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Test/TAIH_Imagenologia.Test.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_Imagenologia.Test/TAIH_Imagenologia.Test.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.4",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        }
+      ]
+    },
+    {
+      "module": "HOS",
+      "repository": "ITD-CoordinacionCC/TAIH_PisoHospitalario",
+      "sha": "f187e3985f2e5d94a30ccf938fc49936f9f892b5",
+      "packages": [
+        {
+          "manifest": "src/PisoHospitalario.API/PisoHospitalario.API.csproj",
+          "name": "Microsoft.Bcl.Cryptography",
+          "declared": "10.0.*",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": null,
+          "advisories": null,
+          "scope": "Rango sin version resuelta; requiere restore y lockfile del propietario"
+        },
+        {
+          "manifest": "src/PisoHospitalario.API/PisoHospitalario.API.csproj",
+          "name": "Swashbuckle.AspNetCore",
+          "declared": "11.0.1",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "11.0.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/PisoHospitalario.API/PisoHospitalario.API.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "declared": "10.0.*",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": null,
+          "advisories": null,
+          "scope": "Rango sin version resuelta; requiere restore y lockfile del propietario"
+        },
+        {
+          "manifest": "src/PisoHospitalario.API/PisoHospitalario.API.csproj",
+          "name": "Microsoft.EntityFrameworkCore.Design",
+          "declared": "10.0.*",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": null,
+          "advisories": null,
+          "scope": "Rango sin version resuelta; requiere restore y lockfile del propietario"
+        },
+        {
+          "manifest": "src/PisoHospitalario.Application/PisoHospitalario.Application.csproj",
+          "name": "MediatR",
+          "declared": "12.5.0",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.5.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "src/PisoHospitalario.Application/PisoHospitalario.Application.csproj",
+          "name": "Microsoft.EntityFrameworkCore",
+          "declared": "10.0.*",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": null,
+          "advisories": null,
+          "scope": "Rango sin version resuelta; requiere restore y lockfile del propietario"
+        },
+        {
+          "manifest": "src/PisoHospitalario.Infrastructure/PisoHospitalario.Infrastructure.csproj",
+          "name": "Microsoft.EntityFrameworkCore.InMemory",
+          "declared": "10.0.*",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": null,
+          "advisories": null,
+          "scope": "Rango sin version resuelta; requiere restore y lockfile del propietario"
+        },
+        {
+          "manifest": "src/PisoHospitalario.Infrastructure/PisoHospitalario.Infrastructure.csproj",
+          "name": "Microsoft.EntityFrameworkCore.SqlServer",
+          "declared": "10.0.*",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": null,
+          "advisories": null,
+          "scope": "Rango sin version resuelta; requiere restore y lockfile del propietario"
+        },
+        {
+          "manifest": "src/PisoHospitalario.Infrastructure/PisoHospitalario.Infrastructure.csproj",
+          "name": "Microsoft.Extensions.Http",
+          "declared": "10.0.*",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": null,
+          "advisories": null,
+          "scope": "Rango sin version resuelta; requiere restore y lockfile del propietario"
+        },
+        {
+          "manifest": "src/PisoHospitalario.Infrastructure/PisoHospitalario.Infrastructure.csproj",
+          "name": "Microsoft.Extensions.Options.ConfigurationExtensions",
+          "declared": "10.0.*",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": null,
+          "advisories": null,
+          "scope": "Rango sin version resuelta; requiere restore y lockfile del propietario"
+        },
+        {
+          "manifest": "tests/PisoHospitalario.Tests/PisoHospitalario.Tests.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/PisoHospitalario.Tests/PisoHospitalario.Tests.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.1",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/PisoHospitalario.Tests/PisoHospitalario.Tests.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/PisoHospitalario.Tests/PisoHospitalario.Tests.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.4",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "tests/PisoHospitalario.Tests/PisoHospitalario.Tests.csproj",
+          "name": "Microsoft.EntityFrameworkCore.InMemory",
+          "declared": "10.0.*",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": null,
+          "advisories": null,
+          "scope": "Rango sin version resuelta; requiere restore y lockfile del propietario"
+        }
+      ]
+    },
+    {
+      "module": "QX",
+      "repository": "ITD-CoordinacionCC/TAIH_Quirofano",
+      "sha": "8dd55e4e6850d26363053941744bd7754b2c2ad9",
+      "packages": [
+        {
+          "manifest": "Quirofano.Api.Infraestructura/Quirofano.Api.Infraestructura.csproj",
+          "name": "Dapper",
+          "declared": "2.1.100",
+          "registryStatus": "ok",
+          "latestStable": "2.1.100",
+          "latestInCurrentMinor": "2.1.100",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Api.Infraestructura/Quirofano.Api.Infraestructura.csproj",
+          "name": "Npgsql",
+          "declared": "10.0.4",
+          "registryStatus": "ok",
+          "latestStable": "11.0.0",
+          "latestInCurrentMinor": "10.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Api.Presenters/Quirofano.Api.Presenters.csproj",
+          "name": "MediatR",
+          "declared": "12.5.0",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.5.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Api.Test/Quirofano.Api.Test.csproj",
+          "name": "coverlet.msbuild",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Api.Test/Quirofano.Api.Test.csproj",
+          "name": "Microsoft.AspNetCore.Mvc.Testing",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Api.Test/Quirofano.Api.Test.csproj",
+          "name": "Microsoft.Extensions.TimeProvider.Testing",
+          "declared": "10.11.1",
+          "registryStatus": "ok",
+          "latestStable": "11.1.0",
+          "latestInCurrentMinor": "10.11.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Api.Test/Quirofano.Api.Test.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.1",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Api.Test/Quirofano.Api.Test.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Api.Test/Quirofano.Api.Test.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.4",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Api/Quirofano.Api.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Api/Quirofano.Api.csproj",
+          "name": "Microsoft.Bcl.Cryptography",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Api/Quirofano.Api.csproj",
+          "name": "Swashbuckle.AspNetCore",
+          "declared": "10.3.1",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.3.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Web.Test/Quirofano.Web.Test.csproj",
+          "name": "coverlet.msbuild",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Web.Test/Quirofano.Web.Test.csproj",
+          "name": "Microsoft.AspNetCore.Mvc.Testing",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Web.Test/Quirofano.Web.Test.csproj",
+          "name": "Microsoft.Extensions.TimeProvider.Testing",
+          "declared": "10.11.1",
+          "registryStatus": "ok",
+          "latestStable": "11.1.0",
+          "latestInCurrentMinor": "10.11.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Web.Test/Quirofano.Web.Test.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.1",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Web.Test/Quirofano.Web.Test.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Web.Test/Quirofano.Web.Test.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.4",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Web/Quirofano.Web.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Quirofano.Web/Quirofano.Web.csproj",
+          "name": "Microsoft.Bcl.Cryptography",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        }
+      ]
+    },
+    {
+      "module": "TS",
+      "repository": "ITD-CoordinacionCC/TAIH_TrabajoSocial",
+      "sha": "6e09c65fe8dad8da0ff86d1b06adffa48df4778c",
+      "packages": [
+        {
+          "manifest": "TAIH_TrabajoSocial.Api/TAIH_TrabajoSocial.Api.csproj",
+          "name": "Swashbuckle.AspNetCore",
+          "declared": "7.2.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "7.2.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_TrabajoSocial.Api/TAIH_TrabajoSocial.Api.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "declared": "10.0.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_TrabajoSocial.Application/TAIH_TrabajoSocial.Application.csproj",
+          "name": "MediatR",
+          "declared": "12.4.1",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.4.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_TrabajoSocial.Infraestructura/TAIH_TrabajoSocial.Infraestructura.csproj",
+          "name": "Dapper",
+          "declared": "2.1.35",
+          "registryStatus": "ok",
+          "latestStable": "2.1.100",
+          "latestInCurrentMinor": "2.1.100",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_TrabajoSocial.Infraestructura/TAIH_TrabajoSocial.Infraestructura.csproj",
+          "name": "Microsoft.Data.SqlClient",
+          "declared": "5.2.2",
+          "registryStatus": "ok",
+          "latestStable": "8.0.0",
+          "latestInCurrentMinor": "5.2.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_TrabajoSocial.Infraestructura/TAIH_TrabajoSocial.Infraestructura.csproj",
+          "name": "System.IdentityModel.Tokens.Jwt",
+          "declared": "8.3.0",
+          "registryStatus": "ok",
+          "latestStable": "8.25.0",
+          "latestInCurrentMinor": "8.3.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_TrabajoSocial.Test/TAIH_TrabajoSocial.Test.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.11.1",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.11.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_TrabajoSocial.Test/TAIH_TrabajoSocial.Test.csproj",
+          "name": "Moq",
+          "declared": "4.20.72",
+          "registryStatus": "ok",
+          "latestStable": "4.21.0",
+          "latestInCurrentMinor": "4.20.72",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_TrabajoSocial.Test/TAIH_TrabajoSocial.Test.csproj",
+          "name": "xunit",
+          "declared": "2.9.2",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_TrabajoSocial.Test/TAIH_TrabajoSocial.Test.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "2.8.2",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "2.8.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAIH_TrabajoSocial.Test/TAIH_TrabajoSocial.Test.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.2",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        }
+      ]
+    },
+    {
+      "module": "URG",
+      "repository": "ITD-CoordinacionCC/TAIH_Urgencias",
+      "sha": "8eb5ff0b82d89a6fb944f178243772926c9778e1",
+      "packages": [
+        {
+          "manifest": "Urgencias.Application/Urgencias.Application.csproj",
+          "name": "FluentValidation.DependencyInjectionExtensions",
+          "declared": "11.11.0",
+          "registryStatus": "ok",
+          "latestStable": "12.2.0",
+          "latestInCurrentMinor": "11.11.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Application/Urgencias.Application.csproj",
+          "name": "MediatR",
+          "declared": "12.4.1",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.4.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Application/Urgencias.Application.csproj",
+          "name": "Microsoft.Extensions.Logging.Abstractions",
+          "declared": "11.0.1",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "11.0.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Infrastructure/Urgencias.Infrastructure.csproj",
+          "name": "Microsoft.Extensions.Http",
+          "declared": "11.0.1",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "11.0.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Infrastructure/Urgencias.Infrastructure.csproj",
+          "name": "Microsoft.Extensions.Options.ConfigurationExtensions",
+          "declared": "11.0.1",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "11.0.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Infrastructure/Urgencias.Infrastructure.csproj",
+          "name": "MongoDB.Driver",
+          "declared": "3.14.1",
+          "registryStatus": "ok",
+          "latestStable": "3.14.1",
+          "latestInCurrentMinor": "3.14.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Tests/Urgencias.Tests.csproj",
+          "name": "coverlet.collector",
+          "declared": "10.1.1",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "10.1.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Tests/Urgencias.Tests.csproj",
+          "name": "Microsoft.AspNetCore.Mvc.Testing",
+          "declared": "10.0.5",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Tests/Urgencias.Tests.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "18.13.0",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "18.13.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Tests/Urgencias.Tests.csproj",
+          "name": "NSubstitute",
+          "declared": "6.2.0",
+          "registryStatus": "ok",
+          "latestStable": "6.2.0",
+          "latestInCurrentMinor": "6.2.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Tests/Urgencias.Tests.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Tests/Urgencias.Tests.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "4.0.2",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "4.0.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Web/Urgencias.Web.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "declared": "10.0.5",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "Urgencias.Web/Urgencias.Web.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+          "declared": "10.0.5",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        }
+      ]
+    },
+    {
+      "module": "BS",
+      "repository": "ITD-CoordinacionCC/TAHI_BancoSangre",
+      "sha": "3e43f0f384299af4f109b036d9adb9cd8e271c42",
+      "packages": [
+        {
+          "manifest": "TAHI_BancoSangre.Aplicacion/TAHI_BancoSangre.Aplicacion.csproj",
+          "name": "MediatR",
+          "declared": "12.5.0",
+          "registryStatus": "ok",
+          "latestStable": "15.0.0",
+          "latestInCurrentMinor": "12.5.0",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAHI_BancoSangre.Infraestructura/TAHI_BancoSangre.Infraestructura.csproj",
+          "name": "Microsoft.Bcl.Cryptography",
+          "declared": "10.0.16",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAHI_BancoSangre.Infraestructura/TAHI_BancoSangre.Infraestructura.csproj",
+          "name": "Microsoft.Data.SqlClient",
+          "declared": "7.1.1",
+          "registryStatus": "ok",
+          "latestStable": "8.0.0",
+          "latestInCurrentMinor": "7.1.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAHI_BancoSangre.Infraestructura/TAHI_BancoSangre.Infraestructura.csproj",
+          "name": "System.Security.Cryptography.Pkcs",
+          "declared": "9.0.21",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "9.0.23",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAHI_BancoSangre.Tests/TAHI_BancoSangre.Tests.csproj",
+          "name": "coverlet.collector",
+          "declared": "6.0.4",
+          "registryStatus": "ok",
+          "latestStable": "10.1.1",
+          "latestInCurrentMinor": "6.0.4",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAHI_BancoSangre.Tests/TAHI_BancoSangre.Tests.csproj",
+          "name": "Microsoft.AspNetCore.TestHost",
+          "declared": "10.0.0",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAHI_BancoSangre.Tests/TAHI_BancoSangre.Tests.csproj",
+          "name": "Microsoft.NET.Test.Sdk",
+          "declared": "17.14.1",
+          "registryStatus": "ok",
+          "latestStable": "18.13.0",
+          "latestInCurrentMinor": "17.14.2",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAHI_BancoSangre.Tests/TAHI_BancoSangre.Tests.csproj",
+          "name": "xunit",
+          "declared": "2.9.3",
+          "registryStatus": "ok",
+          "latestStable": "2.9.3",
+          "latestInCurrentMinor": "2.9.3",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAHI_BancoSangre.Tests/TAHI_BancoSangre.Tests.csproj",
+          "name": "xunit.runner.visualstudio",
+          "declared": "3.1.4",
+          "registryStatus": "ok",
+          "latestStable": "4.0.2",
+          "latestInCurrentMinor": "3.1.5",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAHI_BancoSangre/TAHI_BancoSangre.csproj",
+          "name": "Swashbuckle.AspNetCore.SwaggerUI",
+          "declared": "11.0.1",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "11.0.1",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAHI_BancoSangre/TAHI_BancoSangre.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "declared": "10.0.12",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        },
+        {
+          "manifest": "TAHI_BancoSangre/TAHI_BancoSangre.csproj",
+          "name": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
+          "declared": "10.0.12",
+          "registryStatus": "ok",
+          "latestStable": "11.0.1",
+          "latestInCurrentMinor": "10.0.16",
+          "advisories": [],
+          "scope": "Version declarada directa; no incluye transitivas resueltas"
+        }
+      ]
+    }
+  ]
+}

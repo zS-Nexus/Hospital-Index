@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 const base = 'https://zs-nexus.github.io/Hospital-Index/';
-const paginas = ['', 'seguridad.html', 'estandares.html', 'entrega-local.html'];
+const paginas = ['', 'seguridad.html', 'estandares.html', 'entrega-local.html', 'integracion.html'];
 const sitemap = readFileSync('docs/sitemap.xml', 'utf8');
 assert.match(sitemap, /xmlns="http:\/\/www.sitemaps.org\/schemas\/sitemap\/0\.9"/);
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(x => x[1]);
@@ -21,4 +21,4 @@ for (const pagina of paginas) {
 const robots = readFileSync('docs/robots.txt', 'utf8');
 assert.doesNotMatch(robots, /^Disallow:\s*\/(?:\s|$)/im, 'Bloqueo del sitio público');
 assert.ok(robots.includes('Sitemap: ' + base + 'sitemap.xml'));
-console.log('SEO público: cuatro páginas, títulos, descripciones, canonical y sitemap comprobados. Esto no garantiza indexación en Google.');
+console.log(`SEO público: ${paginas.length} páginas, títulos, descripciones, canonical y sitemap comprobados. Esto no garantiza indexación en Google.`);

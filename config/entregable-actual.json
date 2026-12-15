@@ -1,0 +1,14 @@
+{
+  "version": "2026-12-15.1",
+  "status": "validacion_integral_pendiente",
+  "implementationCommit": "29374c9a21b9a867d388f463e56356b5c1b194c8",
+  "sourceBase": "d5b78275b19212cdd0fac759dc00d05ce9090915",
+  "path": "entregables/seguridad-integral-2026-12-15",
+  "workflow": ".github/workflows/seguridad-integral.yml",
+  "limits": [
+    "Integraciones reales pendientes",
+    "HTTPS publico pendiente",
+    "Aceptacion de Silerio pendiente"
+  ]
+}
+

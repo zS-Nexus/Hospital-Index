@@ -2,6 +2,7 @@ import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {writeFile} from 'node:fs/promises';
 import {GitHubClient,readJSON,atomicJSON,validateConfig,collectRepository,failedRepository,linkRequirements,buildMarkdown,nowISO} from './core.mjs';
+import {collectDocumentRepository} from './documentos.mjs';
 
 export async function scan(root, client=new GitHubClient()) {
   const project=await readJSON(resolve(root,'config/project.json'));
@@ -17,7 +18,10 @@ export async function scan(root, client=new GitHubClient()) {
     catch {repositories.push(failedRepository(config,old,time));}
   }
   const audit=await readJSON(resolve(root,'config/audit.json'),[]);
-  const snapshot={schemaVersion:1,generatedAt:time,collectionMethod:'github-rest',project,repositories,requirements:linkRequirements(requirements,repositories),coordination,audit,clinicalRoles:await readJSON(resolve(root,'config/roles-departamentales.json'),null),securityRisks:await readJSON(resolve(root,'config/catalogo-riesgos-seguridad.json'),null)};
+  const documentRepositories=[];
+  for(const config of project.documentRepositories||[])documentRepositories.push(await collectDocumentRepository(config,client,previous.documentRepositories?.find(x=>x.id===config.id),time));
+  const snapshot={schemaVersion:1,generatedAt:time,collectionMethod:'github-rest',project,repositories,requirements:linkRequirements(requirements,repositories),coordination,audit,clinicalRoles:await readJSON(resolve(root,'config/roles-departamentales.json'),null),securityRisks:await readJSON(resolve(root,'config/catalogo-riesgos-seguridad.json'),null),integrationAudit:await readJSON(resolve(root,'config/auditoria-integracion.json'),null),packageAudit:await readJSON(resolve(root,'config/auditoria-paquetes.json'),null),deliverable:await readJSON(resolve(root,'config/entregable-actual.json'),null)};
+  snapshot.documentRepositories=documentRepositories;
   await atomicJSON(resolve(root,'docs/data/index.json'),snapshot);
   await writeFile(resolve(root,'docs/STATUS.md'),buildMarkdown(snapshot));
   return snapshot;

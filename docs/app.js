@@ -4,6 +4,7 @@ let query='';
 const liveChecks=new Map();
 const $=id=>document.getElementById(id);
 const titles={overview:'Panorama del hospital',requirements:'Requisitos de seguridad',roles:'Roles por departamento',tasks:'Pendientes y bloqueos',contracts:'Conexiones entre equipos',sources:'Fuentes y cobertura'};
+titles.audit='Compatibilidad y paquetes';
 function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
 function link(text,url){const n=el('a',text);try{const u=new URL(url,location.href);if(u.protocol==='https:'||u.origin===location.origin){n.href=u.href;n.target='_blank';n.rel='noopener noreferrer';}}catch{}return n;}
 function badge(text,tone=''){return el('span',text,'badge '+tone);}
@@ -30,13 +31,28 @@ function repoCard(r){
 }
 function render(){
   $('view-title').textContent=titles[view];notice();
-  const metrics=$('metrics');metrics.replaceChildren(metric(snapshot.repositories.length+'/'+snapshot.project.expectedTeams,'repos registradas / equipos esperados'),metric(snapshot.requirements.length,'requisitos documentados de seguridad'),metric(snapshot.coordination.tasks.filter(x=>x.status==='bloqueado').length,'pendientes bloqueados registrados'),metric(snapshot.repositories.filter(r=>fresh(r)==='reciente').length,'repos con consulta reciente y completa'));
+  const metrics=$('metrics');metrics.replaceChildren(metric(snapshot.repositories.length+'/'+(snapshot.project.expectedModules??snapshot.project.repositories.length),'repos registradas / módulos esperados'),metric(snapshot.requirements.length,'requisitos documentados de seguridad'),metric(snapshot.coordination.tasks.filter(x=>x.status==='bloqueado').length,'pendientes bloqueados registrados'),metric(snapshot.repositories.filter(r=>fresh(r)==='reciente').length,'repos con consulta reciente y completa'));
   const content=$('content');content.replaceChildren();const cards=el('div',undefined,'cards');let rows=[];
   if(view==='overview'){
     rows=snapshot.repositories.filter(matches);rows.forEach(r=>cards.append(repoCard(r)));
-    content.append(cards);const remaining=snapshot.project.expectedTeams-snapshot.repositories.length;if(remaining>0)content.append(el('h2',remaining+' equipos por registrar','section-label'),el('div','Faltan enlaces de repos, nombres de módulos y responsables. No se infiere su avance.','empty'));for(const missing of snapshot.project.missingModules||[])content.append(el('h2',missing.name+' · fuente pendiente','section-label'),el('div',missing.reason,'empty'));
+    content.append(cards);const remaining=(snapshot.project.expectedModules??snapshot.project.repositories.length)-snapshot.repositories.length;if(remaining>0)content.append(el('h2',remaining+' módulos por registrar','section-label'),el('div','Faltan enlaces de repos, nombres de módulos y responsables. No se infiere su avance.','empty'));for(const missing of snapshot.project.missingModules||[])content.append(el('h2',missing.name+' · fuente pendiente','section-label'),el('div',missing.reason,'empty'));
   }else if(view==='requirements'){
     rows=snapshot.requirements.filter(matches);for(const q of rows){const c=el('article',undefined,'card req-card');c.append(el('span',q.id,'req-id'));const body=el('div');body.append(el('h2',q.title),badge('Documentado · aceptación sin verificar','warn'),el('p',q.group+' · Fuente: '+snapshot.project.documents.find(d=>d.id===q.source)?.title));if(q.codeEvidence){const e=q.codeEvidence;const current=snapshot.repositories.some(r=>r.branches.some(b=>b.sha===e.sha));body.append(badge((current?'Código: ':'Evidencia histórica: ')+e.level),el('p',e.note),link('Evidencia en '+e.sha.slice(0,7),e.url));}if(q.question)body.append(el('p',q.question));for(const s of q.signals)body.append(link(s.type+' #'+s.number+': '+s.title,s.url));c.append(body);cards.append(c);}content.append(cards);
+  }else if(view==='audit'){
+    const audit=snapshot.integrationAudit;
+    content.append(el('p',audit?`${audit.method} Fecha de revisión: ${date(audit.observedAt)}. ${audit.limitations}`:'La revisión estática aún no está disponible en este índice.','notice'));
+    rows=(audit?.repositories||[]).filter(matches);
+    for(const r of rows){const c=el('article',undefined,'card'),current=snapshot.repositories.find(x=>x.repository===r.repository)?.branches.find(x=>x.name===r.selectedBranch);
+      c.append(el('h2',r.name+' · '+r.module),badge(current?.sha===r.sha?'Revisión de la rama actual':'Revisión histórica: comprobar cambios','warn'),el('p',`${r.selectedBranch}: ${r.sha}`));
+      for(const f of r.findings||[])c.append(el('h3',f.priority+' · '+f.title),el('p',f.detail),link('Fuente por SHA',f.url));
+      const role=r.roleComparison;if(role)c.append(el('p','Roles canónicos: '+role.expectedCanonical.join(', ')),el('p',role.observedCodes.length?'Literales observados en archivos de roles: '+role.observedCodes.join(', '):'Sin literales recuperados con este método; no significa ausencia de roles.'),el('p',role.method,'small'));
+      const details=el('details');details.append(el('summary','Manifiestos y dependencias declaradas'));
+      for(const m of r.manifests)details.append(el('h3',m.path),el('p',m.packages.map(p=>p.name+' '+p.version).join(' · ')));
+      c.append(details);const p=snapshot.packageAudit?.repositories.find(x=>x.module===r.module);
+      if(p){const updates=p.packages.filter(x=>x.latestInCurrentMinor&&x.latestInCurrentMinor!==x.declared);c.append(el('p',updates.length+' declaraciones tienen parche posterior dentro de su familia menor; recomendación para revisar y probar por el propietario. No se modifica su repo.'));
+        for(const u of updates)c.append(el('p',u.name+': '+u.declared+' → '+u.latestInCurrentMinor,'small'));}
+      cards.append(c);
+    }content.append(cards);
   }else if(view==='roles'){
     content.append(el('div',`Referencia documental: ${snapshot.clinicalRoles?.expectedRoles||0} roles en ${snapshot.clinicalRoles?.expectedDepartments||0} módulos según el contrato publicado. Las listas anteriores de 34 y 38 quedan como historial. El índice no crea usuarios ni concede permisos. Consultar fuente y vigencia antes de aplicar cambios.`,'notice'));
     rows=(snapshot.clinicalRoles?.departments||[]).filter(matches);
