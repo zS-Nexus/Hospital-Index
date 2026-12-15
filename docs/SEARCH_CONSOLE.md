@@ -1,10 +1,15 @@
-# Publicación e indexación
+# Publicacion e indexacion del proyecto
 
-Propiedad de prefijo de URL: https://zs-nexus.github.io/Hospital-Index/
-Sitemap: https://zs-nexus.github.io/Hospital-Index/sitemap.xml
+Propiedad verificada por etiqueta HTML en la cuenta institucional: https://zs-nexus.github.io/Hospital-Index/
 
-Se incluyen únicamente páginas públicas de documentación. La SSW administrativa exige autenticación y localhost no es una URL pública indexable.
+Sitemap enviado: https://zs-nexus.github.io/Hospital-Index/sitemap.xml
 
-Las cuatro URLs tienen canonical propio y no contienen noindex. El robots.txt efectivo está en la raíz del host, no en el subdirectorio Hospital-Index; revisar https://zs-nexus.github.io/robots.txt al desplegar. El archivo local documenta la intención y no sustituye el robots de la raíz.
+Google confirmo las solicitudes individuales para portada, seguridad.html, estandares.html y entrega-local.html. Esto es una solicitud aceptada, no una confirmacion de paginas ya indexadas.
 
-Estado: sitemap preparado; la verificación y el envío en Search Console deben comprobarse en una sesión del propietario. No se asegura indexación solo por publicar un sitemap. La verificación HTML requiere el token real emitido por Google; no inventarlo.
+En la ultima revision de esta entrega, Search Console mostro «No se ha podido obtener» para el sitemap. Se comprobo XML valido con cuatro URLs, HTTP 200, Content-Type application/xml y ausencia de X-Robots-Tag de bloqueo; se reenvio y su lectura queda pendiente. No se oculta el error ni se atribuye una causa no confirmada.
+
+Las cuatro paginas tienen titulo, metadescripcion y canonical propio, sin noindex. El robots efectivo de la raiz https://zs-nexus.github.io/robots.txt respondio 404, sin reglas de bloqueo; el robots del subdirectorio no sustituye al de la raiz del host.
+
+La publicacion comprueba estos elementos con scripts/validar-seo.mjs antes de subir GitHub Pages. La SSW administrativa conserva autenticacion; no se envia localhost, usuarios, sesiones ni bitacoras a Google.
+
+Fuente oficial: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap

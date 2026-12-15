@@ -166,7 +166,47 @@
       "title": "Validar centro de control administrativo y desplegar pantallas nuevas",
       "owner": null,
       "status": "validado_pendiente_actualizacion_local",
-      "reason": "Validación 49304727020 aprobada: 3 pruebas de interfaz, 62 unitarias y 26 de integración; Docker, login, cookie SSO, 32 requisitos y catálogo SEG verificados. Panel preparado en copia local; reconstruir el contenedor con scripts/iniciar-retro.cmd. No acredita aceptación clínica ni integración con todos los consumidores."
+      "reason": "Propuesta v2026-12-14.3: 15 vistas, gestion de cuentas y 23 riesgos. Ejecucion 49384002760 aprobada: 100 pruebas sin omitidas y Docker validado. Requiere comprobar ultima imagen en la PC. Clientes, TLS, RLS y respaldo/restauracion siguen pendientes."
+    },
+    {
+      "id": "SEG-RISK-001",
+      "priority": "P0",
+      "title": "Acordar aislamiento y politicas RLS de la base",
+      "owner": null,
+      "status": "pendiente",
+      "reason": "La propuesta aplica permisos de BD y autorizacion API; no acredita politicas RLS activas. Definir tablas, identidad por conexion, pooling y pruebas antes de habilitarlas."
+    },
+    {
+      "id": "SEG-RISK-002",
+      "priority": "P0",
+      "title": "Validar TLS y URLs reales antes de exponer la SSW",
+      "owner": null,
+      "status": "pendiente",
+      "reason": "Demo en loopback. Confirmar host, certificados, URLs de consumidores y cookies Secure en el despliegue real."
+    },
+    {
+      "id": "SEG-RISK-003",
+      "priority": "P0",
+      "title": "Definir respaldo aislado y probar restauracion",
+      "owner": null,
+      "status": "pendiente",
+      "reason": "Replica y volumen Docker no equivalen a respaldo. Falta evidencia de recuperacion frente a perdida o ransomware."
+    },
+    {
+      "id": "SEG-RISK-004",
+      "priority": "P1",
+      "title": "Aclarar Back attack y el punto 24",
+      "owner": null,
+      "status": "pendiente",
+      "reason": "La lista transcrita contiene 23 riesgos. Back attack no se equipara a backdoor; el numero 24 llego sin descripcion."
+    },
+    {
+      "id": "SP-SEO-001",
+      "priority": "P1",
+      "title": "Comprobar lectura del sitemap y resultado de indexacion",
+      "owner": null,
+      "status": "en_revision",
+      "reason": "Propiedad de Search Console verificada en la cuenta institucional; cuatro solicitudes de indexacion aceptadas. Sitemap enviado pero Google mostro No se ha podido obtener. XML publico comprobado: HTTP 200, application/xml y cuatro URLs; no se declara indexacion completada."
     }
   ],
   "contracts": [

@@ -1,0 +1,3 @@
+Compañeros, ya quedó preparada la SSW de TI y Seguridad con Docker, PostgreSQL primaria/réplica y 15 vistas. Incluye usuarios, roles, permisos, aplicaciones SSO, sesiones, bitácora, incidentes, hallazgos y consulta del proyecto desde Spider; además integramos los 32 requisitos y los 23 riesgos que nos compartieron.
+
+La propuesta pasó 100 pruebas y la validación de Docker. Falta comprobar la última imagen local y conectar las aplicaciones reales de cada equipo, además de cerrar TLS, RLS, respaldos y las pruebas conjuntas. La repo del profesor sigue siendo de solo lectura; el entregable está en Hospital-Index.

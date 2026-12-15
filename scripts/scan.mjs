@@ -17,7 +17,7 @@ export async function scan(root, client=new GitHubClient()) {
     catch {repositories.push(failedRepository(config,old,time));}
   }
   const audit=await readJSON(resolve(root,'config/audit.json'),[]);
-  const snapshot={schemaVersion:1,generatedAt:time,collectionMethod:'github-rest',project,repositories,requirements:linkRequirements(requirements,repositories),coordination,audit,clinicalRoles:await readJSON(resolve(root,'config/roles-departamentales.json'),null)};
+  const snapshot={schemaVersion:1,generatedAt:time,collectionMethod:'github-rest',project,repositories,requirements:linkRequirements(requirements,repositories),coordination,audit,clinicalRoles:await readJSON(resolve(root,'config/roles-departamentales.json'),null),securityRisks:await readJSON(resolve(root,'config/catalogo-riesgos-seguridad.json'),null)};
   await atomicJSON(resolve(root,'docs/data/index.json'),snapshot);
   await writeFile(resolve(root,'docs/STATUS.md'),buildMarkdown(snapshot));
   return snapshot;
