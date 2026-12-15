@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T23:56:01.441Z",
+  "generatedAt": "2026-12-15T00:58:56.096Z",
   "collectionMethod": "github-rest",
   "project": {
     "name": "SILERIO · Hospital Index",
@@ -180,8 +180,8 @@
       "integrationBranch": "features/develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T23:56:01.441Z",
-      "lastAttemptAt": "2026-12-14T23:56:01.441Z",
+      "indexedAt": "2026-12-15T00:58:56.096Z",
+      "lastAttemptAt": "2026-12-15T00:58:56.096Z",
       "branches": [
         {
           "name": "features/develop",
@@ -1614,8 +1614,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T23:56:01.441Z",
-      "lastAttemptAt": "2026-12-14T23:56:01.441Z",
+      "indexedAt": "2026-12-15T00:58:56.096Z",
+      "lastAttemptAt": "2026-12-15T00:58:56.096Z",
       "branches": [
         {
           "name": "develop",
@@ -14548,8 +14548,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T23:56:01.441Z",
-      "lastAttemptAt": "2026-12-14T23:56:01.441Z",
+      "indexedAt": "2026-12-15T00:58:56.096Z",
+      "lastAttemptAt": "2026-12-15T00:58:56.096Z",
       "branches": [
         {
           "name": "develop",
@@ -19987,8 +19987,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T23:56:01.441Z",
-      "lastAttemptAt": "2026-12-14T23:56:01.441Z",
+      "indexedAt": "2026-12-15T00:58:56.096Z",
+      "lastAttemptAt": "2026-12-15T00:58:56.096Z",
       "branches": [
         {
           "name": "develop",
@@ -21628,8 +21628,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T23:56:01.441Z",
-      "lastAttemptAt": "2026-12-14T23:56:01.441Z",
+      "indexedAt": "2026-12-15T00:58:56.096Z",
+      "lastAttemptAt": "2026-12-15T00:58:56.096Z",
       "branches": [
         {
           "name": "develop",
@@ -39689,8 +39689,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T23:56:01.441Z",
-      "lastAttemptAt": "2026-12-14T23:56:01.441Z",
+      "indexedAt": "2026-12-15T00:58:56.096Z",
+      "lastAttemptAt": "2026-12-15T00:58:56.096Z",
       "branches": [
         {
           "name": "develop",
@@ -40906,8 +40906,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T23:56:01.441Z",
-      "lastAttemptAt": "2026-12-14T23:56:01.441Z",
+      "indexedAt": "2026-12-15T00:58:56.096Z",
+      "lastAttemptAt": "2026-12-15T00:58:56.096Z",
       "branches": [
         {
           "name": "develop",
@@ -65368,8 +65368,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T23:56:01.441Z",
-      "lastAttemptAt": "2026-12-14T23:56:01.441Z",
+      "indexedAt": "2026-12-15T00:58:56.096Z",
+      "lastAttemptAt": "2026-12-15T00:58:56.096Z",
       "branches": [
         {
           "name": "develop",
@@ -71289,8 +71289,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T23:56:01.441Z",
-      "lastAttemptAt": "2026-12-14T23:56:01.441Z",
+      "indexedAt": "2026-12-15T00:58:56.096Z",
+      "lastAttemptAt": "2026-12-15T00:58:56.096Z",
       "branches": [
         {
           "name": "develop",
@@ -88969,8 +88969,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-14T23:56:01.441Z",
-      "lastAttemptAt": "2026-12-14T23:56:01.441Z",
+      "indexedAt": "2026-12-15T00:58:56.096Z",
+      "lastAttemptAt": "2026-12-15T00:58:56.096Z",
       "branches": [
         {
           "name": "develop",
@@ -93604,7 +93604,47 @@
         "title": "Validar centro de control administrativo y desplegar pantallas nuevas",
         "owner": null,
         "status": "validado_pendiente_actualizacion_local",
-        "reason": "Validación 49304727020 aprobada: 3 pruebas de interfaz, 62 unitarias y 26 de integración; Docker, login, cookie SSO, 32 requisitos y catálogo SEG verificados. Panel preparado en copia local; reconstruir el contenedor con scripts/iniciar-retro.cmd. No acredita aceptación clínica ni integración con todos los consumidores."
+        "reason": "Propuesta v2026-12-14.3: 15 vistas, gestion de cuentas y 23 riesgos. Ejecucion 49384002760 aprobada: 100 pruebas sin omitidas y Docker validado. Requiere comprobar ultima imagen en la PC. Clientes, TLS, RLS y respaldo/restauracion siguen pendientes."
+      },
+      {
+        "id": "SEG-RISK-001",
+        "priority": "P0",
+        "title": "Acordar aislamiento y politicas RLS de la base",
+        "owner": null,
+        "status": "pendiente",
+        "reason": "La propuesta aplica permisos de BD y autorizacion API; no acredita politicas RLS activas. Definir tablas, identidad por conexion, pooling y pruebas antes de habilitarlas."
+      },
+      {
+        "id": "SEG-RISK-002",
+        "priority": "P0",
+        "title": "Validar TLS y URLs reales antes de exponer la SSW",
+        "owner": null,
+        "status": "pendiente",
+        "reason": "Demo en loopback. Confirmar host, certificados, URLs de consumidores y cookies Secure en el despliegue real."
+      },
+      {
+        "id": "SEG-RISK-003",
+        "priority": "P0",
+        "title": "Definir respaldo aislado y probar restauracion",
+        "owner": null,
+        "status": "pendiente",
+        "reason": "Replica y volumen Docker no equivalen a respaldo. Falta evidencia de recuperacion frente a perdida o ransomware."
+      },
+      {
+        "id": "SEG-RISK-004",
+        "priority": "P1",
+        "title": "Aclarar Back attack y el punto 24",
+        "owner": null,
+        "status": "pendiente",
+        "reason": "La lista transcrita contiene 23 riesgos. Back attack no se equipara a backdoor; el numero 24 llego sin descripcion."
+      },
+      {
+        "id": "SP-SEO-001",
+        "priority": "P1",
+        "title": "Comprobar lectura del sitemap y resultado de indexacion",
+        "owner": null,
+        "status": "en_revision",
+        "reason": "Propiedad de Search Console verificada en la cuenta institucional; cuatro solicitudes de indexacion aceptadas. Sitemap enviado pero Google mostro No se ha podido obtener. XML publico comprobado: HTTP 200, application/xml y cuatro URLs; no se declara indexacion completada."
       }
     ],
     "contracts": [
@@ -93928,6 +93968,201 @@
         38
       ],
       "note": "Las listas anteriores son históricas; el contrato publicado declara 40 roles en 11 módulos."
+    }
+  },
+  "securityRisks": {
+    "version": 1,
+    "fuente": "Lista de 23 riesgos transcrita por el coordinador el 14 de diciembre de 2026.",
+    "alcance": "Evaluacion de alcance del modulo SEG y la propuesta local. No es un escaneo ni certificacion del hospital completo.",
+    "items": [
+      {
+        "numero": 1,
+        "codigo": "API_KEY",
+        "nombre": "API key expuesta",
+        "estado": "Control parcial",
+        "control": "El paquete excluye .env y claves privadas; los secretos de cliente se muestran una sola vez y no aparecen en listados.",
+        "pendiente": "Revisar historial de las repos y gestores de secretos; rotar cualquier credencial realmente filtrada."
+      },
+      {
+        "numero": 2,
+        "codigo": "PHISHING",
+        "nombre": "Phishing",
+        "estado": "Pendiente de validación",
+        "control": "El inicio de sesión central evita que cada módulo mantenga contraseñas propias.",
+        "pendiente": "Faltan política de verificación de enlaces, capacitación y decisión de MFA; SSO no elimina phishing."
+      },
+      {
+        "numero": 3,
+        "codigo": "TROYANO",
+        "nombre": "Caballo de Troya",
+        "estado": "Fuera del control exclusivo de la SSW",
+        "control": "La aplicación no instala ni ejecuta programas de los repos al indexar.",
+        "pendiente": "Validar protección del equipo, procedencia de binarios y permisos del entorno; no certificarlo desde la pantalla."
+      },
+      {
+        "numero": 4,
+        "codigo": "SQLI",
+        "nombre": "Inyección SQL",
+        "estado": "Control parcial",
+        "control": "EF Core parametriza las consultas; los comandos nuevos usan SQL constante o interpolación parametrizada y validan entradas.",
+        "pendiente": "Ejecutar pruebas específicas por endpoint y por módulo, con evidencia en un entorno autorizado."
+      },
+      {
+        "numero": 5,
+        "codigo": "PROMPT_INJECTION",
+        "nombre": "Prompt injection",
+        "estado": "Control parcial",
+        "control": "Spider indexa evidencia; no ejecuta instrucciones de los archivos ni es un agente de programación.",
+        "pendiente": "Tratar documentos y código como datos no confiables al llevarlos a un chat; revisar cualquier acción propuesta por ese contenido."
+      },
+      {
+        "numero": 6,
+        "codigo": "DOS",
+        "nombre": "DDoS",
+        "estado": "Control parcial",
+        "control": "Existen límites globales y de login; pruebas unitarias comprueban HTTP 429 y Retry-After.",
+        "pendiente": "Validar capacidad y protección en proxy/red. Rate limiting local no certifica resistencia a DDoS."
+      },
+      {
+        "numero": 7,
+        "codigo": "BACK_ATTACK",
+        "nombre": "Back attack",
+        "estado": "Término por aclarar",
+        "control": "Se conserva exactamente el término entregado por el equipo.",
+        "pendiente": "Solicitar al profesor definición y criterio de aceptación; no sustituirlo por backdoor ni adivinar el ataque."
+      },
+      {
+        "numero": 8,
+        "codigo": "BACKDOOR",
+        "nombre": "Backdoor",
+        "estado": "Pendiente de validación",
+        "control": "La propuesta conserva trazabilidad por SHA y pruebas de autorización.",
+        "pendiente": "Revisar rutas ocultas, dependencias, cuentas privilegiadas y cambios de código; no se ha auditado todo el hospital."
+      },
+      {
+        "numero": 9,
+        "codigo": "BUCKET_PUBLICO",
+        "nombre": "Bucket público",
+        "estado": "Inventario pendiente",
+        "control": "El entregable local usa PostgreSQL y volúmenes Docker; no configura almacenamiento de pacientes en buckets.",
+        "pendiente": "Inventariar almacenamiento de cada equipo y verificar permisos si existen buckets. El sitio público solo contiene documentación técnica."
+      },
+      {
+        "numero": 10,
+        "codigo": "FUGA_DATOS",
+        "nombre": "Fuga de datos",
+        "estado": "Control parcial",
+        "control": "Los endpoints administrativos exigen SEG_ADMIN; los listados excluyen hashes y secretos. Spider excluye bases y datos de pacientes.",
+        "pendiente": "Revisar datos y logs de cada consumidor, exportaciones, política de conservación y acceso mínimo."
+      },
+      {
+        "numero": 11,
+        "codigo": "ROBO_COOKIES",
+        "nombre": "Robo de cookies",
+        "estado": "Control parcial",
+        "control": "La cookie central es HttpOnly, SameSite=Lax y Secure cuando se usa HTTPS; la sesión se consulta en la BD.",
+        "pendiente": "Exigir HTTPS en la URL real y verificar navegadores, equipos y flujos de cierre. HttpOnly no evita todo secuestro de sesión."
+      },
+      {
+        "numero": 12,
+        "codigo": "BUG",
+        "nombre": "Bug",
+        "estado": "Control parcial",
+        "control": "La propuesta tiene pruebas de interfaz, unitarias e integración y errores HTTP normalizados.",
+        "pendiente": "Mantener revisión y pruebas de regresión; las pruebas aprobadas no demuestran ausencia de defectos."
+      },
+      {
+        "numero": 13,
+        "codigo": "PASSWORD_DEBIL",
+        "nombre": "Contraseña débil",
+        "estado": "Control parcial",
+        "control": "Alta y restablecimiento validan longitud de 12 a 256 caracteres; hash y bloqueo por intentos ya forman parte del módulo.",
+        "pendiente": "Acordar rechazo de contraseñas comunes, recuperación y MFA. La longitud no demuestra fortaleza por sí sola."
+      },
+      {
+        "numero": 14,
+        "codigo": "SECUESTRO_SESION",
+        "nombre": "Secuestro de sesión",
+        "estado": "Control parcial",
+        "control": "SSO usa PKCE S256, URIs exactas y sesiones revocables. SEG revisa estado y roles de personas en cada JWT.",
+        "pendiente": "Acordar revocación en consumidores; los JWT externos y los emitidos antes de restablecer contraseña no se invalidan automáticamente."
+      },
+      {
+        "numero": 15,
+        "codigo": "RANSOMWARE",
+        "nombre": "Ransomware",
+        "estado": "Pendiente de validación operativa",
+        "control": "Los volúmenes conservan datos entre reinicios; esto no constituye un respaldo.",
+        "pendiente": "Definir copias aisladas, permisos mínimos y una prueba real de restauración. Validar protección del host."
+      },
+      {
+        "numero": 16,
+        "codigo": "MITM",
+        "nombre": "Man in the middle",
+        "estado": "Pendiente para despliegue real",
+        "control": "La demo escucha en loopback; el contrato usa validación de firma RS256.",
+        "pendiente": "Configurar y comprobar TLS, certificados y URLs HTTPS antes de exponer el servicio a la red. La firma JWT no cifra el tráfico."
+      },
+      {
+        "numero": 17,
+        "codigo": "CLICKJACKING",
+        "nombre": "Clickjacking",
+        "estado": "Control implementado con prueba",
+        "control": "La librería emite X-Frame-Options DENY y una política CSP; las pruebas verifican cabeceras.",
+        "pendiente": "Comprobar las mismas cabeceras en el proxy y en los módulos consumidores."
+      },
+      {
+        "numero": 18,
+        "codigo": "BOTS",
+        "nombre": "Bots",
+        "estado": "Control parcial",
+        "control": "Hay rate limiting y bloqueo por intentos; se validan con pruebas locales.",
+        "pendiente": "Definir detección y respuesta en producción, revisar falsos positivos y evitar afirmar protección completa."
+      },
+      {
+        "numero": 19,
+        "codigo": "PAQUETE_INFECTADO",
+        "nombre": "Paquete infectado",
+        "estado": "Control parcial",
+        "control": "El frontend conserva lockfile; CI instala dependencias sin scripts y comprueba la compilación publicada.",
+        "pendiente": "Revisar dependencias de todo el hospital, alertas y procedencia; una versión fijada no garantiza que sea segura."
+      },
+      {
+        "numero": 20,
+        "codigo": "ADMIN_SIN_PASSWORD",
+        "nombre": "Admin sin contraseña",
+        "estado": "Control implementado con prueba",
+        "control": "Bootstrap local usa contraseña generada y las altas/restablecimientos rechazan contraseñas vacías o cortas.",
+        "pendiente": "Verificar configuración real antes de entregar; no publicar credenciales ni crear administradores de compañeros automáticamente."
+      },
+      {
+        "numero": 21,
+        "codigo": "SIN_RLS",
+        "nombre": "Base de datos sin RLS",
+        "estado": "Pendiente de diseño y aceptación",
+        "control": "La BD aplica roles mínimos, esquema, claves y restricciones; la autorización actual está en la API.",
+        "pendiente": "No hay evidencia de políticas RLS activadas en esta propuesta. Acordar identidad, tablas y políticas; activarlas sin contexto de conexión puede bloquear el login o filtrar datos por el pool."
+      },
+      {
+        "numero": 22,
+        "codigo": "SUPLANTACION",
+        "nombre": "Suplantación",
+        "estado": "Control parcial",
+        "control": "JWT exige firma RS256, emisor, audiencia, expiración y roles; SSO usa cliente registrado y retorno exacto.",
+        "pendiente": "Verificar identidad de personal y pruebas entre consumidores; acordar MFA y controles para cuentas comprometidas."
+      },
+      {
+        "numero": 23,
+        "codigo": "ZERO_DAY",
+        "nombre": "Zero-day",
+        "estado": "Riesgo residual",
+        "control": "Pruebas, revisión de dependencias y límites de acceso reducen superficie.",
+        "pendiente": "Mantener actualizaciones y respuesta a incidentes. No puede certificarse ausencia de vulnerabilidades desconocidas."
+      }
+    ],
+    "punto24": {
+      "estado": "sin_definir",
+      "nota": "El coordinador entrego el numero 24 sin descripcion; no se inventa su contenido."
     }
   }
 }
