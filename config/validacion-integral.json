@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "2026-12-15.1",
-  "status": "validado_ci_pendiente_actualizacion_local_e_integraciones",
+  "status": "validado_ci_y_local_integraciones_pendientes",
   "validatedAt": "2026-12-15T13:59:25Z",
   "implementationCommit": "15ab18cf0db61b6c167c3a46b62a630940d71e3f",
   "sourceBase": "d5b78275b19212cdd0fac759dc00d05ce9090915",
@@ -36,10 +36,24 @@
     "Archivo de codigo excluye secretos y datos locales"
   ],
   "limits": [
-    "Actualizacion del contenedor de la PC pendiente de ejecutar el lanzador",
     "Integraciones clinicas reales y aceptacion de Silerio pendientes",
     "Dominio TLS, clientes y permisos reales por confirmar",
     "Modelo RLS, revocacion entre consumidores y contrato de eventos QX pendientes",
-    "Copia externa y respaldo separado de llaves RSA/SSO pendientes"
-  ]
+    "Copia externa y respaldo separado de llaves RSA/SSO pendientes",
+    "Acceso privado del equipo pendiente de Tailscale, identidades, politica y prueba remota"
+  ],
+  "localVerification": {
+    "verifiedAt": "2026-12-15T16:30:07.427Z",
+    "version": "2026-12-15.1",
+    "health": "Healthy",
+    "primary": "Healthy",
+    "replica": "Healthy",
+    "requirements": 32,
+    "risks": 23,
+    "roles": 40,
+    "permissions": 16,
+    "spiderRepositories": 11,
+    "integrationAudit": true,
+    "documentRepositories": 1
+  }
 }

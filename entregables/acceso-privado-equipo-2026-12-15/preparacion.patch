@@ -1,0 +1,181 @@
+diff --git a/docs/ACCESO_PRIVADO_EQUIPO.md b/docs/ACCESO_PRIVADO_EQUIPO.md
+new file mode 100644
+index 0000000..02b1d19
+--- /dev/null
++++ b/docs/ACCESO_PRIVADO_EQUIPO.md
+@@ -0,0 +1,19 @@
++# Acceso privado para cuatro personas
++
++Estado: preparado; pendiente de instalar/iniciar sesion en Tailscale, confirmar los cuatro correos y verificar la politica efectiva. Todavia no existe un enlace privado validado.
++
++La SSW 2026-12-15.1 funciona en 127.0.0.1:18080. La conexion de los companeros se prepara con Tailscale Serve por HTTPS. Cada persona instala Tailscale y usa su propia cuenta. El propietario mantiene encendidos PC, Docker y Tailscale. No necesita abrir puertos del router.
++
++## Preparacion
++
++1. Instalar desde https://tailscale.com/download/windows e iniciar sesion. El propietario debe completar la autorizacion de Windows y el inicio de sesion.
++2. Confirmar los cuatro correos. No compartir la contrasena bootstrap ni crear administradores por inferencia.
++3. Ejecutar `scripts/preparar-acceso-equipo.ps1 -Correos correo1,correo2,correo3,correo4` en PowerShell 7. Genera una politica candidata privada bajo secretos/acceso-equipo; no activa conexiones ni envia invitaciones.
++4. Revisar en la consola Tailscale la politica completa. El candidato permite solo los cuatro correos hacia TCP 443 de este nodo y no expone PostgreSQL, RDP ni el puerto local 18080. Las reglas son aditivas: conservar una regla amplia anterior puede permitir accesos no deseados. No reemplazar la politica de una red existente sin revisar sus otros servicios.
++5. Despues de verificar la politica, configurar HTTPS/proxy y cuentas individuales de la SSW. Para ver avances no se debe entregar la cuenta bootstrap; falta confirmar identidades y permisos de lectura. Actualmente el panel administrativo exige SEG_ADMIN.
++6. Activar Serve unicamente despues de esas verificaciones. La sintaxis documentada es `tailscale serve --bg --https=443 http://127.0.0.1:18080`; primero revisar Serve existente para no reemplazar servicios ajenos. No activar Funnel, que publica el servicio en Internet.
++7. Comprobar desde otro dispositivo autorizado: certificado HTTPS valido, login propio y lectura permitida. Comprobar tambien rechazo sin autorizacion y ausencia de acceso a otros puertos. El enlace por si solo no otorga acceso.
++
++La URL real se obtiene del nodo conectado y de Serve; no se inventa una direccion ts.net. Para una disponibilidad continua se necesitara despues un servidor encendido, porque el servicio local depende de la PC.
++
++Referencias oficiales: https://tailscale.com/docs/reference/tailscale-cli/serve y https://tailscale.com/docs/features/sharing .
+diff --git a/scripts/compilar-retro-reintentos.ps1 b/scripts/compilar-retro-reintentos.ps1
+new file mode 100644
+index 0000000..63fb61d
+--- /dev/null
++++ b/scripts/compilar-retro-reintentos.ps1
+@@ -0,0 +1,25 @@
++#Requires -Version 7
++function Compilar-RetroConReintentos {
++    param([ValidateRange(0,10)][int]$EsperaSegundos=2)
++    $PSNativeCommandUseErrorActionPreference=$false
++    foreach($intento in 1..3){
++        # Compilar antes de recrear servicios; un fallo de red conserva el despliegue actual.
++        Write-Host "Compilando Seguridad: intento $intento de 3."
++        $salida=[Collections.Generic.List[string]]::new()
++        & docker compose -p silerio-seguridad-retro --progress plain build 2>&1 | ForEach-Object {
++            $linea=$_.ToString()
++            $salida.Add($linea)
++            Write-Host $linea
++        }
++        $codigo=$LASTEXITCODE
++        if($codigo -eq 0){return}
++        $texto=$salida -join "`n"
++        $conexion=$texto -match '(?i)failed to do request|https?://|TLS handshake|dial tcp|proxyconnect tcp'
++        $transitorio=$texto -match '(?i)\bEOF\b|TLS handshake timeout|i/o timeout|connection reset|temporary failure in name resolution|no such host|context deadline exceeded|Client.Timeout|502 Bad Gateway|503 Service Unavailable'
++        if(-not ($conexion -and $transitorio) -or $intento -eq 3){
++            throw 'No se completo la compilacion. No se ejecuta la actualizacion de contenedores. Revise el error anterior; no borre volumenes ni .env.'
++        }
++        Write-Host "Conexion interrumpida durante la compilacion. Reintento $($intento+1) de 3."
++        Start-Sleep -Seconds ($EsperaSegundos*$intento)
++    }
++}
+diff --git a/scripts/politica-acceso-equipo.ps1 b/scripts/politica-acceso-equipo.ps1
+new file mode 100644
+index 0000000..d35d9b0
+--- /dev/null
++++ b/scripts/politica-acceso-equipo.ps1
+@@ -0,0 +1,16 @@
++#Requires -Version 7
++function Nueva-PoliticaEquipo {
++    param([string[]]$Correos,[string]$IpServidor)
++    $correosNormalizados=@($Correos | ForEach-Object {$_.Trim().ToLowerInvariant()} | Sort-Object -Unique)
++    if($Correos.Count -ne 4 -or $correosNormalizados.Count -ne 4){throw 'Se requieren exactamente cuatro correos distintos: propietario y tres companeros.'}
++    foreach($correo in $correosNormalizados){if($correo -notmatch '^[a-z0-9.!#$%&''*+/=?^_`{|}~-]+@[a-z0-9.-]+\.[a-z]{2,}$'){throw 'Correo no valido.'}}
++    $ip=$null
++    if(-not [Net.IPAddress]::TryParse($IpServidor,[ref]$ip) -or $ip.AddressFamily -ne [Net.Sockets.AddressFamily]::InterNetwork){throw 'Se necesita la IPv4 real del nodo Tailscale.'}
++    $bytes=$ip.GetAddressBytes()
++    if($bytes[0] -ne 100 -or $bytes[1] -lt 64 -or $bytes[1] -gt 127){throw 'El servidor debe usar una direccion de la red 100.64.0.0/10.'}
++    return [ordered]@{
++        groups=@{'group:silerio-equipo'=$correosNormalizados}
++        grants=@(@{src=@('group:silerio-equipo');dst=@($ip.ToString());ip=@('tcp:443')})
++        tests=@(@{src=$correosNormalizados[0];accept=@("${IpServidor}:443");deny=@("${IpServidor}:18080","${IpServidor}:15433","${IpServidor}:15434","${IpServidor}:3389")})
++    }
++}
+diff --git a/scripts/preparar-acceso-equipo.ps1 b/scripts/preparar-acceso-equipo.ps1
+new file mode 100644
+index 0000000..b5c50d8
+--- /dev/null
++++ b/scripts/preparar-acceso-equipo.ps1
+@@ -0,0 +1,21 @@
++#Requires -Version 7
++[CmdletBinding()]
++param([Parameter(Mandatory)][string[]]$Correos)
++$ErrorActionPreference='Stop'
++. (Join-Path $PSScriptRoot 'politica-acceso-equipo.ps1')
++$rutaTailscale=Join-Path $env:ProgramFiles 'Tailscale/tailscale.exe'
++if(-not (Test-Path -LiteralPath $rutaTailscale)){throw 'Instale Tailscale desde https://tailscale.com/download/windows e inicie sesion con su propia cuenta.'}
++$json=& $rutaTailscale status --json
++if($LASTEXITCODE -ne 0){throw 'No se pudo consultar Tailscale.'}
++$estado=$json | ConvertFrom-Json
++if($estado.BackendState -ne 'Running' -or -not $estado.Self.Online){throw 'Tailscale debe estar conectado antes de preparar el acceso.'}
++$ipv4=@($estado.Self.TailscaleIPs | Where-Object {$_ -match '^100\.'}) | Select-Object -First 1
++$politica=Nueva-PoliticaEquipo -Correos $Correos -IpServidor $ipv4
++$raiz=Split-Path $PSScriptRoot -Parent
++$carpeta=Join-Path $raiz 'secretos/acceso-equipo'
++New-Item -ItemType Directory -Path $carpeta -Force | Out-Null
++$ruta=Join-Path $carpeta 'politica-candidata.json'
++$politica | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath $ruta -Encoding utf8NoBOM
++Write-Host "Politica candidata guardada en $ruta. No se modifico la red ni se activo Serve."
++Write-Host 'Revisar las reglas existentes en la consola Tailscale: una regla permisiva previa anularia esta restriccion.'
++Write-Host 'Antes de activar el enlace hay que verificar la politica efectiva, HTTPS, cuentas de la SSW y acceso desde un segundo dispositivo.'
+diff --git a/scripts/preparar-retro-local.ps1 b/scripts/preparar-retro-local.ps1
+index 9570167..a3b8030 100644
+--- a/scripts/preparar-retro-local.ps1
++++ b/scripts/preparar-retro-local.ps1
+@@ -2,6 +2,7 @@
+ param([switch]$Iniciar, [switch]$SoloBD)
+ $ErrorActionPreference = 'Stop'
+ . (Join-Path $PSScriptRoot 'obtener-url-retro.ps1')
++. (Join-Path $PSScriptRoot 'compilar-retro-reintentos.ps1')
+ $raizProyecto = Split-Path $PSScriptRoot -Parent
+ Push-Location $raizProyecto
+ try {
+@@ -33,7 +34,10 @@ try {
+     & docker info --format '{{.ServerVersion}}'
+     if ($LASTEXITCODE -ne 0) { throw 'Motor Docker inaccesible desde esta sesión. La base NO se inició.' }
+     if ($SoloBD) { & docker compose -p silerio-seguridad-retro up -d --wait db-primaria db-replica }
+-    else { & docker compose -p silerio-seguridad-retro up -d --build --wait }
++    else {
++        Compilar-RetroConReintentos
++        & docker compose -p silerio-seguridad-retro up -d --no-build --wait
++    }
+     if ($LASTEXITCODE -ne 0) { throw 'Compose no terminó correctamente. Consulte docker compose -p silerio-seguridad-retro logs.' }
+     & docker compose -p silerio-seguridad-retro exec -T db-primaria psql -U postgres -d hospital_seguridad -v ON_ERROR_STOP=1 -c 'SELECT count(*) AS modulos FROM seguridad.modulo;'
+     if ($LASTEXITCODE -ne 0) { throw 'No se verificó el catálogo. Si el volumen ya existía, aplique migraciones; no borre datos.' }
+diff --git a/scripts/probar-politica-equipo.ps1 b/scripts/probar-politica-equipo.ps1
+new file mode 100644
+index 0000000..5b29bad
+--- /dev/null
++++ b/scripts/probar-politica-equipo.ps1
+@@ -0,0 +1,14 @@
++#Requires -Version 7
++$ErrorActionPreference='Stop'
++. (Join-Path $PSScriptRoot 'politica-acceso-equipo.ps1')
++$correos=@('responsable@example.test','uno@example.test','dos@example.test','tres@example.test')
++$politica=Nueva-PoliticaEquipo -Correos $correos -IpServidor '100.64.0.10'
++if($politica.grants.Count -ne 1 -or $politica.grants[0].ip[0] -ne 'tcp:443' -or $politica.grants[0].dst[0] -ne '100.64.0.10' -or $politica.groups['group:silerio-equipo'].Count -ne 4){throw 'Politica mas amplia que la solicitada.'}
++$casos=@(
++    @{Correos=@('uno@example.test','uno@example.test','dos@example.test','tres@example.test');IpServidor='100.64.0.10'},
++    @{Correos=$correos;IpServidor='192.168.1.10'},
++    @{Correos=$correos;IpServidor='100.128.0.10'},
++    @{Correos=@('sin-correo','uno@example.test','dos@example.test','tres@example.test');IpServidor='100.64.0.10'}
++)
++foreach($caso in $casos){$rechazado=$false;try{Nueva-PoliticaEquipo @caso | Out-Null}catch{$rechazado=$true};if(-not $rechazado){throw 'Se acepto una configuracion invalida.'}}
++Write-Host 'Cinco casos de politica de acceso comprobados; no se modifico la red.'
+diff --git a/scripts/probar-reintentos-compilacion.ps1 b/scripts/probar-reintentos-compilacion.ps1
+new file mode 100644
+index 0000000..6bbb3cb
+--- /dev/null
++++ b/scripts/probar-reintentos-compilacion.ps1
+@@ -0,0 +1,26 @@
++#Requires -Version 7
++$ErrorActionPreference='Stop'
++. (Join-Path $PSScriptRoot 'compilar-retro-reintentos.ps1')
++# Docker simulado solo dentro de este script; no se accede a servicios ni volumenes.
++function docker {
++    $script:llamadas++
++    $respuesta=$script:respuestas[[Math]::Min($script:llamadas-1,$script:respuestas.Count-1)]
++    $global:LASTEXITCODE=$respuesta.codigo
++    Write-Output $respuesta.texto
++}
++function Caso($Nombre,$Respuestas,$Esperadas,$DebeFallar){
++    $script:respuestas=$Respuestas;$script:llamadas=0;$fallo=$false
++    try {Compilar-RetroConReintentos -EsperaSegundos 0} catch {$fallo=$true}
++    if($script:llamadas -ne $Esperadas -or $fallo -ne $DebeFallar){throw "Caso fallido: $Nombre"}
++    Write-Host "Correcto: $Nombre"
++}
++$ok=@{codigo=0;texto='Build completed'}
++$eof=@{codigo=1;texto='failed to do request: Head https://mcr.microsoft.com/v2/dotnet/sdk/manifests/10.0: EOF'}
++$errorCodigo=@{codigo=1;texto='Program.cs(4): error CS1002: ; expected'}
++$timeout=@{codigo=1;texto='failed to do request: TLS handshake timeout'}
++Caso 'exito sin repetir' @($ok) 1 $false
++Caso 'EOF recuperable' @($eof,$ok) 2 $false
++Caso 'error de codigo no se reintenta' @($errorCodigo,$ok) 1 $true
++Caso 'EOF persistente se detiene tras tres intentos' @($eof) 3 $true
++Caso 'timeout recuperable' @($timeout,$ok) 2 $false
++Write-Host 'Cinco casos de reintento comprobados sin ejecutar Docker.'

@@ -1,0 +1,34 @@
+name: Validar preparacion de acceso privado
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['entregables/acceso-privado-equipo-2026-12-15/**', '.github/workflows/acceso-equipo.yml']
+permissions:
+  contents: read
+jobs:
+  preparacion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Aplicar propuestas aisladas sobre la fuente de lectura
+        run: |
+          curl --fail --retry 2 --output /tmp/seguridad-base.patch https://raw.githubusercontent.com/zS-Nexus/Hospital-Index/62d095e4c99fd448e4ce8517ae3e833d28ace337/entregables/seguridad-integral-2026-12-15/seguridad-integral.patch
+          git clone --no-checkout https://github.com/ITD-CoordinacionCC/TAIH_Seguridad.git trabajo-acceso
+          git -C trabajo-acceso remote set-url --push origin DISABLED_READ_ONLY
+          git -C trabajo-acceso checkout --detach d5b78275b19212cdd0fac759dc00d05ce9090915
+          git -C trabajo-acceso apply /tmp/seguridad-base.patch
+          git -C trabajo-acceso apply --check ../entregables/acceso-privado-equipo-2026-12-15/preparacion.patch
+          git -C trabajo-acceso apply ../entregables/acceso-privado-equipo-2026-12-15/preparacion.patch
+      - name: Probar reintentos y politica sin activar servicios
+        shell: pwsh
+        working-directory: trabajo-acceso
+        run: |
+          ./scripts/probar-reintentos-compilacion.ps1
+          ./scripts/probar-politica-equipo.ps1
+          $tokens=$null; $errores=$null
+          [System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path ./scripts/preparar-acceso-equipo.ps1),[ref]$tokens,[ref]$errores) | Out-Null
+          if($errores.Count){throw 'Sintaxis invalida en la preparacion de acceso'}

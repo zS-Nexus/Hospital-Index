@@ -165,8 +165,8 @@
       "priority": "P0",
       "title": "Validar centro de control administrativo y desplegar pantallas nuevas",
       "owner": null,
-      "status": "validado_ci_actualizacion_local_pendiente",
-      "reason": "Entrega 2026-12-15.1 validada en ejecucion 49556793236: 105 tests, Docker, login, once UUID, cifrado y restauracion aislada. La PC conserva la version previa hasta ejecutar el lanzador; integraciones y aceptacion pendientes."
+      "status": "validado_local_integraciones_pendientes",
+      "reason": "SSW 2026-12-15.1 comprobada en la PC: API, primaria/replica saludables, 32 requisitos, 23 riesgos, 40 roles, 16 permisos y once repos con auditoria. Evidencia CI 49556793236. Integracion clinica pendiente."
     },
     {
       "id": "SEG-RISK-001",
@@ -247,6 +247,14 @@
       "owner": null,
       "status": "pendiente_acuerdo",
       "reason": "Cifrado y restauracion aislada comprobados en CI; falta copia externa, respaldo separado de llaves RSA/SSO, retencion, responsables y RPO/RTO."
+    },
+    {
+      "id": "SEG-ACCESO-EQUIPO",
+      "priority": "P1",
+      "title": "Activar acceso privado de cuatro personas desde Internet",
+      "owner": null,
+      "status": "preparado_pendiente_identidades",
+      "reason": "Propuesta Tailscale Serve y politica candidata preparadas, sin activar red. Faltan instalacion/login, cuatro correos, politica efectiva, cuentas individuales y prueba desde otro dispositivo."
     }
   ],
   "contracts": [
