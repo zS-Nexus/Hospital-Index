@@ -1686,10 +1686,10 @@ index 0000000..93a0981
 +} finally { $valores=$null; $body=$null; $login=$null; $headers=$null; Pop-Location }
 diff --git a/scripts/crear-respaldo.ps1 b/scripts/crear-respaldo.ps1
 new file mode 100644
-index 0000000..0cd038f
+index 0000000..49eeaad
 --- /dev/null
 +++ b/scripts/crear-respaldo.ps1
-@@ -0,0 +1,34 @@
+@@ -0,0 +1,37 @@
 +#Requires -Version 7.4
 +[CmdletBinding()]
 +param([string]$Directorio=(Join-Path (Split-Path $PSScriptRoot -Parent) 'respaldos'),[securestring]$Clave)
@@ -1703,8 +1703,11 @@ index 0000000..0cd038f
 +$contenedor=$null;$datos=$null
 +Push-Location (Split-Path $PSScriptRoot -Parent)
 +try{
-+    $contenedor=(& docker compose -p silerio-seguridad-retro ps -q db-primaria | Select-Object -First 1)
-+    if($LASTEXITCODE -ne 0 -or -not $contenedor){throw 'No se pudo localizar la primaria local de Seguridad.'}
++    # Esperar a que Docker termine antes de seleccionar la primera linea.
++    $contenedores=@(& docker compose -p silerio-seguridad-retro ps -q db-primaria)
++    $codigoDocker=$LASTEXITCODE
++    $contenedor=$contenedores | Select-Object -First 1
++    if($codigoDocker -ne 0 -or -not $contenedor){throw 'No se pudo localizar la primaria local de Seguridad.'}
 +    & docker compose -p silerio-seguridad-retro exec -T db-primaria pg_dump -U postgres -d hospital_seguridad --format=custom --no-password --file=$remoto
 +    if($LASTEXITCODE -ne 0){throw 'Fallo pg_dump. No se genero un respaldo valido.'}
 +    & docker cp "${contenedor}:$remoto" $plano | Out-Null
