@@ -165,8 +165,8 @@
       "priority": "P0",
       "title": "Validar centro de control administrativo y desplegar pantallas nuevas",
       "owner": null,
-      "status": "validado_pendiente_actualizacion_local",
-      "reason": "Propuesta v2026-12-14.3: 15 vistas, gestion de cuentas y 23 riesgos. Ejecucion 49384002760 aprobada: 100 pruebas sin omitidas y Docker validado. Requiere comprobar ultima imagen en la PC. Clientes, TLS, RLS y respaldo/restauracion siguen pendientes."
+      "status": "validado_local_integraciones_pendientes",
+      "reason": "Revision 2026-12-14.3 comprobada por HTTP: 15 vistas implementadas, 32 requisitos, 23 riesgos, 40 roles y 16 permisos; primaria/replica Healthy. Spider devuelve 10 repos. Ejecucion 49384002760 aprobada con 100 pruebas y Docker. No hay aplicaciones externas registradas; faltan conexiones, TLS, RLS, respaldo/restauracion y aceptacion conjunta."
     },
     {
       "id": "SEG-RISK-001",

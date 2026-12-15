@@ -27,6 +27,20 @@
     "Catalogo idempotente de 16 permisos SEG, 11 modulos UUID y 32 requisitos",
     "PostgreSQL 16 y Docker con primaria/replica saludables; login y cookie SSO"
   ],
-  "localDeployment": "El coordinador reporto reconstruccion correcta. El catalogo de 23 riesgos se agrego despues y requiere revision 2026-12-14.3. Pendiente comprobar esa ultima revision en su PC.",
-  "scope": "Quince vistas implementadas. Las pruebas no certifican aceptacion total de los 32 requisitos, resistencia a todos los ataques, RLS, TLS de produccion ni integracion clinica completa."
+  "localDeployment": "Revision 2026-12-14.3 comprobada por HTTP en la PC: 32 requisitos, 23 riesgos, 40 roles, 16 permisos; primaria y replica Healthy. Consulta Spider devuelve 10 repos. Aplicaciones externas registradas: 0.",
+  "scope": "Quince vistas implementadas. Las pruebas no certifican aceptacion total de los 32 requisitos, resistencia a todos los ataques, RLS, TLS de produccion ni integracion clinica completa.",
+  "localVerification": {
+    "verified": true,
+    "version": "2026-12-14.3",
+    "requirements": 32,
+    "risks": 23,
+    "roles": 40,
+    "permissions": 16,
+    "primary": "Healthy",
+    "replica": "Healthy",
+    "spiderRepositories": 10,
+    "externalApplications": 0,
+    "interfaceRiskView": true,
+    "manualFindingsRegistration": true
+  }
 }
