@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T07:27:11.344Z",
+  "generatedAt": "2026-12-16T07:35:36.036Z",
   "collectionMethod": "github-rest",
   "project": {
     "name": "SILERIO · Hospital Index",
@@ -191,8 +191,8 @@
       "integrationBranch": "features/develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [
         {
           "name": "features/develop",
@@ -1625,8 +1625,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [
         {
           "name": "develop",
@@ -14559,8 +14559,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [
         {
           "name": "develop",
@@ -19998,8 +19998,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [
         {
           "name": "develop",
@@ -21639,8 +21639,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [
         {
           "name": "chore/estado-servicios",
@@ -49018,8 +49018,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [
         {
           "name": "develop",
@@ -50235,8 +50235,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [
         {
           "name": "develop",
@@ -74697,8 +74697,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [
         {
           "name": "develop",
@@ -80618,8 +80618,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [
         {
           "name": "develop",
@@ -98298,8 +98298,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [
         {
           "name": "develop",
@@ -102224,8 +102224,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [
         {
           "name": "develop",
@@ -113353,6 +113353,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/AuthController.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Credenciales válidas de una cuenta activa permiten entrar; los errores no revelan si existe el usuario.",
+        "evidence": "Login válido, inválido y cuenta bloqueada; auditoría sin contraseñas."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113370,6 +113375,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Auth/JwtTokenIssuer.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Emitir JWT RS256 con emisor, audiencia, expiración e identidades autorizadas, sin exponer la llave privada.",
+        "evidence": "Inspección de claims y validación con JWKS y cuentas sintéticas."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113387,6 +113397,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/src/TAIH.Seguridad.Api/Program.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Rechazar firma alterada, emisor o audiencia incorrectos y expiración; autorizar por recurso en servidor.",
+        "evidence": "Matriz 200/401/403 con tokens de laboratorio."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113405,6 +113420,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/docs/INTEGRACION_SEGURIDAD.md"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Validar expiración y acordar renovación y revocación sin reutilizar credenciales invalidadas.",
+        "evidence": "Reloj controlado y pruebas del mecanismo de renovación acordado."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113422,6 +113442,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Invalidar la sesión central al salir; comprobar por separado la revocación de JWT en cada consumidor.",
+        "evidence": "Logout central y tiempo de propagación en consumidores, aún por acordar."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113440,6 +113465,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/RolesController.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Solo administradores autorizados modifican roles y permisos; rechazar referencias y cruces de módulo inválidos.",
+        "evidence": "Actor SEG_ADMIN, otro rol, IDs inexistentes y permisos de otro módulo."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113458,6 +113488,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Alta con UUID de personal confirmado y nombre único; proteger contraseña y no devolver hashes.",
+        "evidence": "Alta sintética, duplicado y respuesta sin campos secretos."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113475,6 +113510,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Asignar únicamente roles existentes autorizados por la matriz acordada y auditar el cambio.",
+        "evidence": "Comparación antes/después, rol inexistente y actor sin permiso."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113492,6 +113532,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Reemplazar roles sin conservar asignaciones retiradas; acordar efecto en tokens ya emitidos.",
+        "evidence": "Roles antes/después y comprobación de revocación en consumidores."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113509,6 +113554,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Paginar usuarios y roles respetando el alcance departamental acordado para cada actor.",
+        "evidence": "Filtros, paginación y casos fuera de alcance."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113526,6 +113576,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Aplicar autorización en servidor por operación y recurso, incluso sin interfaz.",
+        "evidence": "Solicitudes directas con actor permitido, rol insuficiente y sin token."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113543,6 +113598,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Bloquear intentos no autorizados y registrar actor, recurso y resultado sin secretos.",
+        "evidence": "Respuesta de rechazo y evento de auditoría correspondiente."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113560,6 +113620,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Devolver errores con formato acordado sin stack, cadenas de conexión ni credenciales.",
+        "evidence": "Fallo controlado en laboratorio y registro sanitizado."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113577,6 +113642,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Acordar umbrales y canal de alertas y demostrar detección; un incidente manual no acredita detección automática.",
+        "evidence": "Regla, entrada sintética y alerta verificable aceptados por Silerio."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113594,6 +113664,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Usar consultas parametrizadas y validar entradas sin alterar la estructura ni el alcance de datos.",
+        "evidence": "Revisión de consultas y pruebas locales autorizadas."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113611,6 +113686,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Mostrar contenido HTML no confiable como texto sin ejecutar scripts.",
+        "evidence": "DOM con etiquetas y atributos maliciosos inertes."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113628,6 +113708,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "TypeScript no ejecuta HTML recibido y las respuestas tardías no restauran datos tras cerrar sesión.",
+        "evidence": "DOM, logout y respuesta asíncrona tardía."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113645,6 +113730,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Proteger operaciones con cookie frente a CSRF y usar HttpOnly, SameSite y Secure en HTTPS.",
+        "evidence": "Pruebas por flujo y HTTPS real; registrar límites de la demo HTTP."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113662,6 +113752,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Impedir que rutas directas e identificadores ajenos salten roles o propiedad del recurso.",
+        "evidence": "Matriz de rutas y recursos con actores dentro y fuera de alcance."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113680,6 +113775,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Aplicar límites acordados y rechazo controlado bajo carga de laboratorio; no afirmar protección DDoS volumétrica.",
+        "evidence": "Plan autorizado, límites, 429, salud y controles del despliegue."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113697,6 +113797,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Ejecutar pruebas SQL solo en entorno autorizado con datos sintéticos y resultados reproducibles.",
+        "evidence": "Caso, entrada, resultado esperado/observado y datos sin alteración indebida."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113714,6 +113819,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Probar XSS en las superficies acordadas y demostrar que las cargas quedan inertes.",
+        "evidence": "Reporte DOM/navegador con contexto; no atacar otros equipos."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113731,6 +113841,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Distinguir Bearer de cookie y demostrar rechazo de operaciones de cookie no autorizadas.",
+        "evidence": "Origen, antifalsificación cuando aplique y resultado por flujo."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113748,6 +113863,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Probar actor válido, rol insuficiente, ausencia de token y recursos ajenos.",
+        "evidence": "Matriz por endpoint y recurso conforme al contrato."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113765,6 +113885,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Registrar actor, instante, módulo, acción y resultado sin secretos ni datos clínicos innecesarios.",
+        "evidence": "Actividad sintética y evento correspondiente."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113782,6 +113907,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Filtrar bitácora por usuario, módulo y rango temporal con paginación consistente.",
+        "evidence": "Dataset conocido, límites UTC y conteos por filtro."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113799,6 +113929,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Generar reportes desde incidentes existentes sin inventar eventos ni afirmar detección automática.",
+        "evidence": "Comparación con incidentes registrados en laboratorio."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113816,6 +113951,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Autorizar visualización de reportes y mostrar fecha, filtros y límites.",
+        "evidence": "Consulta permitida y rechazada; contraste de filtros y conteos."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113833,6 +113973,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Exportar con permisos y límites visibles, sin secretos y con aviso de truncamiento.",
+        "evidence": "Formato, conteo, límite y campos excluidos."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113850,6 +113995,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Auditar cambios internos relevantes sin contraseñas, tokens ni llaves.",
+        "evidence": "Cambio sintético de configuración y evento sanitizado."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113867,6 +114017,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Consultar registros SEG con autorización y paginación sin confundirlos con logs externos no integrados.",
+        "evidence": "Acceso permitido/rechazado y origen de cada evento."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -113884,6 +114039,11 @@
         "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Salud/SaludBaseDatos.cs"
       },
       "acceptanceStatus": "pendiente_de_aceptacion",
+      "acceptanceProposal": {
+        "status": "propuesto_pendiente_ratificacion",
+        "criterion": "Distinguir salud de primaria y réplica y validar los once UUID; no atribuir integridad al hospital completo.",
+        "evidence": "Sondas y fallo controlado solo en CI/laboratorio."
+      },
       "status": "documentado_sin_verificar",
       "signals": [],
       "verification": "La actividad vinculada no acredita aceptación, pruebas funcionales ni despliegue."
@@ -122117,8 +122277,8 @@
       "name": "Documentacion institucional SIIT",
       "repository": "ITD-CoordinacionCC/itd.siit.docs",
       "status": "vacio",
-      "indexedAt": "2026-12-16T07:27:11.344Z",
-      "lastAttemptAt": "2026-12-16T07:27:11.344Z",
+      "indexedAt": "2026-12-16T07:35:36.036Z",
+      "lastAttemptAt": "2026-12-16T07:35:36.036Z",
       "branches": [],
       "coverage": "Solo metadatos y ramas; el contenido documental requiere revision."
     }
