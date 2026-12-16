@@ -4,7 +4,7 @@ Incluye el codigo completo y las correcciones de arranque sobre la fuente instit
 
 Plan de integracion consulta Spider en linea y falla visiblemente si no puede validar su fuente. Los 32 requisitos incluyen criterios propuestos sin cambiar su aceptacion. La entrega valida las lecturas de las vistas administrativas, salud de primaria/replica, login y rechazos anonimos.
 
-La ejecucion Validar cierre local de Seguridad debe terminar correctamente antes de instalar este paquete. Produce codigo/reportes y una imagen API lista para importar con checksum. La imagen evita consultar el SDK de Microsoft desde la PC al actualizar una instalacion existente.
+Validacion de cierre completada en CI 49837383629 y en la PC con version 2026-12-16.1. Produce codigo/reportes y una imagen API lista para importar con checksum. La imagen evita consultar el SDK de Microsoft desde la PC al actualizar una instalacion existente.
 
 ## Instalacion existente
 
@@ -15,3 +15,5 @@ La imagen API no incluye la BD, llaves RSA/SSO, .env ni datos del usuario. Para 
 ## Cierre pendiente de terceros
 
 Se conserva la aceptacion de los 32 requisitos como pendiente de Silerio. Faltan responsables, UUID de personal reales, acuerdos de roles, URLs HTTPS y clientes SSO; compatibilidad CE; aislamiento RLS; revocacion en consumidores; contrato de eventos QX; integraciones FAR y copia externa de respaldos con RPO/RTO. El acceso privado de cuatro personas requiere identidades y politica efectiva verificadas. No se declara el hospital completo integrado ni certificado.
+
+Evidencia: https://github.com/zS-Nexus/Hospital-Index/actions/runs/49837383629 . Ver validacion-local.json para la comprobacion de la PC; CIERRE_LOCAL_2026-12-16.md resume los acuerdos externos pendientes.

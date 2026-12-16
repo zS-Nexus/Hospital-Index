@@ -77,8 +77,8 @@
       "priority": "P1",
       "title": "Precisar los 32 requisitos actuales con criterios de aceptación",
       "owner": null,
-      "status": "propuesto",
-      "reason": "El Google Doc actual contiene 32 entradas, dos CU6 y ningún CU24; se conservan 21 casos del PDF como referencia histórica."
+      "status": "criterios_propuestos_pendiente_ratificacion",
+      "reason": "Los 32 requisitos tienen criterio y evidencia sugerida en la entrega 16.1 y en Spider. Se conserva pendiente_de_aceptacion, dos CU6 y ausencia de CU24; falta ratificacion de Silerio."
     },
     {
       "id": "SEG-006",
@@ -93,24 +93,24 @@
       "priority": "P2",
       "title": "Añadir API autenticada o MCP para consultas desde chats",
       "owner": null,
-      "status": "propuesto",
-      "reason": "La V0.1 ofrece JSON y contexto copiable. No incluye un servidor MCP ni chat IA integrado."
+      "status": "api_local_validada_acceso_remoto_pendiente",
+      "reason": "La SSW dispone de API autenticada de proyecto y administracion; se comprobaron catorce consultas y dos rechazos anonimos 401. Chats externos requieren acceso autorizado al servicio; no hay servidor MCP declarado."
     },
     {
       "id": "SEG-007",
       "priority": "P0",
       "title": "Consolidar catálogo de roles con el contrato actual",
       "owner": null,
-      "status": "actualizado_por_contrato",
-      "reason": "Se toma como referencia el contrato v1.3 publicado: 40 roles en 11 módulos. No se realizaron altas de roles."
+      "status": "catalogo_local_validado_ratificacion_pendiente",
+      "reason": "Catalogo local de 40 roles y once UUID comprobado. Pendientes ratificacion departamental y compatibilidad CE_JEFE_SERVICIO/CE_ADMIN."
     },
     {
       "id": "SEG-008",
       "priority": "P0",
       "title": "Validar SSO y cierre de sesión central con consumidores",
       "owner": null,
-      "status": "revisado",
-      "reason": "SSO y cierre central añadidos. Refresh_token no está previsto en v1.3; verificar alcance real de revocación de JWT externos."
+      "status": "central_validado_consumidores_pendientes",
+      "reason": "Login, token y cookie central comprobados; los flujos entre aplicaciones y la revocacion de JWT en consumidores requieren clientes y URLs reales."
     },
     {
       "id": "SEG-009",
@@ -157,8 +157,8 @@
       "priority": "P1",
       "title": "Levantar la propuesta Docker en la PC del equipo",
       "owner": null,
-      "status": "pendiente",
-      "reason": "El stack ya pasó en GitHub. Esta sesión local recibió permiso denegado a dockerDesktopLinuxEngine. Ejecutar scripts/preparar-retro-local.ps1 -Iniciar desde una sesión con acceso al motor; después scripts/probar-demo-retro.ps1."
+      "status": "resuelto",
+      "reason": "Entorno Docker local 16.1 cargado desde imagen validada sin compilar ni descargar el SDK; API y ambas bases Healthy. Se conservaron .env, llaves y volumenes."
     },
     {
       "id": "SEG-PANEL-001",
@@ -166,7 +166,7 @@
       "title": "Validar centro de control administrativo y desplegar pantallas nuevas",
       "owner": null,
       "status": "validado_local_integraciones_pendientes",
-      "reason": "SSW 2026-12-15.1 comprobada en la PC: API, primaria/replica saludables, 32 requisitos, 23 riesgos, 40 roles, 16 permisos y once repos con auditoria. Evidencia CI 49556793236. Integracion clinica pendiente."
+      "reason": "Version 2026-12-16.1 cargada y comprobada en la PC el 16 de diciembre: API y primaria/replica Healthy, 14 lecturas autenticadas, dos rechazos 401, 32 requisitos con criterios propuestos, 23 riesgos, 40 roles, 16 permisos y once repos. CI 49837383629: 108 pruebas y 17 comprobaciones operativas/cifrado. Integraciones y aceptacion clinica pendientes."
     },
     {
       "id": "SEG-RISK-001",
@@ -189,8 +189,8 @@
       "priority": "P0",
       "title": "Definir respaldo aislado y probar restauracion",
       "owner": null,
-      "status": "pendiente",
-      "reason": "Replica y volumen Docker no equivalen a respaldo. Falta evidencia de recuperacion frente a perdida o ransomware."
+      "status": "restauracion_validada_ci_operacion_pendiente",
+      "reason": "Cifrado y restauracion aislada comprobados en CI 49837383629. Faltan copia externa, respaldo separado de llaves RSA/SSO, responsables, retencion y RPO/RTO."
     },
     {
       "id": "SEG-RISK-004",

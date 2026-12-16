@@ -1,59 +1,136 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-15.1",
+  "version": "2026-12-16.1",
   "status": "validado_ci_y_local_integraciones_pendientes",
-  "validatedAt": "2026-12-15T13:59:25Z",
-  "implementationCommit": "15ab18cf0db61b6c167c3a46b62a630940d71e3f",
+  "validatedAt": "2026-12-16T15:50:22Z",
+  "implementationCommit": "4822c60095a763f3f287fe2075418a51ba389b7a",
   "sourceBase": "d5b78275b19212cdd0fac759dc00d05ce9090915",
-  "patchCommit": "62d095e4c99fd448e4ce8517ae3e833d28ace337",
-  "path": "entregables/seguridad-integral-2026-12-15",
-  "workflow": ".github/workflows/seguridad-integral.yml",
+  "patchCommit": "b2d7a84163857c5f09a2e67b0bbdff55f6ead1f3",
+  "path": "entregables/cierre-local-2026-12-16",
+  "workflow": ".github/workflows/cierre-local.yml",
   "run": {
-    "id": 49556793236,
-    "url": "https://github.com/zS-Nexus/Hospital-Index/actions/runs/49556793236",
+    "id": 49837383629,
+    "url": "https://github.com/zS-Nexus/Hospital-Index/actions/runs/49837383629",
     "conclusion": "success"
   },
-  "artifact": {
-    "id": 16888211368,
-    "url": "https://github.com/zS-Nexus/Hospital-Index/actions/runs/49556793236/artifacts/16888211368",
-    "bytes": 335933,
-    "digest": "sha256:d8cf4f6d2a62c3681b9e251cbbc4522e8fdf2007d96e78ec00820d36a1547fb9",
-    "expiresAt": "2026-12-29T13:59:25Z"
-  },
   "tests": {
-    "ui": 5,
+    "ui": 8,
     "unit": 69,
     "integration": 31,
-    "cryptoChecks": 4
+    "operationalChecks": 13,
+    "cryptoChecks": 4,
+    "authenticatedHttpReads": 14,
+    "anonymousRejections": 2
+  },
+  "codeArtifact": {
+    "id": 17018436772,
+    "url": "https://github.com/zS-Nexus/Hospital-Index/actions/runs/49837383629/artifacts/17018436772",
+    "bytes": 352763,
+    "digest": "sha256:dbe553ef1f71935c04d87999541e765029086d6c3346bee98ad03d1c6aafcc11",
+    "expiresAt": "2026-12-30T15:50:20Z"
+  },
+  "imageArtifact": {
+    "id": 17017852988,
+    "url": "https://github.com/zS-Nexus/Hospital-Index/actions/runs/49837383629/artifacts/17017852988",
+    "bytes": 60063556,
+    "digest": "sha256:8a90dcb78d1c4ddc6a34a40384d8881a0c8e36e4977a62dde53edc725ade3aea",
+    "expiresAt": "2026-12-23T15:50:22Z",
+    "copiedAndVerifiedOnPc": true,
+    "loadedOnPc": true
   },
   "verified": [
-    "JavaScript compilado coincide con TypeScript",
-    "npm audit y NuGet resuelto directo/transitivo sin avisos moderados, altos o criticos detectados por las verificaciones de CI",
-    "API y persistencia PostgreSQL",
-    "HTTPS y proxy confiable",
-    "Docker, login, once UUID y cookie SSO",
-    "Cifrado y restauracion en PostgreSQL aislado sin red",
-    "Archivo de codigo excluye secretos y datos locales"
+    "Coordinacion remota y rechazo de plan antiguo ante fallo de Spider",
+    "32 criterios propuestos conservan aceptacion pendiente",
+    "Docker, login, catalogo de once UUID y cookie SSO",
+    "Cifrado y restauracion en PostgreSQL temporal sin red",
+    "Carga de imagen y reanudacion sin build ni pull",
+    "Catorce lecturas autenticadas y dos rechazos anonimos",
+    "Archivo de codigo e imagen excluyen secretos y datos de ejecucion"
   ],
   "limits": [
-    "Integraciones clinicas reales y aceptacion de Silerio pendientes",
-    "Dominio TLS, clientes y permisos reales por confirmar",
-    "Modelo RLS, revocacion entre consumidores y contrato de eventos QX pendientes",
-    "Copia externa y respaldo separado de llaves RSA/SSO pendientes",
-    "Acceso privado del equipo pendiente de Tailscale, identidades, politica y prueba remota"
+    "Aceptacion de Silerio pendiente",
+    "Clientes, URLs HTTPS y permisos reales por confirmar",
+    "RLS, revocacion en consumidores, eventos QX e integraciones FAR pendientes de acuerdos",
+    "Acceso privado de cuatro personas pendiente de identidades y politica efectiva",
+    "Copia externa de respaldos, llaves RSA/SSO y RPO/RTO pendientes"
   ],
   "localVerification": {
-    "verifiedAt": "2026-12-15T16:30:07.427Z",
-    "version": "2026-12-15.1",
+    "version": "2026-12-16.1",
+    "verifiedAt": "2026-12-16T15:56:59.1887864Z",
     "health": "Healthy",
     "primary": "Healthy",
     "replica": "Healthy",
+    "authenticatedReads": [
+      {
+        "estado": "correcto",
+        "ruta": "/api/catalogos/modulos"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/roles"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/usuarios?pagina=1&tamanoPagina=20"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/administracion/resumen"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/administracion/contexto"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/administracion/proyecto"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/administracion/permisos"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/administracion/matriz"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/aplicaciones"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/administracion/sesiones?pagina=1"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/bitacora?pagina=1&tamanoPagina=20"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/administracion/incidentes"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/administracion/incidentes/reporte"
+      },
+      {
+        "estado": "correcto",
+        "ruta": "/api/administracion/hallazgos"
+      }
+    ],
+    "anonymousRejections": 2,
     "requirements": 32,
+    "proposedCriteria": 32,
     "risks": 23,
+    "modules": 11,
     "roles": 40,
     "permissions": 16,
     "spiderRepositories": 11,
-    "integrationAudit": true,
-    "documentRepositories": 1
+    "branches": 99,
+    "tasks": 40,
+    "indexedAt": "2026-12-16T15:28:13.623Z",
+    "auditedAt": "2026-12-16T06:54:10.734Z",
+    "clinicalAcceptance": "pendiente",
+    "limits": "La consulta HTTP no sustituye pruebas clinicas conjuntas, politicas RLS ni revocacion en consumidores."
   }
 }

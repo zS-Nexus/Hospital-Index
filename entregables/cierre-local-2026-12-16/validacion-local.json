@@ -1,0 +1,79 @@
+{
+  "version": "2026-12-16.1",
+  "verifiedAt": "2026-12-16T15:56:59.1887864Z",
+  "health": "Healthy",
+  "primary": "Healthy",
+  "replica": "Healthy",
+  "authenticatedReads": [
+    {
+      "estado": "correcto",
+      "ruta": "/api/catalogos/modulos"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/roles"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/usuarios?pagina=1&tamanoPagina=20"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/administracion/resumen"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/administracion/contexto"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/administracion/proyecto"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/administracion/permisos"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/administracion/matriz"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/aplicaciones"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/administracion/sesiones?pagina=1"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/bitacora?pagina=1&tamanoPagina=20"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/administracion/incidentes"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/administracion/incidentes/reporte"
+    },
+    {
+      "estado": "correcto",
+      "ruta": "/api/administracion/hallazgos"
+    }
+  ],
+  "anonymousRejections": 2,
+  "requirements": 32,
+  "proposedCriteria": 32,
+  "risks": 23,
+  "modules": 11,
+  "roles": 40,
+  "permissions": 16,
+  "spiderRepositories": 11,
+  "branches": 99,
+  "tasks": 40,
+  "indexedAt": "2026-12-16T15:28:13.623Z",
+  "auditedAt": "2026-12-16T06:54:10.734Z",
+  "clinicalAcceptance": "pendiente",
+  "limits": "La consulta HTTP no sustituye pruebas clinicas conjuntas, politicas RLS ni revocacion en consumidores."
+}
