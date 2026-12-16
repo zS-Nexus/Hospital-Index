@@ -1,0 +1,97 @@
+diff --git a/scripts/preparar-retro-local.ps1 b/scripts/preparar-retro-local.ps1
+index a3b8030..2ec6278 100644
+--- a/scripts/preparar-retro-local.ps1
++++ b/scripts/preparar-retro-local.ps1
+@@ -1,11 +1,15 @@
+ #Requires -Version 7
+-param([switch]$Iniciar, [switch]$SoloBD)
++param([switch]$Iniciar, [switch]$SoloBD, [switch]$SinCompilar)
+ $ErrorActionPreference = 'Stop'
+ . (Join-Path $PSScriptRoot 'obtener-url-retro.ps1')
+ . (Join-Path $PSScriptRoot 'compilar-retro-reintentos.ps1')
+ $raizProyecto = Split-Path $PSScriptRoot -Parent
+ Push-Location $raizProyecto
+ try {
++    if ($SinCompilar -and $SoloBD) { throw 'No combine SinCompilar con SoloBD.' }
++    if ($SinCompilar -and (-not (Test-Path -LiteralPath '.env') -or -not (Test-Path -LiteralPath 'secretos/jwt-privada.pem'))) {
++        throw 'Falta .env o la llave RSA existente. Reanudar no crea nuevas credenciales para una base ya instalada; restaure su configuracion original.'
++    }
+     New-Item -ItemType Directory -Force secretos | Out-Null
+     if (-not (Test-Path -LiteralPath '.env')) {
+         function NuevoSecreto { [Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(32)) }
+@@ -33,7 +37,13 @@ try {
+     }
+     & docker info --format '{{.ServerVersion}}'
+     if ($LASTEXITCODE -ne 0) { throw 'Motor Docker inaccesible desde esta sesión. La base NO se inició.' }
+-    if ($SoloBD) { & docker compose -p silerio-seguridad-retro up -d --wait db-primaria db-replica }
++    if ($SinCompilar -and -not $SoloBD) {
++        & docker image inspect taih-seguridad-api:local --format '{{.Id}}'
++        if ($LASTEXITCODE -ne 0) { throw 'No existe la imagen local de Seguridad. Use iniciar-retro.cmd para compilarla primero.' }
++        Write-Host 'Reanudando la imagen local existente. Este modo no incorpora cambios de codigo ni descarga imagenes; los datos de Spider se consultan en linea.'
++        & docker compose -p silerio-seguridad-retro up -d --no-build --pull never --wait
++    }
++    elseif ($SoloBD) { & docker compose -p silerio-seguridad-retro up -d --wait db-primaria db-replica }
+     else {
+         Compilar-RetroConReintentos
+         & docker compose -p silerio-seguridad-retro up -d --no-build --wait
+diff --git a/scripts/probar-reanudacion-retro.ps1 b/scripts/probar-reanudacion-retro.ps1
+new file mode 100644
+index 0000000..4788643
+--- /dev/null
++++ b/scripts/probar-reanudacion-retro.ps1
+@@ -0,0 +1,36 @@
++#Requires -Version 7
++$ErrorActionPreference='Stop'
++$raizPrueba=Join-Path ([IO.Path]::GetTempPath()) ('silerio-resume-test-'+[guid]::NewGuid().ToString('N'))
++$global:SilerioTestReanudar=@{llamadas=[Collections.Generic.List[string]]::new();imagenExiste=$true}
++function docker {
++    $cmd=$args -join ' ';$global:SilerioTestReanudar.llamadas.Add($cmd);$global:LASTEXITCODE=0
++    if($cmd -match '^image inspect') {if(-not $global:SilerioTestReanudar.imagenExiste){$global:LASTEXITCODE=1;return};return 'sha256:imagen-simulada'}
++    if($cmd -match '^info'){return '29.8.0'}
++    if($cmd -match ' port api '){return '127.0.0.1:18080'}
++}
++function Invoke-WebRequest { return [pscustomobject]@{StatusCode=200} }
++$archivos=@('scripts/preparar-retro-local.ps1','scripts/obtener-url-retro.ps1','scripts/compilar-retro-reintentos.ps1','.env','secretos/jwt-privada.pem')
++try {
++    New-Item -ItemType Directory -Path (Join-Path $raizPrueba 'scripts'),(Join-Path $raizPrueba 'secretos') | Out-Null
++    foreach($nombre in $archivos[0..2]){Copy-Item -LiteralPath (Join-Path (Split-Path $PSScriptRoot -Parent) $nombre) -Destination (Join-Path $raizPrueba $nombre)}
++    [IO.File]::WriteAllText((Join-Path $raizPrueba '.env'),'CONFIGURACION=FICTICIA_TEST')
++    [IO.File]::WriteAllText((Join-Path $raizPrueba 'secretos/jwt-privada.pem'),'NO_ES_UNA_LLAVE_TEST')
++    $lanzador=Join-Path $raizPrueba 'scripts/preparar-retro-local.ps1'
++    & $lanzador -Iniciar -SinCompilar
++    if(-not $global:SilerioTestReanudar.llamadas.Contains('compose -p silerio-seguridad-retro up -d --no-build --pull never --wait')){throw 'No se uso el modo de imagen local.'}
++    if($global:SilerioTestReanudar.llamadas | Where-Object {$_ -match '(^| )build( |$)|(^| )pull( |$)'}){throw 'Se intento compilar o descargar.'}
++    if([IO.File]::ReadAllText((Join-Path $raizPrueba '.env')) -ne 'CONFIGURACION=FICTICIA_TEST'){throw 'Se cambio la configuracion.'}
++    $global:SilerioTestReanudar.llamadas.Clear();$global:SilerioTestReanudar.imagenExiste=$false;$fallo=$false
++    try {& $lanzador -Iniciar -SinCompilar} catch {$fallo=$true}
++    if(-not $fallo -or ($global:SilerioTestReanudar.llamadas | Where-Object {$_ -match ' up '})){throw 'Se inicio sin imagen local.'}
++    Remove-Item -LiteralPath (Join-Path $raizPrueba '.env')
++    $global:SilerioTestReanudar.llamadas.Clear();$fallo=$false
++    try {& $lanzador -Iniciar -SinCompilar} catch {$fallo=$true}
++    if(-not $fallo -or (Test-Path -LiteralPath (Join-Path $raizPrueba '.env')) -or $global:SilerioTestReanudar.llamadas.Count){throw 'Se crearon credenciales al faltar la configuracion.'}
++    Write-Host 'Tres casos comprobados: reanudar sin registro, rechazar imagen ausente y conservar credenciales. Docker fue simulado.'
++} finally {
++    foreach($nombre in $archivos){$ruta=Join-Path $raizPrueba $nombre;if(Test-Path -LiteralPath $ruta){Remove-Item -LiteralPath $ruta -Force}}
++    foreach($nombre in @('scripts','secretos')){$ruta=Join-Path $raizPrueba $nombre;if(Test-Path -LiteralPath $ruta){Remove-Item -LiteralPath $ruta}}
++    if(Test-Path -LiteralPath $raizPrueba){Remove-Item -LiteralPath $raizPrueba}
++    Remove-Variable -Name SilerioTestReanudar -Scope Global
++}
+diff --git a/scripts/reanudar-retro.cmd b/scripts/reanudar-retro.cmd
+new file mode 100644
+index 0000000..806ee17
+--- /dev/null
++++ b/scripts/reanudar-retro.cmd
+@@ -0,0 +1,13 @@
++@echo off
++setlocal
++set "SILERIO_PS7=%ProgramFiles%\PowerShell\7\pwsh.exe"
++if not exist "%SILERIO_PS7%" set "SILERIO_PS7=C:\workspace\silerio-tools\powershell-7.7.1\pwsh.exe"
++if not exist "%SILERIO_PS7%" (
++  echo No se encontro PowerShell 7. Instale la version oficial o use pwsh directamente.
++  exit /b 1
++)
++rem Reanudar usa las imagenes existentes, sin compilar ni descargar del registro.
++"%SILERIO_PS7%" -NoLogo -NoProfile -ExecutionPolicy RemoteSigned -File "%~dp0preparar-retro-local.ps1" -Iniciar -SinCompilar
++if errorlevel 1 exit /b %errorlevel%
++"%SILERIO_PS7%" -NoLogo -NoProfile -ExecutionPolicy RemoteSigned -File "%~dp0probar-demo-retro.ps1"
++exit /b %errorlevel%
