@@ -10,6 +10,7 @@ on:
     branches: [main]
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 concurrency:
@@ -32,5 +33,28 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
+      - name: Comprobar que el artefacto ya esta disponible
+        timeout-minutes: 2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for intento in 1 2 3 4 5 6; do
+            if ! cantidad=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length'); then
+              if [ "$intento" -lt 6 ]; then sleep 3; continue; fi
+              echo '::error::No se pudieron consultar los metadatos del artefacto.'
+              exit 1
+            fi
+            if [ "$cantidad" = "1" ]; then
+              echo 'Artefacto de Pages disponible y unico.'
+              exit 0
+            fi
+            if [ "$cantidad" != "0" ]; then
+              echo '::error::Hay varios artefactos de Pages; no se selecciona uno por inferencia.'
+              exit 1
+            fi
+            if [ "$intento" -lt 6 ]; then sleep 3; fi
+          done
+          echo '::error::El artefacto de Pages no estuvo disponible a tiempo.'
+          exit 1
       - uses: actions/deploy-pages@v4
         id: deployment
