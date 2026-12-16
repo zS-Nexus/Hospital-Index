@@ -2424,7 +2424,7 @@ index 0000000..5b29bad
 +Write-Host 'Cinco casos de politica de acceso comprobados; no se modifico la red.'
 diff --git a/scripts/probar-reanudacion-retro.ps1 b/scripts/probar-reanudacion-retro.ps1
 new file mode 100644
-index 0000000..4788643
+index 0000000..9ef70ca
 --- /dev/null
 +++ b/scripts/probar-reanudacion-retro.ps1
 @@ -0,0 +1,36 @@
@@ -2453,7 +2453,7 @@ index 0000000..4788643
 +    $global:SilerioTestReanudar.llamadas.Clear();$global:SilerioTestReanudar.imagenExiste=$false;$fallo=$false
 +    try {& $lanzador -Iniciar -SinCompilar} catch {$fallo=$true}
 +    if(-not $fallo -or ($global:SilerioTestReanudar.llamadas | Where-Object {$_ -match ' up '})){throw 'Se inicio sin imagen local.'}
-+    Remove-Item -LiteralPath (Join-Path $raizPrueba '.env')
++    Remove-Item -LiteralPath (Join-Path $raizPrueba '.env') -Force
 +    $global:SilerioTestReanudar.llamadas.Clear();$fallo=$false
 +    try {& $lanzador -Iniciar -SinCompilar} catch {$fallo=$true}
 +    if(-not $fallo -or (Test-Path -LiteralPath (Join-Path $raizPrueba '.env')) -or $global:SilerioTestReanudar.llamadas.Count){throw 'Se crearon credenciales al faltar la configuracion.'}
