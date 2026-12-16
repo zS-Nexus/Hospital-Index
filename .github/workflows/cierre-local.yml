@@ -1,0 +1,134 @@
+name: Validar cierre local de Seguridad
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'entregables/cierre-local-2026-12-16/seguridad-completa.patch'
+      - '.github/workflows/cierre-local.yml'
+permissions:
+  contents: read
+concurrency:
+  group: seguridad-cierre-local-validacion
+  cancel-in-progress: false
+jobs:
+  integral:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: hospital_seguridad_integral_test
+          POSTGRES_USER: seguridad_test
+          POSTGRES_PASSWORD: integral_ci_test_only
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U seguridad_test -d hospital_seguridad_integral_test"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Aplicar propuesta aislada sin escritura en la fuente
+        run: |
+          git clone --no-checkout https://github.com/ITD-CoordinacionCC/TAIH_Seguridad.git trabajo-integral
+          git -C trabajo-integral remote set-url --push origin DISABLED_READ_ONLY
+          git -C trabajo-integral checkout --detach d5b78275b19212cdd0fac759dc00d05ce9090915
+          git -C trabajo-integral apply --check ../entregables/cierre-local-2026-12-16/seguridad-completa.patch
+          git -C trabajo-integral apply ../entregables/cierre-local-2026-12-16/seguridad-completa.patch
+          git -C trabajo-integral config user.name 'Hospital Index proposal'
+          git -C trabajo-integral config user.email 'hospital-index[bot]@users.noreply.github.com'
+          git -C trabajo-integral add .
+          git -C trabajo-integral commit -m 'Propuesta integral local; origen protegido contra push'
+      - name: Compilar interfaz y verificar JavaScript entregado
+        working-directory: trabajo-integral/frontend/login
+        run: |
+          sha256sum ../../src/TAIH.Seguridad.Api/wwwroot/js/login.js ../../src/TAIH.Seguridad.Api/wwwroot/js/panel.js > /tmp/integral-js.sha256
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm test
+          sha256sum --check /tmp/integral-js.sha256
+          mkdir -p ../../TestResults
+          npm audit --audit-level=moderate --json > ../../TestResults/npm-audit.json
+      - name: Probar API, HTTPS y persistencia PostgreSQL
+        working-directory: trabajo-integral
+        env:
+          ConnectionStrings__Seguridad_Test: Host=127.0.0.1;Port=5432;Database=hospital_seguridad_integral_test;Username=seguridad_test;Password=integral_ci_test_only
+        run: dotnet test TAIH.Seguridad.slnx --logger trx --results-directory TestResults/integral
+      - name: Consultar dependencias NuGet resueltas
+        working-directory: trabajo-integral
+        run: |
+          dotnet list TAIH.Seguridad.slnx package --vulnerable --include-transitive --format json > TestResults/nuget-vulnerable.json
+          node -e "const r=require('./TestResults/nuget-vulnerable.json'); if(r.problems?.length)throw Error('Auditoria NuGet incompleta'); const p=(r.projects||[]).flatMap(x=>(x.frameworks||[]).flatMap(f=>[...(f.topLevelPackages||[]),...(f.transitivePackages||[])])); if(p.some(x=>(x.vulnerabilities||[]).some(v=>/moderate|high|critical/i.test(v.severity))))throw Error('Aviso NuGet moderado, alto o critico');"
+          dotnet list TAIH.Seguridad.slnx package --outdated --include-transitive --format json > TestResults/nuget-outdated.json
+      - name: Empaquetar codigo sin secretos ni datos locales
+        run: |
+          git -C trabajo-integral archive --format=zip --prefix=Seguridad-Integral/ --output=../seguridad-cierre-local.zip HEAD
+          node -e "const cp=require('child_process'),names=cp.execFileSync('unzip',['-Z1','seguridad-cierre-local.zip'],{encoding:'utf8'}).split('\n');if(names.some(p=>/(^|\/)(\.env$|secretos\/|respaldos\/|node_modules\/|bin\/|obj\/)|\.dump$|\.log$|\.silerio-backup$/.test(p)))throw Error('Archivo no permitido en el paquete');"
+      - name: Construir y comprobar Docker
+        working-directory: trabajo-integral
+        shell: pwsh
+        run: |
+          ./scripts/preparar-retro-local.ps1 -Iniciar
+          ./scripts/configurar-panel-local.ps1
+          ./scripts/probar-demo-retro.ps1
+      - name: Verificar cifrado y restaurar solo en PostgreSQL temporal
+        working-directory: trabajo-integral
+        shell: pwsh
+        run: |
+          ./scripts/probar-cifrado-respaldo.ps1
+          $clave = ConvertTo-SecureString 'Frase-exclusiva-CI-sin-datos-reales-2026' -AsPlainText -Force
+          $ruta = ./scripts/crear-respaldo.ps1 -Clave $clave
+          ./scripts/verificar-restauracion.ps1 -Archivo $ruta -Clave $clave
+      - name: Probar herramientas operativas sin activar redes
+        working-directory: trabajo-integral
+        shell: pwsh
+        run: |
+          ./scripts/probar-reintentos-compilacion.ps1
+          ./scripts/probar-reanudacion-retro.ps1
+          ./scripts/probar-politica-equipo.ps1
+      - name: Exportar imagen API sin secretos de ejecucion
+        run: |
+          docker save taih-seguridad-api:local | gzip -1 > docker-local.tgz
+          sha256sum docker-local.tgz > docker-local.tgz.sha256
+      - name: Cargar imagen y reanudar sin compilar ni descargar
+        working-directory: trabajo-integral
+        shell: pwsh
+        run: |
+          docker compose -p silerio-seguridad-retro stop api
+          if($LASTEXITCODE -ne 0){throw 'No se pudo detener la API de prueba'}
+          ./scripts/cargar-paquete-imagen.ps1 -Archivo ../docker-local.tgz
+          ./scripts/validar-entrega-http.ps1 -Salida TestResults/validacion-http.json
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: seguridad-cierre-local-codigo-y-reportes
+          path: |
+            seguridad-cierre-local.zip
+            trabajo-integral/TestResults/**/*.json
+            trabajo-integral/TestResults/**/*.trx
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: seguridad-cierre-local-imagen-docker
+          path: |
+            docker-local.tgz
+            docker-local.tgz.sha256
+          retention-days: 7
+      - name: Diagnostico de Docker si falla
+        if: failure()
+        working-directory: trabajo-integral
+        run: |
+          if [ -f .env ]; then docker compose -p silerio-seguridad-retro logs --tail=80; fi
+      - name: Detener solo el entorno de CI
+        if: always()
+        working-directory: trabajo-integral
+        run: |
+          if [ -f .env ]; then docker compose -p silerio-seguridad-retro down; fi

@@ -11,7 +11,12 @@
       "note": "Login presente; integración con Urgencias pendiente de aceptación.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/AuthController.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Credenciales válidas de una cuenta activa permiten entrar; los errores no revelan si existe el usuario.",
+      "evidence": "Login válido, inválido y cuenta bloqueada; auditoría sin contraseñas."
+    }
   },
   {
     "id": "SEG-DOC-CU02",
@@ -25,7 +30,12 @@
       "note": "Firma RS256 y claims presentes; no acredita despliegue.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Auth/JwtTokenIssuer.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Emitir JWT RS256 con emisor, audiencia, expiración e identidades autorizadas, sin exponer la llave privada.",
+      "evidence": "Inspección de claims y validación con JWKS y cuentas sintéticas."
+    }
   },
   {
     "id": "SEG-DOC-CU03",
@@ -39,7 +49,12 @@
       "note": "Validación JWT y sesión central presentes; validar integración y comportamiento tras cierre.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/src/TAIH.Seguridad.Api/Program.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Rechazar firma alterada, emisor o audiencia incorrectos y expiración; autorizar por recurso en servidor.",
+      "evidence": "Matriz 200/401/403 con tokens de laboratorio."
+    }
   },
   {
     "id": "SEG-DOC-CU04",
@@ -54,7 +69,12 @@
       "note": "El contrato v1.3 no prevé refresh_token; se vuelve a iniciar sesión al expirar. No registrar como implementación fallida.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/docs/INTEGRACION_SEGURIDAD.md"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Validar expiración y acordar renovación y revocación sin reutilizar credenciales invalidadas.",
+      "evidence": "Reloj controlado y pruebas del mecanismo de renovación acordado."
+    }
   },
   {
     "id": "SEG-DOC-CU05",
@@ -68,7 +88,12 @@
       "note": "Se incorporaron cierre y revocación de sesión central; no se presupone revocación inmediata de JWT ya emitidos en otros módulos.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Invalidar la sesión central al salir; comprobar por separado la revocación de JWT en cada consumidor.",
+      "evidence": "Logout central y tiempo de propagación en consumidores, aún por acordar."
+    }
   },
   {
     "id": "SEG-DOC-CU06-CATALOGO",
@@ -83,7 +108,12 @@
       "note": "Alta/consulta de roles presentes; permisos por recurso y discrepancias pendientes.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/RolesController.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Solo administradores autorizados modifican roles y permisos; rechazar referencias y cruces de módulo inválidos.",
+      "evidence": "Actor SEG_ADMIN, otro rol, IDs inexistentes y permisos de otro módulo."
+    }
   },
   {
     "id": "SEG-DOC-CU06-ALTA-USUARIO",
@@ -98,7 +128,12 @@
       "note": "Alta administrativa y validación de roles existentes presentes.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Alta con UUID de personal confirmado y nombre único; proteger contraseña y no devolver hashes.",
+      "evidence": "Alta sintética, duplicado y respuesta sin campos secretos."
+    }
   },
   {
     "id": "SEG-DOC-CU07",
@@ -112,7 +147,12 @@
       "note": "Asignación al crear usuario; falta operación sobre usuario existente.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Asignar únicamente roles existentes autorizados por la matriz acordada y auditar el cambio.",
+      "evidence": "Comparación antes/después, rol inexistente y actor sin permiso."
+    }
   },
   {
     "id": "SEG-DOC-CU08",
@@ -126,7 +166,12 @@
       "note": "No se observó modificación de asignaciones existentes.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Reemplazar roles sin conservar asignaciones retiradas; acordar efecto en tokens ya emitidos.",
+      "evidence": "Roles antes/después y comprobación de revocación en consumidores."
+    }
   },
   {
     "id": "SEG-DOC-CU09",
@@ -140,7 +185,12 @@
       "note": "Consultas administrativas presentes.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Controllers/UsuariosController.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Paginar usuarios y roles respetando el alcance departamental acordado para cada actor.",
+      "evidence": "Filtros, paginación y casos fuera de alcance."
+    }
   },
   {
     "id": "SEG-DOC-CU10",
@@ -154,7 +204,12 @@
       "note": "Políticas presentes; falta matriz por recurso y alcance.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Aplicar autorización en servidor por operación y recurso, incluso sin interfaz.",
+      "evidence": "Solicitudes directas con actor permitido, rol insuficiente y sin token."
+    }
   },
   {
     "id": "SEG-DOC-CU11",
@@ -168,7 +223,12 @@
       "note": "401/403 presentes; ampliar pruebas entre equipos.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Bloquear intentos no autorizados y registrar actor, recurso y resultado sin secretos.",
+      "evidence": "Respuesta de rechazo y evento de auditoría correspondiente."
+    }
   },
   {
     "id": "SEG-DOC-CU12",
@@ -182,7 +242,12 @@
       "note": "Manejador de errores presente; monitoreo del hospital pendiente.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Devolver errores con formato acordado sin stack, cadenas de conexión ni credenciales.",
+      "evidence": "Fallo controlado en laboratorio y registro sanitizado."
+    }
   },
   {
     "id": "SEG-DOC-CU13",
@@ -196,7 +261,12 @@
       "note": "Hay límites e intentos de login; faltan alertas completas.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Acordar umbrales y canal de alertas y demostrar detección; un incidente manual no acredita detección automática.",
+      "evidence": "Regla, entrada sintética y alerta verificable aceptados por Silerio."
+    }
   },
   {
     "id": "SEG-DOC-CU14",
@@ -210,7 +280,12 @@
       "note": "Uso de EF; falta evidencia de cobertura SQL injection en módulos externos.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Usar consultas parametrizadas y validar entradas sin alterar la estructura ni el alcance de datos.",
+      "evidence": "Revisión de consultas y pruebas locales autorizadas."
+    }
   },
   {
     "id": "SEG-DOC-CU15",
@@ -224,7 +299,12 @@
       "note": "CSP/cabeceras presentes; revisar contextos de salida.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Mostrar contenido HTML no confiable como texto sin ejecutar scripts.",
+      "evidence": "DOM con etiquetas y atributos maliciosos inertes."
+    }
   },
   {
     "id": "SEG-DOC-CU16",
@@ -238,7 +318,12 @@
       "note": "TypeScript por sí solo no neutraliza XSS.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "TypeScript no ejecuta HTML recibido y las respuestas tardías no restauran datos tras cerrar sesión.",
+      "evidence": "DOM, logout y respuesta asíncrona tardía."
+    }
   },
   {
     "id": "SEG-DOC-CU17",
@@ -252,7 +337,12 @@
       "note": "Definir defensa según cookies o Bearer de cada consumidor.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Proteger operaciones con cookie frente a CSRF y usar HttpOnly, SameSite y Secure en HTTPS.",
+      "evidence": "Pruebas por flujo y HTTPS real; registrar límites de la demo HTTP."
+    }
   },
   {
     "id": "SEG-DOC-CU18",
@@ -266,7 +356,12 @@
       "note": "Requiere autorización en APIs, no solo navegación de la UI.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Impedir que rutas directas e identificadores ajenos salten roles o propiedad del recurso.",
+      "evidence": "Matriz de rutas y recursos con actores dentro y fuera de alcance."
+    }
   },
   {
     "id": "SEG-DOC-CU19",
@@ -281,7 +376,12 @@
       "note": "Rate limiting no acredita defensa DDoS volumétrica.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Aplicar límites acordados y rechazo controlado bajo carga de laboratorio; no afirmar protección DDoS volumétrica.",
+      "evidence": "Plan autorizado, límites, 429, salud y controles del despliegue."
+    }
   },
   {
     "id": "SEG-DOC-CU20",
@@ -295,7 +395,12 @@
       "note": "Faltan resultados reproducibles específicos de SQL injection.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Ejecutar pruebas SQL solo en entorno autorizado con datos sintéticos y resultados reproducibles.",
+      "evidence": "Caso, entrada, resultado esperado/observado y datos sin alteración indebida."
+    }
   },
   {
     "id": "SEG-DOC-CU21",
@@ -309,7 +414,12 @@
       "note": "Faltan resultados por contexto de XSS.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Probar XSS en las superficies acordadas y demostrar que las cargas quedan inertes.",
+      "evidence": "Reporte DOM/navegador con contexto; no atacar otros equipos."
+    }
   },
   {
     "id": "SEG-DOC-CU22",
@@ -323,7 +433,12 @@
       "note": "Faltan resultados según transporte real de credenciales.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.SecurityLibrary/TaihProteccion.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Distinguir Bearer de cookie y demostrar rechazo de operaciones de cookie no autorizadas.",
+      "evidence": "Origen, antifalsificación cuando aplique y resultado por flujo."
+    }
   },
   {
     "id": "SEG-DOC-CU23",
@@ -337,7 +452,12 @@
       "note": "Ampliar pruebas de control de acceso a recursos y escrituras.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Program.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Probar actor válido, rol insuficiente, ausencia de token y recursos ajenos.",
+      "evidence": "Matriz por endpoint y recurso conforme al contrato."
+    }
   },
   {
     "id": "SEG-DOC-CU25",
@@ -351,7 +471,12 @@
       "note": "Se incorporó bitácora de las operaciones de Seguridad; actividades externas requieren integración por módulo.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Registrar actor, instante, módulo, acción y resultado sin secretos ni datos clínicos innecesarios.",
+      "evidence": "Actividad sintética y evento correspondiente."
+    }
   },
   {
     "id": "SEG-DOC-CU26",
@@ -365,7 +490,12 @@
       "note": "Se documenta GET /api/bitacora con filtros, paginación y SEG_ADMIN; aceptación integrada pendiente.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Filtrar bitácora por usuario, módulo y rango temporal con paginación consistente.",
+      "evidence": "Dataset conocido, límites UTC y conteos por filtro."
+    }
   },
   {
     "id": "SEG-DOC-CU27",
@@ -379,7 +509,12 @@
       "note": "Esquema de incidentes presente; generación de reportes pendiente.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Generar reportes desde incidentes existentes sin inventar eventos ni afirmar detección automática.",
+      "evidence": "Comparación con incidentes registrados en laboratorio."
+    }
   },
   {
     "id": "SEG-DOC-CU28",
@@ -393,7 +528,12 @@
       "note": "Consulta de reportes sin evidencia completa.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Autorizar visualización de reportes y mostrar fecha, filtros y límites.",
+      "evidence": "Consulta permitida y rechazada; contraste de filtros y conteos."
+    }
   },
   {
     "id": "SEG-DOC-CU29",
@@ -407,7 +547,12 @@
       "note": "Exportación sin evidencia completa.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Infrastructure/Persistence/SeguridadDbContext.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Exportar con permisos y límites visibles, sin secretos y con aviso de truncamiento.",
+      "evidence": "Formato, conteo, límite y campos excluidos."
+    }
   },
   {
     "id": "SEG-DOC-CU30",
@@ -421,7 +566,12 @@
       "note": "Se registran operaciones administrativas y de autenticación de SEG.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Auditar cambios internos relevantes sin contraseñas, tokens ni llaves.",
+      "evidence": "Cambio sintético de configuración y evento sanitizado."
+    }
   },
   {
     "id": "SEG-DOC-CU31",
@@ -435,7 +585,12 @@
       "note": "Consulta de bitácora presente; no equivale a un visor de todos los logs técnicos del hospital.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/69fd1b2f2342249f807adb0ddc89a5e52ea045ea/README.md"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Consultar registros SEG con autorización y paginación sin confundirlos con logs externos no integrados.",
+      "evidence": "Acceso permitido/rechazado y origen de cada evento."
+    }
   },
   {
     "id": "SEG-DOC-CU32",
@@ -449,6 +604,11 @@
       "note": "Health de bases presente; integridad funcional por definir.",
       "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/blob/640758daf0fbe2b11150272d57c1c40ffeff76df/src/TAIH.Seguridad.Api/Salud/SaludBaseDatos.cs"
     },
-    "acceptanceStatus": "pendiente_de_aceptacion"
+    "acceptanceStatus": "pendiente_de_aceptacion",
+    "acceptanceProposal": {
+      "status": "propuesto_pendiente_ratificacion",
+      "criterion": "Distinguir salud de primaria y réplica y validar los once UUID; no atribuir integridad al hospital completo.",
+      "evidence": "Sondas y fallo controlado solo en CI/laboratorio."
+    }
   }
 ]
