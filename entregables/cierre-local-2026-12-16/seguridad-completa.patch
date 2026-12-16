@@ -2424,10 +2424,10 @@ index 0000000..5b29bad
 +Write-Host 'Cinco casos de politica de acceso comprobados; no se modifico la red.'
 diff --git a/scripts/probar-reanudacion-retro.ps1 b/scripts/probar-reanudacion-retro.ps1
 new file mode 100644
-index 0000000..9ef70ca
+index 0000000..2ad9597
 --- /dev/null
 +++ b/scripts/probar-reanudacion-retro.ps1
-@@ -0,0 +1,36 @@
+@@ -0,0 +1,39 @@
 +#Requires -Version 7
 +$ErrorActionPreference='Stop'
 +$raizPrueba=Join-Path ([IO.Path]::GetTempPath()) ('silerio-resume-test-'+[guid]::NewGuid().ToString('N'))
@@ -2457,6 +2457,9 @@ index 0000000..9ef70ca
 +    $global:SilerioTestReanudar.llamadas.Clear();$fallo=$false
 +    try {& $lanzador -Iniciar -SinCompilar} catch {$fallo=$true}
 +    if(-not $fallo -or (Test-Path -LiteralPath (Join-Path $raizPrueba '.env')) -or $global:SilerioTestReanudar.llamadas.Count){throw 'Se crearon credenciales al faltar la configuracion.'}
++    # El codigo 1 del Docker simulado era el resultado esperado del caso negativo.
++    # No debe propagarse como si hubiera fallado el conjunto de pruebas.
++    $global:LASTEXITCODE=0
 +    Write-Host 'Tres casos comprobados: reanudar sin registro, rechazar imagen ausente y conservar credenciales. Docker fue simulado.'
 +} finally {
 +    foreach($nombre in $archivos){$ruta=Join-Path $raizPrueba $nombre;if(Test-Path -LiteralPath $ruta){Remove-Item -LiteralPath $ruta -Force}}

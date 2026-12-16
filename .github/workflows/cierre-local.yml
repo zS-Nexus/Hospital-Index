@@ -47,6 +47,13 @@ jobs:
           git -C trabajo-integral config user.email 'hospital-index[bot]@users.noreply.github.com'
           git -C trabajo-integral add .
           git -C trabajo-integral commit -m 'Propuesta integral local; origen protegido contra push'
+      - name: Probar herramientas operativas sin activar redes
+        working-directory: trabajo-integral
+        shell: pwsh
+        run: |
+          ./scripts/probar-reintentos-compilacion.ps1
+          ./scripts/probar-reanudacion-retro.ps1
+          ./scripts/probar-politica-equipo.ps1
       - name: Compilar interfaz y verificar JavaScript entregado
         working-directory: trabajo-integral/frontend/login
         run: |
@@ -86,13 +93,6 @@ jobs:
           $clave = ConvertTo-SecureString 'Frase-exclusiva-CI-sin-datos-reales-2026' -AsPlainText -Force
           $ruta = ./scripts/crear-respaldo.ps1 -Clave $clave
           ./scripts/verificar-restauracion.ps1 -Archivo $ruta -Clave $clave
-      - name: Probar herramientas operativas sin activar redes
-        working-directory: trabajo-integral
-        shell: pwsh
-        run: |
-          ./scripts/probar-reintentos-compilacion.ps1
-          ./scripts/probar-reanudacion-retro.ps1
-          ./scripts/probar-politica-equipo.ps1
       - name: Exportar imagen API sin secretos de ejecucion
         run: |
           docker save taih-seguridad-api:local | gzip -1 > docker-local.tgz
