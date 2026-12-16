@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T14:00:01.714Z",
+  "checkedAt": "2026-12-16T06:54:28.091Z",
   "sources": [
     "https://api.nuget.org/v3-flatcontainer/",
     "https://api.nuget.org/v3/vulnerabilities/index.json"
@@ -769,7 +769,7 @@
           "name": "Scalar.AspNetCore",
           "declared": "3.4.4",
           "registryStatus": "ok",
-          "latestStable": "3.5.0",
+          "latestStable": "3.5.1",
           "latestInCurrentMinor": "3.4.4",
           "advisories": [],
           "scope": "Version declarada directa; no incluye transitivas resueltas"
@@ -959,7 +959,7 @@
     {
       "module": "FAR",
       "repository": "ITD-CoordinacionCC/TAIH_Farmacias",
-      "sha": "103f20911a2953d4d9d6dfbe41e51e8f073a1431",
+      "sha": "1b4b815a3196362e486db3556478a6115c7fff2d",
       "packages": [
         {
           "manifest": "src/Farmacia.Dispensacion.Api/Farmacia.Dispensacion.Api.csproj",

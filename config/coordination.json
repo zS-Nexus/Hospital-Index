@@ -255,6 +255,70 @@
       "owner": null,
       "status": "preparado_pendiente_identidades",
       "reason": "Propuesta Tailscale Serve y politica candidata preparadas, sin activar red. Faltan instalacion/login, cuatro correos, politica efectiva, cuentas individuales y prueba desde otro dispositivo."
+    },
+    {
+      "id": "FAR-SEG-CLIENTE",
+      "priority": "P0",
+      "title": "Confirmar registro real de far-backend",
+      "owner": null,
+      "status": "reportado_por_Farmacia_pendiente_prueba_conjunta",
+      "reason": "Seguridad y Farmacia deben acordar identidad, audiencias, alcance y secreto de servicio; el reporte de Farmacia indica que falta el registro. Fuente: https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/1b4b815a3196362e486db3556478a6115c7fff2d/docs/dependencias.md"
+    },
+    {
+      "id": "FAR-SEG-SSO",
+      "priority": "P0",
+      "title": "Confirmar web SSO y callbacks reales de Farmacia",
+      "owner": null,
+      "status": "reportado_por_Farmacia_pendiente_prueba_conjunta",
+      "reason": "Faltan URL real de la web, client_id y retornos exactos. No registrar el marcador <farmacia> como direccion real. Fuente: https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/1b4b815a3196362e486db3556478a6115c7fff2d/docs/dependencias.md"
+    },
+    {
+      "id": "FAR-ALM-CUENTA",
+      "priority": "P0",
+      "title": "Acordar cuenta y permisos de Farmacia en Almacen",
+      "owner": null,
+      "status": "reportado_por_Farmacia_pendiente_prueba_conjunta",
+      "reason": "Farmacia reporta que falta su cuenta con area, solicitante y permisos de resurtido; requiere confirmacion del equipo ALM. Fuente: https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/1b4b815a3196362e486db3556478a6115c7fff2d/docs/dependencias.md"
+    },
+    {
+      "id": "FAR-EXP-LABS",
+      "priority": "P1",
+      "title": "Acordar datos de laboratorios para Farmacia",
+      "owner": null,
+      "status": "reportado_por_Farmacia_pendiente_prueba_conjunta",
+      "reason": "Farmacia reporta que necesita TFG, creatinina, ALT, AST y bilirrubina; requiere acuerdo de contrato con EXP y autorizacion por recurso. Fuente: https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/1b4b815a3196362e486db3556478a6115c7fff2d/docs/dependencias.md"
+    },
+    {
+      "id": "FAR-AUDITORIA",
+      "priority": "P1",
+      "title": "Conectar eventos de Farmacia con bitacora SEG",
+      "owner": null,
+      "status": "reportado_por_Farmacia_pendiente_prueba_conjunta",
+      "reason": "La ruta SEG existe; Farmacia reporta que aun no envia los eventos y necesita su token de servicio. Probar reintento y evitar perdida o duplicacion. Fuente: https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/1b4b815a3196362e486db3556478a6115c7fff2d/docs/dependencias.md"
+    },
+    {
+      "id": "FAR-CONSUMIDORES",
+      "priority": "P1",
+      "title": "Probar consumidores reales de la API externa de Farmacia",
+      "owner": null,
+      "status": "reportado_por_Farmacia_pendiente_prueba_conjunta",
+      "reason": "Farmacia reporta rutas sin consumidores y modos simulados en otros modulos. Contrastar individualmente con IMG, BS, CE, URG, HOS, QX y EXP. Fuente: https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/1b4b815a3196362e486db3556478a6115c7fff2d/docs/dependencias.md"
+    },
+    {
+      "id": "FAR-URLS-REALES",
+      "priority": "P0",
+      "title": "Confirmar URLs integradas y disponibilidad autorizada",
+      "owner": null,
+      "status": "reportado_por_Farmacia_pendiente_prueba_conjunta",
+      "reason": "Acordar direcciones reales de FAR, TS y consumidores. Respuesta HTTP por si sola no acredita integracion. Fuente: https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/blob/1b4b815a3196362e486db3556478a6115c7fff2d/docs/dependencias.md"
+    },
+    {
+      "id": "SP-AUDIT-20261216",
+      "priority": "P1",
+      "title": "Actualizar auditoria de las once repos al 16 de diciembre",
+      "owner": null,
+      "status": "revision_estatica_completada",
+      "reason": "Once fuentes consultadas en solo lectura; 99 ramas y 4059 archivos inventariados. Se incorpora Farmacia 1b4b815, dependencias declaradas y cambios de ramas. No acredita despliegue clinico."
     }
   ],
   "contracts": [
