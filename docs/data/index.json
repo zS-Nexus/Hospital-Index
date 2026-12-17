@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T03:37:00.405Z",
+  "generatedAt": "2026-12-17T04:20:30.701Z",
   "collectionMethod": "github-rest",
   "project": {
     "name": "SILERIO · Hospital Index",
@@ -191,8 +191,8 @@
       "integrationBranch": "features/develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [
         {
           "name": "features/develop",
@@ -1058,6 +1058,36 @@
             "status": "observado",
             "runs": [
               {
+                "id": 49969997762,
+                "name": "docker in /. - Update #1797117340",
+                "branch": "features/develop",
+                "sha": "d5b78275b19212cdd0fac759dc00d05ce9090915",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/actions/runs/49969997762",
+                "updatedAt": "2026-12-17T03:44:23Z"
+              },
+              {
+                "id": 49969997745,
+                "name": "nuget in /. - Update #1797117350",
+                "branch": "features/develop",
+                "sha": "d5b78275b19212cdd0fac759dc00d05ce9090915",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/actions/runs/49969997745",
+                "updatedAt": "2026-12-17T03:45:44Z"
+              },
+              {
+                "id": 49969997728,
+                "name": "github_actions in /. - Update #1797117348",
+                "branch": "features/develop",
+                "sha": "d5b78275b19212cdd0fac759dc00d05ce9090915",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/actions/runs/49969997728",
+                "updatedAt": "2026-12-17T03:44:24Z"
+              },
+              {
                 "id": 49186343376,
                 "name": ".NET CI Pipeline",
                 "branch": "features/develop",
@@ -1300,6 +1330,36 @@
         }
       ],
       "recentRuns": [
+        {
+          "id": 49969997762,
+          "name": "docker in /. - Update #1797117340",
+          "branch": "features/develop",
+          "sha": "d5b78275b19212cdd0fac759dc00d05ce9090915",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/actions/runs/49969997762",
+          "updatedAt": "2026-12-17T03:44:23Z"
+        },
+        {
+          "id": 49969997745,
+          "name": "nuget in /. - Update #1797117350",
+          "branch": "features/develop",
+          "sha": "d5b78275b19212cdd0fac759dc00d05ce9090915",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/actions/runs/49969997745",
+          "updatedAt": "2026-12-17T03:45:44Z"
+        },
+        {
+          "id": 49969997728,
+          "name": "github_actions in /. - Update #1797117348",
+          "branch": "features/develop",
+          "sha": "d5b78275b19212cdd0fac759dc00d05ce9090915",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/actions/runs/49969997728",
+          "updatedAt": "2026-12-17T03:44:24Z"
+        },
         {
           "id": 49186343376,
           "name": ".NET CI Pipeline",
@@ -1569,36 +1629,6 @@
           "conclusion": "failure",
           "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/actions/runs/48465436274",
           "updatedAt": "2026-12-10T03:36:36Z"
-        },
-        {
-          "id": 48465433464,
-          "name": ".NET CI Pipeline",
-          "branch": "dependabot/docker/features/develop/dotnet/sdk-11.0",
-          "sha": "027dc9c7b1ee97c19e472de34dbf096a6e8e1f1a",
-          "status": "completed",
-          "conclusion": "failure",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/actions/runs/48465433464",
-          "updatedAt": "2026-12-10T03:36:19Z"
-        },
-        {
-          "id": 48465347669,
-          "name": "docker in /. - Update #1775419963",
-          "branch": "features/develop",
-          "sha": "c4233c14f31528a0848557b5d37b19b206b0d777",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/actions/runs/48465347669",
-          "updatedAt": "2026-12-10T03:34:42Z"
-        },
-        {
-          "id": 48465347601,
-          "name": "nuget in /. - Update #1775419957",
-          "branch": "features/develop",
-          "sha": "c4233c14f31528a0848557b5d37b19b206b0d777",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/actions/runs/48465347601",
-          "updatedAt": "2026-12-10T03:38:32Z"
         }
       ],
       "components": {
@@ -1625,8 +1655,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [
         {
           "name": "develop",
@@ -14559,8 +14589,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [
         {
           "name": "develop",
@@ -19998,8 +20028,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [
         {
           "name": "develop",
@@ -21639,8 +21669,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [
         {
           "name": "develop",
@@ -38044,8 +38074,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [
         {
           "name": "develop",
@@ -39261,8 +39291,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [
         {
           "name": "develop",
@@ -63723,8 +63753,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [
         {
           "name": "develop",
@@ -69644,8 +69674,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [
         {
           "name": "develop",
@@ -87324,8 +87354,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [
         {
           "name": "develop",
@@ -91250,8 +91280,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [
         {
           "name": "develop",
@@ -111380,8 +111410,8 @@
       "name": "Documentacion institucional SIIT",
       "repository": "ITD-CoordinacionCC/itd.siit.docs",
       "status": "vacio",
-      "indexedAt": "2026-12-17T03:37:00.405Z",
-      "lastAttemptAt": "2026-12-17T03:37:00.405Z",
+      "indexedAt": "2026-12-17T04:20:30.701Z",
+      "lastAttemptAt": "2026-12-17T04:20:30.701Z",
       "branches": [],
       "coverage": "Solo metadatos y ramas; el contenido documental requiere revision."
     }
