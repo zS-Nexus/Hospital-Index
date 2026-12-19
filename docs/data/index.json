@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:28:58.234Z",
+  "generatedAt": "2026-12-19T17:56:26.477Z",
   "collectionMethod": "github-rest",
   "project": {
     "name": "SILERIO · Hospital Index",
@@ -191,8 +191,8 @@
       "integrationBranch": "features/develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [
         {
           "name": "features/develop",
@@ -1655,8 +1655,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [
         {
           "name": "develop",
@@ -14589,8 +14589,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [
         {
           "name": "develop",
@@ -20028,8 +20028,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [
         {
           "name": "develop",
@@ -21669,8 +21669,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [
         {
           "name": "develop",
@@ -38024,8 +38024,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [
         {
           "name": "develop",
@@ -39241,8 +39241,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [
         {
           "name": "develop",
@@ -63703,8 +63703,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [
         {
           "name": "develop",
@@ -69623,9 +69623,9 @@
       "defaultBranch": "develop",
       "integrationBranch": "develop",
       "visibility": "public",
-      "status": "parcial",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "status": "ok",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [
         {
           "name": "develop",
@@ -72337,7 +72337,7 @@
           },
           "lastChangeDetectedAt": "2026-12-14T17:46:03.481Z",
           "ci": {
-            "status": "desconocido",
+            "status": "sin_ejecucion_observada",
             "runs": []
           }
         },
@@ -72961,8 +72961,19 @@
           "changes": null,
           "lastChangeDetectedAt": "2026-12-11T08:26:48.638Z",
           "ci": {
-            "status": "desconocido",
-            "runs": []
+            "status": "observado",
+            "runs": [
+              {
+                "id": 48469749374,
+                "name": "TAIH_TrabajoSocial_service",
+                "branch": "feature/api-base",
+                "sha": "681670cbc51589907cc52f939b795ee203a82046",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48469749374",
+                "updatedAt": "2026-12-10T04:10:52Z"
+              }
+            ]
           }
         },
         {
@@ -74203,8 +74214,19 @@
           "changes": null,
           "lastChangeDetectedAt": "2026-12-11T08:26:48.638Z",
           "ci": {
-            "status": "desconocido",
-            "runs": []
+            "status": "observado",
+            "runs": [
+              {
+                "id": 48470493457,
+                "name": "TAIH_TrabajoSocial_service",
+                "branch": "feature/atencion-egreso",
+                "sha": "0c34469822d63f3c83ae66e4d085d653434add29",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48470493457",
+                "updatedAt": "2026-12-10T04:16:44Z"
+              }
+            ]
           }
         },
         {
@@ -74293,7 +74315,7 @@
           "changes": null,
           "lastChangeDetectedAt": "2026-12-11T08:26:48.638Z",
           "ci": {
-            "status": "desconocido",
+            "status": "sin_ejecucion_observada",
             "runs": []
           }
         },
@@ -76717,8 +76739,19 @@
           "changes": null,
           "lastChangeDetectedAt": "2026-12-11T08:26:48.638Z",
           "ci": {
-            "status": "desconocido",
-            "runs": []
+            "status": "observado",
+            "runs": [
+              {
+                "id": 48739130594,
+                "name": "TAIH_TrabajoSocial_service",
+                "branch": "feature/frontend-trabajo-social",
+                "sha": "0f262d2b5599d3e7e4eba518841b384205441603",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48739130594",
+                "updatedAt": "2026-12-11T07:48:43Z"
+              }
+            ]
           }
         },
         {
@@ -79405,8 +79438,19 @@
           "changes": null,
           "lastChangeDetectedAt": "2026-12-14T09:00:43.381Z",
           "ci": {
-            "status": "desconocido",
-            "runs": []
+            "status": "observado",
+            "runs": [
+              {
+                "id": 49233350781,
+                "name": "TAIH_TrabajoSocial_service",
+                "branch": "feature/integracion-modulos-docker",
+                "sha": "e80432a2a6e3a13a88e080eb15ae5eda00c925fd",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/49233350781",
+                "updatedAt": "2026-12-14T07:15:08Z"
+              }
+            ]
           }
         },
         {
@@ -81999,8 +82043,19 @@
           },
           "lastChangeDetectedAt": "2026-12-11T16:17:21.973Z",
           "ci": {
-            "status": "desconocido",
-            "runs": []
+            "status": "observado",
+            "runs": [
+              {
+                "id": 48821144729,
+                "name": "TAIH_TrabajoSocial_service",
+                "branch": "feature/integracion-piso-seguridad",
+                "sha": "5ba42d5b73ed6a95b9abf7702716f5111ae51e6b",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48821144729",
+                "updatedAt": "2026-12-11T16:08:33Z"
+              }
+            ]
           }
         },
         {
@@ -84045,8 +84100,19 @@
           "changes": null,
           "lastChangeDetectedAt": "2026-12-11T08:26:48.638Z",
           "ci": {
-            "status": "desconocido",
-            "runs": []
+            "status": "observado",
+            "runs": [
+              {
+                "id": 48474991489,
+                "name": "TAIH_TrabajoSocial_service",
+                "branch": "feature/recursos-humanos-integracion",
+                "sha": "13804ba4be185852288c8c6f04c1d3b99f488469",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48474991489",
+                "updatedAt": "2026-12-10T04:52:29Z"
+              }
+            ]
           }
         },
         {
@@ -86755,8 +86821,19 @@
           },
           "lastChangeDetectedAt": "2026-12-14T17:46:03.481Z",
           "ci": {
-            "status": "desconocido",
-            "runs": []
+            "status": "observado",
+            "runs": [
+              {
+                "id": 49333760581,
+                "name": "TAIH_TrabajoSocial_service",
+                "branch": "fix/quirofano-tokens-seguridad",
+                "sha": "709b436caae7b4d08347d0d9b08878e1e48fec43",
+                "status": "completed",
+                "conclusion": "success",
+                "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/49333760581",
+                "updatedAt": "2026-12-14T16:23:50Z"
+              }
+            ]
           }
         },
         {
@@ -86785,7 +86862,7 @@
           "changes": null,
           "lastChangeDetectedAt": "2026-12-11T08:26:48.638Z",
           "ci": {
-            "status": "desconocido",
+            "status": "sin_ejecucion_observada",
             "runs": []
           }
         },
@@ -86815,7 +86892,7 @@
           "changes": null,
           "lastChangeDetectedAt": "2026-12-11T08:26:48.638Z",
           "ci": {
-            "status": "desconocido",
+            "status": "sin_ejecucion_observada",
             "runs": []
           }
         },
@@ -86875,7 +86952,7 @@
           "changes": null,
           "lastChangeDetectedAt": "2026-12-11T08:26:48.638Z",
           "ci": {
-            "status": "desconocido",
+            "status": "sin_ejecucion_observada",
             "runs": []
           }
         }
@@ -87051,15 +87128,164 @@
           "base": "develop"
         }
       ],
-      "recentRuns": null,
+      "recentRuns": [
+        {
+          "id": 49333760581,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "fix/quirofano-tokens-seguridad",
+          "sha": "709b436caae7b4d08347d0d9b08878e1e48fec43",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/49333760581",
+          "updatedAt": "2026-12-14T16:23:50Z"
+        },
+        {
+          "id": 49328346300,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "fix/quirofano-tokens-seguridad",
+          "sha": "ff610f0ce94d02ceb2f2f7b63dc076954047d302",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/49328346300",
+          "updatedAt": "2026-12-14T15:59:02Z"
+        },
+        {
+          "id": 49233350781,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/integracion-modulos-docker",
+          "sha": "e80432a2a6e3a13a88e080eb15ae5eda00c925fd",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/49233350781",
+          "updatedAt": "2026-12-14T07:15:08Z"
+        },
+        {
+          "id": 49232899711,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/integracion-modulos-docker",
+          "sha": "dfd7a5995d0550b2449ac31dd44977d386c69fa3",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/49232899711",
+          "updatedAt": "2026-12-14T07:12:02Z"
+        },
+        {
+          "id": 48821144729,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/integracion-piso-seguridad",
+          "sha": "5ba42d5b73ed6a95b9abf7702716f5111ae51e6b",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48821144729",
+          "updatedAt": "2026-12-11T16:08:33Z"
+        },
+        {
+          "id": 48814988297,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/integracion-piso-seguridad",
+          "sha": "216acd895b546b8ba80b464d2aabb38517ac0caf",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48814988297",
+          "updatedAt": "2026-12-11T15:35:53Z"
+        },
+        {
+          "id": 48749994142,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/integracion-piso-seguridad",
+          "sha": "6fd578cd273e514255ec8b5aaa5f36a72ab146f7",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48749994142",
+          "updatedAt": "2026-12-11T09:02:57Z"
+        },
+        {
+          "id": 48739130594,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/frontend-trabajo-social",
+          "sha": "0f262d2b5599d3e7e4eba518841b384205441603",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48739130594",
+          "updatedAt": "2026-12-11T07:48:43Z"
+        },
+        {
+          "id": 48722693559,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/integracion-piso-seguridad",
+          "sha": "3881a3ddb76c2a53a68ed18af2123ec8e1eb9a08",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48722693559",
+          "updatedAt": "2026-12-11T05:44:23Z"
+        },
+        {
+          "id": 48498477000,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/integracion-piso-seguridad",
+          "sha": "f5fca4e0a26f6106b822ac03d69f90eb4b361af9",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48498477000",
+          "updatedAt": "2026-12-10T07:48:03Z"
+        },
+        {
+          "id": 48474991489,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/recursos-humanos-integracion",
+          "sha": "13804ba4be185852288c8c6f04c1d3b99f488469",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48474991489",
+          "updatedAt": "2026-12-10T04:52:29Z"
+        },
+        {
+          "id": 48470493457,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/atencion-egreso",
+          "sha": "0c34469822d63f3c83ae66e4d085d653434add29",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48470493457",
+          "updatedAt": "2026-12-10T04:16:44Z"
+        },
+        {
+          "id": 48469749374,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/api-base",
+          "sha": "681670cbc51589907cc52f939b795ee203a82046",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48469749374",
+          "updatedAt": "2026-12-10T04:10:52Z"
+        },
+        {
+          "id": 48247408338,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/api-base",
+          "sha": "ac26bc224fd19d9e0cee7c96c6f498d838de77ec",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48247408338",
+          "updatedAt": "2026-12-09T06:55:36Z"
+        },
+        {
+          "id": 48244569751,
+          "name": "TAIH_TrabajoSocial_service",
+          "branch": "feature/api-base",
+          "sha": "1e38705c14f5340b28cd86dc3147e094170191f1",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/actions/runs/48244569751",
+          "updatedAt": "2026-12-09T06:34:01Z"
+        }
+      ],
       "components": {
         "issues": "ok",
         "pulls": "ok",
-        "ci": "error"
+        "ci": "ok"
       },
-      "warnings": [
-        "No se pudo actualizar ci; no equivale a ausencia de actividad."
-      ],
+      "warnings": [],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -87078,8 +87304,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [
         {
           "name": "develop",
@@ -91004,8 +91230,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [
         {
           "name": "develop",
@@ -111134,8 +111360,8 @@
       "name": "Documentacion institucional SIIT",
       "repository": "ITD-CoordinacionCC/itd.siit.docs",
       "status": "vacio",
-      "indexedAt": "2026-12-19T17:28:58.234Z",
-      "lastAttemptAt": "2026-12-19T17:28:58.234Z",
+      "indexedAt": "2026-12-19T17:56:26.477Z",
+      "lastAttemptAt": "2026-12-19T17:56:26.477Z",
       "branches": [],
       "coverage": "Solo metadatos y ramas; el contenido documental requiere revision."
     }
