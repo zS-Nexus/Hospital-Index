@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:59:49.464Z",
+  "generatedAt": "2026-12-20T11:28:40.944Z",
   "collectionMethod": "github-rest",
   "project": {
     "name": "SILERIO · Hospital Index",
@@ -190,9 +190,9 @@
       "defaultBranch": "features/develop",
       "integrationBranch": "features/develop",
       "visibility": "public",
-      "status": "ok",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "status": "parcial",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [
         {
           "name": "features/develop",
@@ -1162,173 +1162,7 @@
         }
       ],
       "issues": [],
-      "pulls": [
-        {
-          "number": 11,
-          "title": "Bump the nuget-menores group with 3 updates",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/pull/11",
-          "updatedAt": "2026-12-10T06:04:51Z",
-          "labels": [
-            "dependencies",
-            ".NET"
-          ],
-          "assignees": [],
-          "mergedAt": "2026-12-10T06:04:41Z",
-          "headSha": "cc07a821e1b190589be85c5eedd3a76d7a736906",
-          "base": "features/develop"
-        },
-        {
-          "number": 10,
-          "title": "Bump Microsoft.NET.Test.Sdk from 17.14.1 to 18.13.0",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/pull/10",
-          "updatedAt": "2026-12-10T04:47:01Z",
-          "labels": [
-            "dependencies",
-            ".NET"
-          ],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "dbe460d1633041984602d8f39bdc575cae6836bc",
-          "base": "features/develop"
-        },
-        {
-          "number": 9,
-          "title": "Bump Microsoft.Extensions.Hosting from 10.0.15 to 11.0.1",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/pull/9",
-          "updatedAt": "2026-12-10T04:47:00Z",
-          "labels": [
-            "dependencies",
-            ".NET"
-          ],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "9a01d8bfc221931e8f8d64f2a1d5a3412484d63b",
-          "base": "features/develop"
-        },
-        {
-          "number": 8,
-          "title": "Bump Microsoft.Bcl.Cryptography from 10.0.16 to 11.0.1",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/pull/8",
-          "updatedAt": "2026-12-10T04:47:00Z",
-          "labels": [
-            "dependencies",
-            ".NET"
-          ],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "a03d070bfdee7b2e183c31457f59f0bc932918e2",
-          "base": "features/develop"
-        },
-        {
-          "number": 7,
-          "title": "Bump MediatR from 12.5.0 to 15.0.0",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/pull/7",
-          "updatedAt": "2026-12-10T04:46:59Z",
-          "labels": [
-            "dependencies",
-            ".NET"
-          ],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "826209307c343b70b057b1947b9db4fb45e8b2b5",
-          "base": "features/develop"
-        },
-        {
-          "number": 6,
-          "title": "Bump coverlet.collector from 6.0.4 to 10.1.1",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/pull/6",
-          "updatedAt": "2026-12-10T04:46:59Z",
-          "labels": [
-            "dependencies",
-            ".NET"
-          ],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "e584f02ca6e26f759115f649193b1c80a6f70cc7",
-          "base": "features/develop"
-        },
-        {
-          "number": 5,
-          "title": "Bump aquasecurity/trivy-action from 0.28.0 to 0.36.0",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/pull/5",
-          "updatedAt": "2026-12-10T04:48:55Z",
-          "labels": [
-            "dependencies",
-            "github_actions"
-          ],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "4b30702c4f7d186711e519ae05e2706e651c8719",
-          "base": "features/develop"
-        },
-        {
-          "number": 4,
-          "title": "Bump actions/checkout from 4 to 7",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/pull/4",
-          "updatedAt": "2026-12-10T04:48:47Z",
-          "labels": [
-            "dependencies",
-            "github_actions"
-          ],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "20448b05cd65a1c7205cf10f78f3a08c2178597b",
-          "base": "features/develop"
-        },
-        {
-          "number": 3,
-          "title": "Bump actions/setup-dotnet from 4 to 6",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/pull/3",
-          "updatedAt": "2026-12-10T04:48:44Z",
-          "labels": [
-            "dependencies",
-            "github_actions"
-          ],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "427f135f5f37d518964b3395eb25f45f3e94b4cd",
-          "base": "features/develop"
-        },
-        {
-          "number": 2,
-          "title": "Bump actions/upload-artifact from 4 to 7",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/pull/2",
-          "updatedAt": "2026-12-10T04:48:51Z",
-          "labels": [
-            "dependencies",
-            "github_actions"
-          ],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "3b3462ca1c09260497327c37103333574c8fb093",
-          "base": "features/develop"
-        },
-        {
-          "number": 1,
-          "title": "Bump dotnet/sdk from 10.0 to 11.0",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Seguridad/pull/1",
-          "updatedAt": "2026-12-10T04:47:00Z",
-          "labels": [
-            "dependencies",
-            "docker"
-          ],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "027dc9c7b1ee97c19e472de34dbf096a6e8e1f1a",
-          "base": "features/develop"
-        }
-      ],
+      "pulls": null,
       "recentRuns": [
         {
           "id": 49969997762,
@@ -1633,10 +1467,12 @@
       ],
       "components": {
         "issues": "ok",
-        "pulls": "ok",
+        "pulls": "error",
         "ci": "ok"
       },
-      "warnings": [],
+      "warnings": [
+        "No se pudo actualizar pulls; no equivale a ausencia de actividad."
+      ],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -1654,9 +1490,9 @@
       "defaultBranch": "develop",
       "integrationBranch": "develop",
       "visibility": "public",
-      "status": "ok",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "status": "parcial",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [
         {
           "name": "develop",
@@ -14517,32 +14353,7 @@
         }
       ],
       "issues": [],
-      "pulls": [
-        {
-          "number": 2,
-          "title": "Integra las bandejas y flujos guiados de Almacén",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Almacen/pull/2",
-          "updatedAt": "2026-12-11T09:40:59Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:40:59Z",
-          "headSha": "a2cb4f2d8f36807e53a9482f877da89b8b218c5a",
-          "base": "develop"
-        },
-        {
-          "number": 1,
-          "title": "Integrar frontend de Almacen, recepcion guiada y alertas de Urgencias",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Almacen/pull/1",
-          "updatedAt": "2026-12-11T04:04:13Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T04:04:13Z",
-          "headSha": "6d0af8716d3bcaa93390111d144244f287350587",
-          "base": "develop"
-        }
-      ],
+      "pulls": null,
       "recentRuns": [
         {
           "id": 48756230800,
@@ -14567,10 +14378,12 @@
       ],
       "components": {
         "issues": "ok",
-        "pulls": "ok",
+        "pulls": "error",
         "ci": "ok"
       },
-      "warnings": [],
+      "warnings": [
+        "No se pudo actualizar pulls; no equivale a ausencia de actividad."
+      ],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -14588,9 +14401,9 @@
       "defaultBranch": "main",
       "integrationBranch": "main",
       "visibility": "public",
-      "status": "ok",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "status": "parcial",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [
         {
           "name": "develop",
@@ -19232,476 +19045,7 @@
           ]
         }
       ],
-      "pulls": [
-        {
-          "number": 77,
-          "title": "feat(api): recibir solicitudes de cita de Piso Hospitalario (REC-003)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/77",
-          "updatedAt": "2026-12-14T06:17:12Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T06:17:10Z",
-          "headSha": "7a33413af6ab25af70c21e9e1db69c4dbbfd8738",
-          "base": "main"
-        },
-        {
-          "number": 75,
-          "title": "docs(peticiones): anotar la respuesta de Trabajo Social y Piso",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/75",
-          "updatedAt": "2026-12-11T08:52:00Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T08:51:58Z",
-          "headSha": "ad42b91cac952efbf88e99c406ad290f76a12d1d",
-          "base": "main"
-        },
-        {
-          "number": 73,
-          "title": "feat(web): aplicar el tema verde institucional con Bootstrap",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/73",
-          "updatedAt": "2026-12-11T08:05:14Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T08:05:12Z",
-          "headSha": "de0b28a83748a234a944cba952081f0b58613160",
-          "base": "main"
-        },
-        {
-          "number": 71,
-          "title": "docs(peticiones): aceptar ENV-006 y ENV-007 con la API de Imagenologia",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/71",
-          "updatedAt": "2026-12-11T07:24:27Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T07:24:23Z",
-          "headSha": "898f4ccc4d764927d49ca9d516a4c43da7ddf23c",
-          "base": "main"
-        },
-        {
-          "number": 69,
-          "title": "fix(referencias): enviar a Urgencias en data.attributes como acordamos",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/69",
-          "updatedAt": "2026-12-11T07:11:09Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T07:11:07Z",
-          "headSha": "8de1bd818f7bf4fc94d90a00ad06c47d4d91bce0",
-          "base": "main"
-        },
-        {
-          "number": 67,
-          "title": "fix(estudios): usar la API que implemento Imagenologia",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/67",
-          "updatedAt": "2026-12-11T06:56:17Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T06:56:14Z",
-          "headSha": "4f3a33d7aeac2dc4b1a1ec444a438c0a9ff66105",
-          "base": "main"
-        },
-        {
-          "number": 65,
-          "title": "fix(farmacia): leer la busqueda de medicamentos como la implemento",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/65",
-          "updatedAt": "2026-12-11T06:40:08Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T06:40:06Z",
-          "headSha": "45b8b317f32bb3273340b8717dd6873eb038c427",
-          "base": "main"
-        },
-        {
-          "number": 63,
-          "title": "fix(referencias): leer la respuesta de Urgencias como la implemento",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/63",
-          "updatedAt": "2026-12-11T06:26:43Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T06:26:40Z",
-          "headSha": "4d631d11d5d2318e433042f5e8ef3d57286abd20",
-          "base": "main"
-        },
-        {
-          "number": 61,
-          "title": "chore(demo): ampliar los datos de demostracion para probar la interfaz",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/61",
-          "updatedAt": "2026-12-11T06:26:35Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T06:26:33Z",
-          "headSha": "8236a342780ad9b3e04e839f5d44946585eabcb8",
-          "base": "main"
-        },
-        {
-          "number": 59,
-          "title": "feat(referencias): referir a Quirofano con su contrato acordado",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/59",
-          "updatedAt": "2026-12-11T03:49:08Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T03:49:06Z",
-          "headSha": "35e72e88a84b0646ad7b00bd00afed041041d3de",
-          "base": "main"
-        },
-        {
-          "number": 57,
-          "title": "feat(db): datos de demostracion para la base de desarrollo",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/57",
-          "updatedAt": "2026-12-11T02:56:12Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T02:56:10Z",
-          "headSha": "1bf1298c0d4d3212b869b49dacb6b0eb41c295c4",
-          "base": "main"
-        },
-        {
-          "number": 55,
-          "title": "feat(externa): citas de un paciente para Trabajo Social",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/55",
-          "updatedAt": "2026-12-11T02:33:22Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T02:33:19Z",
-          "headSha": "7197449c883e7257e81dd84197cb50c80af39436",
-          "base": "main"
-        },
-        {
-          "number": 53,
-          "title": "feat(referencias): referir paciente a otro servicio",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/53",
-          "updatedAt": "2026-12-11T02:17:59Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T02:17:57Z",
-          "headSha": "803e0d65ad45607c9b06f0774a37ca64efd8733e",
-          "base": "main"
-        },
-        {
-          "number": 52,
-          "title": "feat(estudios): consultar el resultado de un estudio",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/52",
-          "updatedAt": "2026-12-11T02:16:35Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T02:16:07Z",
-          "headSha": "93017b5f506b90ba880dd0780acb86a1faaad5eb",
-          "base": "main"
-        },
-        {
-          "number": 51,
-          "title": "feat(estudios): solicitar estudio de imagen a Imagenologia",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/51",
-          "updatedAt": "2026-12-11T01:28:50Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T01:28:47Z",
-          "headSha": "929e27d664aca4114c795307b39eab72391b5ed4",
-          "base": "main"
-        },
-        {
-          "number": 50,
-          "title": "feat(indicadores): consultar indicadores de oportunidad",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/50",
-          "updatedAt": "2026-12-10T22:14:12Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T22:14:09Z",
-          "headSha": "ffd1e7fbf8af46a29cc16f39458b25266332c6ce",
-          "base": "main"
-        },
-        {
-          "number": 49,
-          "title": "feat(recetas): emitir receta y enviarla a Farmacia",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/49",
-          "updatedAt": "2026-12-10T22:11:12Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T22:11:10Z",
-          "headSha": "88e1d241ee4065bab3a9907e8ce8694ce5955f4c",
-          "base": "main"
-        },
-        {
-          "number": 48,
-          "title": "feat(consultas): consultar hoja de indicaciones",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/48",
-          "updatedAt": "2026-12-10T21:27:22Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T21:27:20Z",
-          "headSha": "7c1a0e8eedf5d226a4283786e7916f4deb8e6183",
-          "base": "main"
-        },
-        {
-          "number": 47,
-          "title": "feat(consultas): cerrar consulta y enviarla al expediente",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/47",
-          "updatedAt": "2026-12-10T21:04:09Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T21:04:05Z",
-          "headSha": "3424a6389183859dcc6dff599faccde9fffe09dc",
-          "base": "main"
-        },
-        {
-          "number": 46,
-          "title": "feat(citas): cancelar cita y liberar su espacio",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/46",
-          "updatedAt": "2026-12-10T20:35:17Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T20:35:14Z",
-          "headSha": "13a06ae5399480dff3c47f7a5f6d614a9c5c991a",
-          "base": "main"
-        },
-        {
-          "number": 45,
-          "title": "feat(historial): consultar historial de consultas del paciente",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/45",
-          "updatedAt": "2026-12-10T17:51:08Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T17:51:05Z",
-          "headSha": "cc460b4264e34ee0f6b015cf48478e38e6db2b0a",
-          "base": "main"
-        },
-        {
-          "number": 44,
-          "title": "feat(acciones): registrar acciones preventivas en la consulta",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/44",
-          "updatedAt": "2026-12-10T17:35:54Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T17:35:51Z",
-          "headSha": "e63ccb270c2dfc077cb303b43fd135ac3549f127",
-          "base": "main"
-        },
-        {
-          "number": 43,
-          "title": "feat(notas): registrar nota de evolucion en la consulta",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/43",
-          "updatedAt": "2026-12-10T17:24:49Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T17:24:47Z",
-          "headSha": "a0a5d6b31f2965ba8f6c5425131adfc8de6abfec",
-          "base": "main"
-        },
-        {
-          "number": 42,
-          "title": "feat(diagnosticos): registrar diagnosticos cie-10 en la consulta",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/42",
-          "updatedAt": "2026-12-10T16:47:09Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T16:47:07Z",
-          "headSha": "c3a5b2a5bb112200bbeae3544dcdbca4460efeae",
-          "base": "main"
-        },
-        {
-          "number": 41,
-          "title": "feat(consultas): iniciar la consulta de una cita en espera",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/41",
-          "updatedAt": "2026-12-10T16:27:12Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T16:27:09Z",
-          "headSha": "3a261cd226437aa4e20e3e294eb2529aa340e364",
-          "base": "main"
-        },
-        {
-          "number": 40,
-          "title": "ci(pruebas): correr los proyectos de prueba en serie",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/40",
-          "updatedAt": "2026-12-10T16:22:11Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T16:22:08Z",
-          "headSha": "9fb87b508e9617d81b7d5adf8fe28cc9b7708402",
-          "base": "main"
-        },
-        {
-          "number": 39,
-          "title": "feat(medicamentos): buscar medicamentos del cuadro basico",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/39",
-          "updatedAt": "2026-12-10T15:58:08Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T15:58:05Z",
-          "headSha": "42a526c9ec4df40ce83297a3e58029a4acd15cc6",
-          "base": "main"
-        },
-        {
-          "number": 37,
-          "title": "feat(agenda): consultar la agenda del medico",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/37",
-          "updatedAt": "2026-12-10T15:54:32Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T15:54:29Z",
-          "headSha": "0a04e8e9527dd1862094755e8502986d12084555",
-          "base": "main"
-        },
-        {
-          "number": 36,
-          "title": "feat(citas): registrar la llegada del paciente",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/36",
-          "updatedAt": "2026-12-10T11:53:54Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T11:53:52Z",
-          "headSha": "29eed38567e396e73e15fa936be69acf598d8722",
-          "base": "main"
-        },
-        {
-          "number": 35,
-          "title": "feat(auth): adoptar la autenticacion del contrato del hospital",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/35",
-          "updatedAt": "2026-12-10T11:37:27Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T11:37:24Z",
-          "headSha": "8ccf4fa75d30373d9823f110f5dae13f01f9fe18",
-          "base": "main"
-        },
-        {
-          "number": 33,
-          "title": "feat(citas): reprogramar cita a otro espacio libre",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/33",
-          "updatedAt": "2026-12-10T11:18:04Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T11:18:02Z",
-          "headSha": "6206a8af98895ae88ac0a82ab72c423ac43d1b79",
-          "base": "main"
-        },
-        {
-          "number": 32,
-          "title": "feat(citas): agendar cita en un espacio libre",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/32",
-          "updatedAt": "2026-12-10T10:59:03Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T10:59:00Z",
-          "headSha": "64c23095573b2f3940301ff8afba1be7a4e84513",
-          "base": "main"
-        },
-        {
-          "number": 31,
-          "title": "feat(api): buscar paciente derechohabiente en Trabajo Social (CU-03)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/31",
-          "updatedAt": "2026-12-10T10:38:06Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T10:38:03Z",
-          "headSha": "6ae530d13fcb3e6e7630be091c9d50085899fdf1",
-          "base": "main"
-        },
-        {
-          "number": 30,
-          "title": "feat(api): consultar disponibilidad de citas (CU-02)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/30",
-          "updatedAt": "2026-12-10T10:16:43Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T10:16:41Z",
-          "headSha": "49c79adab8a6207d42fcbf2c745da4390986f8ee",
-          "base": "main"
-        },
-        {
-          "number": 29,
-          "title": "feat(api): programar el horario de atencion de un medico (CU-01)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/29",
-          "updatedAt": "2026-12-10T05:51:54Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T05:51:52Z",
-          "headSha": "9d8412ab1c7243e61d794c77387ea66e1b8ec108",
-          "base": "main"
-        },
-        {
-          "number": 28,
-          "title": "feat(api): crear el esqueleto de la solucion",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/28",
-          "updatedAt": "2026-12-10T05:23:11Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T05:23:08Z",
-          "headSha": "c4a0d6ba6d6e1841b81c09895f97b3054e9b0133",
-          "base": "main"
-        },
-        {
-          "number": 27,
-          "title": "chore(repo): quitar archivos de configuracion local",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/27",
-          "updatedAt": "2026-12-10T04:38:23Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "be6b82bedf5f51a9a9d4c5750b854fe3c13aab3a",
-          "base": "main"
-        },
-        {
-          "number": 25,
-          "title": "docs(casos-uso): documentar casos de uso, archivos base y peticiones",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/25",
-          "updatedAt": "2026-12-10T04:31:31Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T04:14:42Z",
-          "headSha": "6e3f6a1156631945032a6ee6d2def44204e878b5",
-          "base": "main"
-        },
-        {
-          "number": 1,
-          "title": "ci(ce): configurar CI para Consulta Externa",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ConsultaExterna/pull/1",
-          "updatedAt": "2026-12-08T23:13:28Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "da052980ee1839ef57d9d494fce7f5ce765e6079",
-          "base": "develop"
-        }
-      ],
+      "pulls": null,
       "recentRuns": [
         {
           "id": 49225792783,
@@ -20006,10 +19350,12 @@
       ],
       "components": {
         "issues": "ok",
-        "pulls": "ok",
+        "pulls": "error",
         "ci": "ok"
       },
-      "warnings": [],
+      "warnings": [
+        "No se pudo actualizar pulls; no equivale a ausencia de actividad."
+      ],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -20027,9 +19373,9 @@
       "defaultBranch": "main",
       "integrationBranch": "main",
       "visibility": "public",
-      "status": "ok",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "status": "parcial",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [
         {
           "name": "develop",
@@ -21515,44 +20861,7 @@
         }
       ],
       "issues": [],
-      "pulls": [
-        {
-          "number": 3,
-          "title": "Features/expediente clinico",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/pull/3",
-          "updatedAt": "2026-12-14T17:50:33Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T17:50:26Z",
-          "headSha": "eebe537826058f7f7f8d5a1b21b51eb9bc5a4c6d",
-          "base": "main"
-        },
-        {
-          "number": 2,
-          "title": "Develop",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/pull/2",
-          "updatedAt": "2026-11-27T06:46:26Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-11-27T06:46:26Z",
-          "headSha": "0b3c2f79c507543abccd84735007185206cc4108",
-          "base": "main"
-        },
-        {
-          "number": 1,
-          "title": "Features/workflows",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_ExpedienteClinico/pull/1",
-          "updatedAt": "2026-11-27T06:37:27Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-11-27T06:37:27Z",
-          "headSha": "d24b71809f8a685bb9d868e278b797a59986b5d8",
-          "base": "develop"
-        }
-      ],
+      "pulls": null,
       "recentRuns": [
         {
           "id": 49352716421,
@@ -21647,10 +20956,12 @@
       ],
       "components": {
         "issues": "ok",
-        "pulls": "ok",
+        "pulls": "error",
         "ci": "ok"
       },
-      "warnings": [],
+      "warnings": [
+        "No se pudo actualizar pulls; no equivale a ausencia de actividad."
+      ],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -21668,9 +20979,9 @@
       "defaultBranch": "develop",
       "integrationBranch": "develop",
       "visibility": "public",
-      "status": "ok",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "status": "parcial",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [
         {
           "name": "develop",
@@ -36832,872 +36143,7 @@
           ]
         }
       ],
-      "pulls": [
-        {
-          "number": 108,
-          "title": "feat: el reporte de dependencias dentro de Estado de servicios",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/108",
-          "updatedAt": "2026-12-16T16:57:29Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-16T16:29:48Z",
-          "headSha": "380821874cb9ad8794694aaa018360c9c5533404",
-          "base": "develop"
-        },
-        {
-          "number": 107,
-          "title": "feat: ejemplos para todos los perfiles, según lo que pueden ver",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/107",
-          "updatedAt": "2026-12-16T16:57:30Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-16T16:20:48Z",
-          "headSha": "edaede2cf3e7f4149a78cc1e05f8d6cef7685e3c",
-          "base": "develop"
-        },
-        {
-          "number": 106,
-          "title": "Promoción de staging a main: lo que pidió el profe para la revisión",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/106",
-          "updatedAt": "2026-12-16T01:54:52Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-16T01:54:52Z",
-          "headSha": "2bf17a3bdc43dfe3eacb85d03b70dedabd3e2cc7",
-          "base": "main"
-        },
-        {
-          "number": 105,
-          "title": "Sube a staging: dos APIs, réplica, perfiles, estado de servicios y dependencias",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/105",
-          "updatedAt": "2026-12-16T01:53:04Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-16T01:52:57Z",
-          "headSha": "1b4b815a3196362e486db3556478a6115c7fff2d",
-          "base": "staging"
-        },
-        {
-          "number": 104,
-          "title": "fix: los scripts de replicación se pueden ejecutar en cualquier equipo",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/104",
-          "updatedAt": "2026-12-16T15:54:17Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-16T01:48:17Z",
-          "headSha": "cf6549500ecbc244df3024430155fcdccd0564e1",
-          "base": "develop"
-        },
-        {
-          "number": 103,
-          "title": "docs: reporte de dependencias y documentación al día",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/103",
-          "updatedAt": "2026-12-16T15:54:17Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-16T01:17:22Z",
-          "headSha": "f38e1080810e4b1e4b54b7dc821439099db2f9e5",
-          "base": "develop"
-        },
-        {
-          "number": 102,
-          "title": "feat: panel de disponibilidad de servicios",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/102",
-          "updatedAt": "2026-12-16T15:54:16Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-16T01:00:44Z",
-          "headSha": "5b0ed711210fcf36ff86a8be3d470e131c55eeb4",
-          "base": "develop"
-        },
-        {
-          "number": 101,
-          "title": "fix: rutas de la API externa y pantallas ocultas por perfil",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/101",
-          "updatedAt": "2026-12-16T15:54:17Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-16T00:51:43Z",
-          "headSha": "d30b5b7201eadcd2ba0a18323848534a504b34cb",
-          "base": "develop"
-        },
-        {
-          "number": 100,
-          "title": "CDU-18: cierre de auditoría Docker, SignalR intermodular y permisos",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/100",
-          "updatedAt": "2026-12-15T22:00:27Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-15T22:00:27Z",
-          "headSha": "280c7fb313e0c0f2157d08da41320b4e6d7e839f",
-          "base": "develop"
-        },
-        {
-          "number": 99,
-          "title": "CDU-22, CDU-23, CDU-24, CDU-25, CDU-28, CDU-29, CDU-30, CDU-31: filtrar ejemplos por rol",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/99",
-          "updatedAt": "2026-12-15T20:59:42Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-15T20:59:42Z",
-          "headSha": "e636cedd1efa6c0edb801f806c594f0ba4ae99bc",
-          "base": "develop"
-        },
-        {
-          "number": 98,
-          "title": "CDU transversal: refactoriza la solicitud del token de usuario",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/98",
-          "updatedAt": "2026-12-15T05:11:40Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "184e53043de1c016fae2746316dbe8df8746bc96",
-          "base": "develop"
-        },
-        {
-          "number": 97,
-          "title": "CDU-01 a CDU-09: separar APIs y configurar Docker",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/97",
-          "updatedAt": "2026-12-15T04:24:01Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-15T04:24:01Z",
-          "headSha": "6baad258b1cf94a16ff98ec21cb0a41b0571d843",
-          "base": "develop"
-        },
-        {
-          "number": 96,
-          "title": "Sube a staging: persona del token, vigencia de resurtibles y documentación",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/96",
-          "updatedAt": "2026-12-14T08:15:02Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": null,
-          "headSha": "8487e68b93dca1ea4fccb397662ec39ff8e42954",
-          "base": "staging"
-        },
-        {
-          "number": 95,
-          "title": "CDU-01 a CDU-09: separar APIs y configurar Docker",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/95",
-          "updatedAt": "2026-12-16T16:57:30Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T08:12:53Z",
-          "headSha": "47d51da945a7579a2579d657060dfaf4f8ca7eca",
-          "base": "develop"
-        },
-        {
-          "number": 94,
-          "title": "fix: la web actúa como su usuario, vigencia de resurtibles y ejemplos que fallaban",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/94",
-          "updatedAt": "2026-12-14T08:13:37Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T08:05:11Z",
-          "headSha": "f1a474c18513f8ae1086b67a7809474ae167f1ef",
-          "base": "develop"
-        },
-        {
-          "number": 93,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/93",
-          "updatedAt": "2026-12-14T07:01:56Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T07:01:56Z",
-          "headSha": "810fc0820ab32b21037c18a35f5fb7940bda2d74",
-          "base": "main"
-        },
-        {
-          "number": 92,
-          "title": "Sube a staging: criterios de aceptación y kit quirúrgico de Quirófano",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/92",
-          "updatedAt": "2026-12-14T06:59:25Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T06:59:25Z",
-          "headSha": "de5048f536a9bd0c3c87d2c8ae8dd236dd12fc8f",
-          "base": "staging"
-        },
-        {
-          "number": 91,
-          "title": "fix: acepta el kit quirúrgico con el formato de Quirófano",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/91",
-          "updatedAt": "2026-12-14T07:42:18Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T06:55:17Z",
-          "headSha": "0e1e2d3b78e7eaa1e25403013ad2d15be02689c5",
-          "base": "develop"
-        },
-        {
-          "number": 90,
-          "title": "Completa criterios CDU-01 a CDU-09 y CDU-27",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/90",
-          "updatedAt": "2026-12-14T00:57:59Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T00:57:59Z",
-          "headSha": "d8cb08dd1daff4d23b86c4452cc074c7da352003",
-          "base": "develop"
-        },
-        {
-          "number": 89,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/89",
-          "updatedAt": "2026-12-14T01:23:04Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-13T22:01:17Z",
-          "headSha": "3db4c83d67d70f9b38e0533f892f6cefb238b691",
-          "base": "main"
-        },
-        {
-          "number": 88,
-          "title": "Promoción de develop a staging",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/88",
-          "updatedAt": "2026-12-14T01:23:02Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-13T21:58:07Z",
-          "headSha": "41cccc81d27976457780c8834ff530b58821eee5",
-          "base": "staging"
-        },
-        {
-          "number": 87,
-          "title": "Docker Compose y avisos en tiempo real (SignalR)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/87",
-          "updatedAt": "2026-12-14T01:26:28Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-13T21:54:45Z",
-          "headSha": "20ba8bb1caf469d04f499140987ef5398e153897",
-          "base": "develop"
-        },
-        {
-          "number": 86,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/86",
-          "updatedAt": "2026-12-11T17:41:39Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T17:41:39Z",
-          "headSha": "a1369df254c387db6e3fa1414184a07efa0aaffd",
-          "base": "main"
-        },
-        {
-          "number": 85,
-          "title": "Promoción de develop a staging",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/85",
-          "updatedAt": "2026-12-11T17:39:44Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T17:39:44Z",
-          "headSha": "08ef165a1d60d4c3fcfc5be078c6812812bca445",
-          "base": "staging"
-        },
-        {
-          "number": 84,
-          "title": "Agrega ejemplos listos para la demostración en Swagger y en la web",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/84",
-          "updatedAt": "2026-12-11T17:41:58Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T17:37:15Z",
-          "headSha": "733173f0342a86a485407efdccb75555ad131036",
-          "base": "develop"
-        },
-        {
-          "number": 83,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/83",
-          "updatedAt": "2026-12-11T17:07:49Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T17:07:49Z",
-          "headSha": "e347f99866e73a42c047f6b37e5fe62f2fd27e63",
-          "base": "main"
-        },
-        {
-          "number": 82,
-          "title": "Promoción de develop a staging",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/82",
-          "updatedAt": "2026-12-11T17:05:44Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T17:05:44Z",
-          "headSha": "7ed48e829689fa4e860db954cbb6027e0dbd9538",
-          "base": "staging"
-        },
-        {
-          "number": 81,
-          "title": "Incluye las alternativas con existencia en la consulta de existencias",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/81",
-          "updatedAt": "2026-12-11T16:45:46Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T13:48:52Z",
-          "headSha": "5b2008bb2974994b6ead923be3c55d0bad1fb07d",
-          "base": "develop"
-        },
-        {
-          "number": 80,
-          "title": "Agrega pruebas de las pantallas web que no tenían",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/80",
-          "updatedAt": "2026-12-11T16:45:46Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T13:48:14Z",
-          "headSha": "46c8cf600f8f9cbd013936c8027bfc56470fdb41",
-          "base": "develop"
-        },
-        {
-          "number": 79,
-          "title": "Usa el formato del contrato en los errores previos al controlador",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/79",
-          "updatedAt": "2026-12-11T16:45:46Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T13:47:47Z",
-          "headSha": "0b6a7a26f5b7cb08e8330857e497c2fd05af7db5",
-          "base": "develop"
-        },
-        {
-          "number": 78,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/78",
-          "updatedAt": "2026-12-11T09:48:32Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:48:31Z",
-          "headSha": "ddf0d28cb339cbef13e1963df54d1b020abf9322",
-          "base": "main"
-        },
-        {
-          "number": 77,
-          "title": "Promoción de develop a staging",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/77",
-          "updatedAt": "2026-12-11T09:46:43Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:46:43Z",
-          "headSha": "2d721931adba3f21278a0fc11774aa04a17f0f77",
-          "base": "staging"
-        },
-        {
-          "number": 76,
-          "title": "Agrega a AngelOrnelas16 como revisor del código y las pruebas",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/76",
-          "updatedAt": "2026-12-11T09:45:24Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:43:30Z",
-          "headSha": "4ef94e3c6b1dbc216436d472ff850704646a47e3",
-          "base": "develop"
-        },
-        {
-          "number": 75,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/75",
-          "updatedAt": "2026-12-11T09:39:19Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:39:18Z",
-          "headSha": "1d088033dc146c0104dcca9f9a83d275ba970e17",
-          "base": "main"
-        },
-        {
-          "number": 74,
-          "title": "Promoción de develop a staging",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/74",
-          "updatedAt": "2026-12-11T09:37:44Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:37:44Z",
-          "headSha": "20be405890c8aa5074d2230983e1970f590bd7e3",
-          "base": "staging"
-        },
-        {
-          "number": 73,
-          "title": "Actualiza la documentación tras la auditoría",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/73",
-          "updatedAt": "2026-12-11T09:36:51Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:36:15Z",
-          "headSha": "f42cdde7bfafc89cbb05250dc642dd8e2d64c7a3",
-          "base": "develop"
-        },
-        {
-          "number": 72,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/72",
-          "updatedAt": "2026-12-11T09:26:54Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:26:54Z",
-          "headSha": "a348eebf5d4d2466d6abffc739bcd8170a49be14",
-          "base": "main"
-        },
-        {
-          "number": 71,
-          "title": "Promoción de develop a staging",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/71",
-          "updatedAt": "2026-12-11T09:25:15Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:25:15Z",
-          "headSha": "9d58eef7b3a1561e3ade91a407ed43daaedaebfa",
-          "base": "staging"
-        },
-        {
-          "number": 70,
-          "title": "Acepta PH como código de Piso Hospitalario",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/70",
-          "updatedAt": "2026-12-11T09:32:20Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:20:48Z",
-          "headSha": "52bd2f9e1b947df21a3b31994cbe3d01f8b83945",
-          "base": "develop"
-        },
-        {
-          "number": 69,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/69",
-          "updatedAt": "2026-12-11T08:43:13Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T08:43:13Z",
-          "headSha": "647286f9b72486c8a8e78519bdf874e86da608bd",
-          "base": "main"
-        },
-        {
-          "number": 68,
-          "title": "Promoción de develop a staging",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/68",
-          "updatedAt": "2026-12-11T08:41:37Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T08:41:37Z",
-          "headSha": "07b3809a8c4ea7c16c2ada2a4e424ee36a0212ab",
-          "base": "staging"
-        },
-        {
-          "number": 67,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/67",
-          "updatedAt": "2026-12-11T08:36:47Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T08:36:47Z",
-          "headSha": "1162ed0131d57d22ab4895c27a9ba9ab42e1a58c",
-          "base": "main"
-        },
-        {
-          "number": 66,
-          "title": "Integra SSO de Seguridad y token para Trabajo Social",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/66",
-          "updatedAt": "2026-12-11T08:46:46Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T08:33:33Z",
-          "headSha": "d001e7d372368b699efaddfff11f8ecbfaadb57a",
-          "base": "develop"
-        },
-        {
-          "number": 65,
-          "title": "Promoción de develop a staging",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/65",
-          "updatedAt": "2026-12-11T06:00:55Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T06:00:55Z",
-          "headSha": "00309badee0491f9cdd5558b6a01a4ffb2529d4f",
-          "base": "staging"
-        },
-        {
-          "number": 64,
-          "title": "Completa y corrige los README del módulo",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/64",
-          "updatedAt": "2026-12-11T08:37:39Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T05:55:56Z",
-          "headSha": "ee7057ed9c64f47f795e52da9120c50f80139216",
-          "base": "develop"
-        },
-        {
-          "number": 63,
-          "title": "Documentación de la integración con Expediente",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/63",
-          "updatedAt": "2026-12-11T08:37:39Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T05:25:50Z",
-          "headSha": "1f2c8e5100f9dc2548a7d30b5869df7054f953a1",
-          "base": "develop"
-        },
-        {
-          "number": 62,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/62",
-          "updatedAt": "2026-12-11T05:19:30Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T05:19:30Z",
-          "headSha": "041c1a036b11e8bcc714537cba508cc952e52298",
-          "base": "main"
-        },
-        {
-          "number": 61,
-          "title": "Promoción de develop a staging",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/61",
-          "updatedAt": "2026-12-11T05:16:50Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T05:16:50Z",
-          "headSha": "48a1a86fa7444f8890fcc13e4be4472df64813d0",
-          "base": "staging"
-        },
-        {
-          "number": 60,
-          "title": "Integración con Seguridad y corrección del ajuste de dosis sin laboratorios",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/60",
-          "updatedAt": "2026-12-11T08:37:39Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T05:12:18Z",
-          "headSha": "2dea87e50b1e5aca598acdb9f0974e9a82bc1821",
-          "base": "develop"
-        },
-        {
-          "number": 59,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/59",
-          "updatedAt": "2026-12-11T04:25:33Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T04:25:33Z",
-          "headSha": "d2ed7686432b864bd58e9befc217a3c30a8b452c",
-          "base": "main"
-        },
-        {
-          "number": 58,
-          "title": "Promoción de develop a staging",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/58",
-          "updatedAt": "2026-12-11T04:22:45Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T04:22:45Z",
-          "headSha": "667e2d34e917cdbcb22c4861edc16aeda909a3e6",
-          "base": "staging"
-        },
-        {
-          "number": 57,
-          "title": "Documentación: estado de entrega y carga de la base de datos",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/57",
-          "updatedAt": "2026-12-11T04:33:10Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T04:15:06Z",
-          "headSha": "a18f75114d64b8d89f3a5f75619269b46a941937",
-          "base": "develop"
-        },
-        {
-          "number": 56,
-          "title": "CDU-16, CDU-22, CDU-23, CDU-24, CDU-25, CDU-27, CDU-28, CDU-29, CDU-30, CDU-31: pantallas web restantes",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/56",
-          "updatedAt": "2026-12-11T03:57:18Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T03:57:18Z",
-          "headSha": "0ad601b66152395c653d9817d1668ba947099fe7",
-          "base": "develop"
-        },
-        {
-          "number": 55,
-          "title": "Documentación: estado actual de los casos de uso y de la interfaz web",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/55",
-          "updatedAt": "2026-12-11T04:33:10Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T03:36:37Z",
-          "headSha": "18e9d748cafc9b46c5ada23df611f9caaa676594",
-          "base": "develop"
-        },
-        {
-          "number": 54,
-          "title": "CDU-01 a CDU-10: vistas web en Farmacia.Web",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/54",
-          "updatedAt": "2026-12-11T03:10:39Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T03:10:39Z",
-          "headSha": "7bbc5af1425f0b00b83bed0123505e07497f889a",
-          "base": "develop"
-        },
-        {
-          "number": 53,
-          "title": "CDU-11, CDU-12, CDU-13, CDU-14, CDU-15, CDU-17, CDU-18, CDU-19, CDU-20, CDU-21, CDU-26: interfaz web de Farmacia",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/53",
-          "updatedAt": "2026-12-11T01:41:06Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T01:41:06Z",
-          "headSha": "58004b67892a1b010e11d8816915224ca3fb8d19",
-          "base": "develop"
-        },
-        {
-          "number": 52,
-          "title": "CI: actions.yml y artefacto de despliegue por rama (actionsvariables.yml)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/52",
-          "updatedAt": "2026-12-11T04:33:10Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T01:29:25Z",
-          "headSha": "5d69c989a3cd1d15a261d3905e4d5db0ad52f363",
-          "base": "develop"
-        },
-        {
-          "number": 51,
-          "title": "Documentación: casos de uso alineados con los issues y arquitectura del módulo",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/51",
-          "updatedAt": "2026-12-11T04:33:10Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T01:30:06Z",
-          "headSha": "96291664fdf06124b5a3f9eb85508d8d64f95f06",
-          "base": "develop"
-        },
-        {
-          "number": 50,
-          "title": "CDU-22, CDU-23, CDU-24, CDU-25, CDU-28, CDU-29, CDU-30 y CDU-31: casos asignados de Farmacia",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/50",
-          "updatedAt": "2026-12-11T01:53:30Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T01:53:30Z",
-          "headSha": "77a7cf2922b7d68949a221d5366fae08796a9328",
-          "base": "develop"
-        },
-        {
-          "number": 49,
-          "title": "Promoción de staging a main",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/49",
-          "updatedAt": "2026-12-10T23:37:47Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T23:37:47Z",
-          "headSha": "d309347bd72c25ae07a77c1010e72f452dd91a7b",
-          "base": "main"
-        },
-        {
-          "number": 48,
-          "title": "Promoción de develop a staging",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/48",
-          "updatedAt": "2026-12-10T23:33:25Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T23:33:25Z",
-          "headSha": "7e1b24b2c8774d98b702d157392b60b7d7730c55",
-          "base": "staging"
-        },
-        {
-          "number": 47,
-          "title": "CDU-12: ajuste posológico por falla renal o hepática",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/47",
-          "updatedAt": "2026-12-10T22:50:43Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T22:50:43Z",
-          "headSha": "ccc8177e54d17e91463dabd8c5c600e2213f22d0",
-          "base": "develop"
-        },
-        {
-          "number": 46,
-          "title": "CDU-11: validación de dosis máxima, vía de administración y alertas de alto riesgo y LASA",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/46",
-          "updatedAt": "2026-12-10T20:48:30Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T20:48:30Z",
-          "headSha": "d806bbf7c17edd38d755937c03736b3dc358ab88",
-          "base": "develop"
-        },
-        {
-          "number": 45,
-          "title": "CDU-18: control de condiciones ambientales, fotoprotección y resguardo",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/45",
-          "updatedAt": "2026-12-10T20:30:08Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T20:30:08Z",
-          "headSha": "45ead256e89efa0666c91c8bb784e831ba2a56da",
-          "base": "develop"
-        },
-        {
-          "number": 44,
-          "title": "CDU-21: bitácora de requerimientos intermodulares (qué pedir)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/44",
-          "updatedAt": "2026-12-10T20:23:27Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T20:23:27Z",
-          "headSha": "cef27d87e349743ab5d65c29aa6cd1635fcdbb28",
-          "base": "develop"
-        },
-        {
-          "number": 43,
-          "title": "CDU-10, CDU-11, CDU-16: interacciones no bloqueantes y formato FRACCION en FAR-1",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/43",
-          "updatedAt": "2026-12-10T19:58:45Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T19:58:45Z",
-          "headSha": "ce88bffdbdd91030c83ed88425361bddf8e875f1",
-          "base": "develop"
-        },
-        {
-          "number": 42,
-          "title": "CDU-13, CDU-15, CDU-19, CDU-20: bloqueo de lote, semáforo de caducidades, baja técnica y libro de narcóticos",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/42",
-          "updatedAt": "2026-12-10T18:30:25Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T18:30:25Z",
-          "headSha": "4c77bfef6a4c6b1f66b43d6161e41c94f17ae8e6",
-          "base": "develop"
-        },
-        {
-          "number": 41,
-          "title": "CDU-17, CDU-26: cliente Almacén, cadena de frío y recepción técnica de lotes",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/41",
-          "updatedAt": "2026-12-10T18:20:48Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T18:20:47Z",
-          "headSha": "5ba73935802be651d1acc96e09abecb0662137ca",
-          "base": "develop"
-        },
-        {
-          "number": 40,
-          "title": "CDU-14: registro y consulta de SRAM (FAR-11, FAR-12)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/40",
-          "updatedAt": "2026-12-10T18:07:33Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T18:07:33Z",
-          "headSha": "69836d0ccd280078418f7471cae8c74a86aadea3",
-          "base": "develop"
-        },
-        {
-          "number": 39,
-          "title": "CDU-01 a CDU-09, CDU-16, CDU-27: API CQRS .NET 10 y contratos FAR-1 a FAR-10",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/39",
-          "updatedAt": "2026-12-10T16:39:31Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T16:39:31Z",
-          "headSha": "81cdd70d4f7d5d7b4cca4bb58d42dfb166c4e055",
-          "base": "develop"
-        },
-        {
-          "number": 38,
-          "title": "CDU-16: Base de datos PostgreSQL del módulo de Farmacia",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/38",
-          "updatedAt": "2026-12-11T04:36:28Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T00:28:07Z",
-          "headSha": "e30329c986a3fea4159b035b451cc6bcea15e368",
-          "base": "develop"
-        },
-        {
-          "number": 37,
-          "title": "CDU-01..CDU-31: alinea catálogo de casos de uso v3.0",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Farmacias/pull/37",
-          "updatedAt": "2026-12-03T22:52:50Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-03T22:52:50Z",
-          "headSha": "a69266c27e8250577e9353dd1eee207195c4def3",
-          "base": "develop"
-        }
-      ],
+      "pulls": null,
       "recentRuns": [
         {
           "id": 50146005381,
@@ -38002,10 +36448,12 @@
       ],
       "components": {
         "issues": "ok",
-        "pulls": "ok",
+        "pulls": "error",
         "ci": "ok"
       },
-      "warnings": [],
+      "warnings": [
+        "No se pudo actualizar pulls; no equivale a ausencia de actividad."
+      ],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -38023,9 +36471,9 @@
       "defaultBranch": "develop",
       "integrationBranch": "develop",
       "visibility": "public",
-      "status": "ok",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "status": "parcial",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [
         {
           "name": "develop",
@@ -38954,7 +37402,7 @@
         }
       ],
       "issues": [],
-      "pulls": [],
+      "pulls": null,
       "recentRuns": [
         {
           "id": 49238524930,
@@ -39219,10 +37667,12 @@
       ],
       "components": {
         "issues": "ok",
-        "pulls": "ok",
+        "pulls": "error",
         "ci": "ok"
       },
-      "warnings": [],
+      "warnings": [
+        "No se pudo actualizar pulls; no equivale a ausencia de actividad."
+      ],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -39240,9 +37690,9 @@
       "defaultBranch": "develop",
       "integrationBranch": "develop",
       "visibility": "public",
-      "status": "ok",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "status": "parcial",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [
         {
           "name": "develop",
@@ -63169,284 +61619,7 @@
         }
       ],
       "issues": [],
-      "pulls": [
-        {
-          "number": 23,
-          "title": "Parte 23: citas de seguimiento con Consulta Externa",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/23",
-          "updatedAt": "2026-12-14T06:36:07Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T06:36:06Z",
-          "headSha": "c757a5c0277ad94969cb33eb068fd1bdb4b5a4e9",
-          "base": "develop"
-        },
-        {
-          "number": 22,
-          "title": "Parte 22: token propio por módulo",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/22",
-          "updatedAt": "2026-12-14T03:40:48Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T03:40:48Z",
-          "headSha": "345a14add783c74068896a62cf8168854eae6a80",
-          "base": "develop"
-        },
-        {
-          "number": 21,
-          "title": "Parte 21: moduloOrigen HOS para Imagenología",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/21",
-          "updatedAt": "2026-12-14T00:17:42Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T00:17:42Z",
-          "headSha": "50570e2ee928b90702a56b3d40f3d9d006a14a83",
-          "base": "develop"
-        },
-        {
-          "number": 20,
-          "title": "Parte 20: Docker para Piso",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/20",
-          "updatedAt": "2026-12-13T23:18:28Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-13T23:18:28Z",
-          "headSha": "75101484250505d5ac1b07368f9bc348223d9e40",
-          "base": "develop"
-        },
-        {
-          "number": 19,
-          "title": "Parte 19: roles HOS_* de Seguridad",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/19",
-          "updatedAt": "2026-12-11T16:54:46Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T16:54:46Z",
-          "headSha": "967cec8157e829855e2e5fc3f86c8899c9d3346d",
-          "base": "develop"
-        },
-        {
-          "number": 18,
-          "title": "Parte 18: token de servicio desde Seguridad",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/18",
-          "updatedAt": "2026-12-11T10:02:38Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T10:02:37Z",
-          "headSha": "68a48a77a925ebe2af34b504182ed3cc9e60b4c1",
-          "base": "develop"
-        },
-        {
-          "number": 17,
-          "title": "Parte 17: ajustes para el OpenAPI de Banco de Sangre",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/17",
-          "updatedAt": "2026-12-11T09:56:41Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:56:41Z",
-          "headSha": "7bf80e67fd811fd2c50fce37f402f46997be43d5",
-          "base": "develop"
-        },
-        {
-          "number": 16,
-          "title": "Parte 16: dosis unitaria con tipoDespacho y camaOSala",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/16",
-          "updatedAt": "2026-12-11T09:44:41Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:44:40Z",
-          "headSha": "35067c15add80affb1adf54b953c942b703926c2",
-          "base": "develop"
-        },
-        {
-          "number": 15,
-          "title": "Parte 15: código HOS, formato de Expediente y token de pruebas",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/15",
-          "updatedAt": "2026-12-11T09:19:44Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:19:44Z",
-          "headSha": "7e5b0ad53f7c8946096568ab75c4122149341089",
-          "base": "develop"
-        },
-        {
-          "number": 14,
-          "title": "Parte 14: reportes de falla e insumos con formato de Almacén.",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/14",
-          "updatedAt": "2026-12-11T08:41:24Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T08:41:23Z",
-          "headSha": "06bf01be8e4d804302ea472443c9059d6ce3911a",
-          "base": "develop"
-        },
-        {
-          "number": 13,
-          "title": "Parte 13: claveOrigen para Quirófano",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/13",
-          "updatedAt": "2026-12-11T07:47:00Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T07:47:00Z",
-          "headSha": "ac0179fa711a965944b2010d2f7859c982bb5bf0",
-          "base": "develop"
-        },
-        {
-          "number": 12,
-          "title": "Parte 12: Formato de Farmacia",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/12",
-          "updatedAt": "2026-12-11T06:16:03Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T06:16:03Z",
-          "headSha": "f5e1a6410b4c69c59a457036cd0f4cf328d10589",
-          "base": "develop"
-        },
-        {
-          "number": 11,
-          "title": "Parte 11: Recepción de sangre",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/11",
-          "updatedAt": "2026-12-11T06:05:28Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T06:05:28Z",
-          "headSha": "9e27a3cda17b8741959aac132c97bf74f792ec87",
-          "base": "develop"
-        },
-        {
-          "number": 10,
-          "title": "Parte 10: Formato de Almacén",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/10",
-          "updatedAt": "2026-12-11T05:58:36Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T05:58:35Z",
-          "headSha": "06a665ecebd78381a545204a6603509708b0a066",
-          "base": "develop"
-        },
-        {
-          "number": 9,
-          "title": "Parte 9: Pedidos a todos los módulos",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/9",
-          "updatedAt": "2026-12-11T03:28:03Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T03:28:03Z",
-          "headSha": "015820aca41fc3d4f375f032c1ea850b0c5a0a6c",
-          "base": "develop"
-        },
-        {
-          "number": 8,
-          "title": "Parte 8: Interfaz Angular",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/8",
-          "updatedAt": "2026-12-11T00:37:53Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T00:37:53Z",
-          "headSha": "c8772c98e9b0244ba4166b356a766f1bcc13babe",
-          "base": "develop"
-        },
-        {
-          "number": 7,
-          "title": "Parte 7: Agenda del médico",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/7",
-          "updatedAt": "2026-12-11T00:13:06Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T00:13:06Z",
-          "headSha": "d407134461f5508573a3cc1e9556e5cad71244ff",
-          "base": "develop"
-        },
-        {
-          "number": 6,
-          "title": "Parte 6: Pruebas",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/6",
-          "updatedAt": "2026-12-11T00:07:37Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T00:07:37Z",
-          "headSha": "857783a40bc32ed798358e5b123a4f3dcec15984",
-          "base": "develop"
-        },
-        {
-          "number": 5,
-          "title": "Parte 5: Pedidos a módulos",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/5",
-          "updatedAt": "2026-12-10T23:41:18Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T23:41:18Z",
-          "headSha": "24991f98b39a59143ccfb855bb6ca5fc6c7b8849",
-          "base": "develop"
-        },
-        {
-          "number": 4,
-          "title": "Parte 4: Atención clínica",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/4",
-          "updatedAt": "2026-12-10T23:34:56Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T23:34:56Z",
-          "headSha": "a40b78ce726a2c49aeb270d6a3be139ffee85008",
-          "base": "develop"
-        },
-        {
-          "number": 3,
-          "title": "Parte 3: Endpoints PH",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/3",
-          "updatedAt": "2026-12-10T21:48:44Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T21:48:44Z",
-          "headSha": "fa02dba330a89e638470323e5e455f4011d90ca3",
-          "base": "develop"
-        },
-        {
-          "number": 2,
-          "title": "Parte 2: Base de datos",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/2",
-          "updatedAt": "2026-12-10T21:40:20Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T21:40:20Z",
-          "headSha": "cd90e14cf5dd0d3db3adc2928df4d6933a7edb46",
-          "base": "develop"
-        },
-        {
-          "number": 1,
-          "title": "Parte 1: Estructura base",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_PisoHospitalario/pull/1",
-          "updatedAt": "2026-12-10T21:34:00Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T21:34:00Z",
-          "headSha": "dffc9063e3e8deb334e8c7adfca87d5bc64417aa",
-          "base": "develop"
-        }
-      ],
+      "pulls": null,
       "recentRuns": [
         {
           "id": 49228053585,
@@ -63681,10 +61854,12 @@
       ],
       "components": {
         "issues": "ok",
-        "pulls": "ok",
+        "pulls": "error",
         "ci": "ok"
       },
-      "warnings": [],
+      "warnings": [
+        "No se pudo actualizar pulls; no equivale a ausencia de actividad."
+      ],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -63702,9 +61877,9 @@
       "defaultBranch": "develop",
       "integrationBranch": "develop",
       "visibility": "public",
-      "status": "ok",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "status": "parcial",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [
         {
           "name": "develop",
@@ -68804,500 +66979,7 @@
           ]
         }
       ],
-      "pulls": [
-        {
-          "number": 81,
-          "title": "docs(readme): explicar cómo levantar Quirófano desde otro módulo",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/81",
-          "updatedAt": "2026-12-14T07:35:22Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T07:35:18Z",
-          "headSha": "d5ade3a2841fb8100fe9428ec0c70d4e8c146cfe",
-          "base": "develop"
-        },
-        {
-          "number": 78,
-          "title": "fix: ajustar Farmacia, ficha, reposición y equipo quirúrgico",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/78",
-          "updatedAt": "2026-12-14T05:49:32Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T05:49:26Z",
-          "headSha": "0dc159d862a1d1fe9386efacfcd8617a0b3d8219",
-          "base": "develop"
-        },
-        {
-          "number": 77,
-          "title": "feat: ajustar los cruces con Almacén a lo acordado",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/77",
-          "updatedAt": "2026-12-13T00:27:03Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-13T00:26:59Z",
-          "headSha": "c3d2a5b0f445e580b7e11cdb2f98ad92a2493071",
-          "base": "develop"
-        },
-        {
-          "number": 75,
-          "title": "feat: adoptar el estandar de Seguridad Informatica v1.3",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/75",
-          "updatedAt": "2026-12-12T23:53:16Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-12T23:53:12Z",
-          "headSha": "b213bbd3b6864c2a9884001e19dd8cc517806928",
-          "base": "develop"
-        },
-        {
-          "number": 73,
-          "title": "feat(web): interfaz guiada por el estado de la cirugia",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/73",
-          "updatedAt": "2026-12-12T08:12:34Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-12T08:12:30Z",
-          "headSha": "35481ff423157c940f1b81ad0731a80650d97b41",
-          "base": "develop"
-        },
-        {
-          "number": 71,
-          "title": "feat(api): permitir consultar el programa del dia sin token",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/71",
-          "updatedAt": "2026-12-11T07:13:34Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T07:13:30Z",
-          "headSha": "4aaec0662cdad576e0c8075a3d19fd6d7089d19a",
-          "base": "develop"
-        },
-        {
-          "number": 69,
-          "title": "fix(sangre): mandar idOperacionOrigen al cancelar una solicitud",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/69",
-          "updatedAt": "2026-12-11T06:59:52Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T06:59:49Z",
-          "headSha": "5a09b00e50cdc961ba860fc6d1f5682873e0f3c3",
-          "base": "develop"
-        },
-        {
-          "number": 67,
-          "title": "feat(web): hacer mas clara la interfaz web",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/67",
-          "updatedAt": "2026-12-11T05:51:17Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T05:51:14Z",
-          "headSha": "98cbdffdeb89976d4b61c2ee46b3e483c7512736",
-          "base": "develop"
-        },
-        {
-          "number": 65,
-          "title": "feat(api): firmar con la llave comun hacia los modulos que la aceptan",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/65",
-          "updatedAt": "2026-12-11T04:35:38Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T04:35:35Z",
-          "headSha": "c8214b291eba4273714c8b8910adf5cc69391a7e",
-          "base": "develop"
-        },
-        {
-          "number": 63,
-          "title": "feat(api): aceptar tokens de la llave comun en la API externa",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/63",
-          "updatedAt": "2026-12-11T03:18:07Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T03:18:03Z",
-          "headSha": "27c26511aef8d6aec296c5c574cc4aab357cddac",
-          "base": "develop"
-        },
-        {
-          "number": 61,
-          "title": "test(api): casos comunes a todo el modulo (QX-C)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/61",
-          "updatedAt": "2026-12-11T02:53:47Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T02:53:44Z",
-          "headSha": "866c7bc4cc5032a303570f2646b20ce61c7c6f2a",
-          "base": "develop"
-        },
-        {
-          "number": 60,
-          "title": "feat(api): registrar incidencias y eventos adversos (QX-14)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/60",
-          "updatedAt": "2026-12-11T02:41:21Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T02:41:18Z",
-          "headSha": "a3b8be80f598a083b11ae7a0023627bf0b1e1f4e",
-          "base": "develop"
-        },
-        {
-          "number": 59,
-          "title": "feat(api): pedir a Farmacia los medicamentos de una cirugia (QX-22)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/59",
-          "updatedAt": "2026-12-11T02:32:38Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T02:32:35Z",
-          "headSha": "6abb4a95813d2f49d8012f3ca94d179518758c7e",
-          "base": "develop"
-        },
-        {
-          "number": 58,
-          "title": "feat(api): priorizar cirugias y retrasarlas ante una emergencia (QX-21)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/58",
-          "updatedAt": "2026-12-11T02:16:11Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T02:16:07Z",
-          "headSha": "6eafa5e28f83ce236457fa73fcdfc804d8732f53",
-          "base": "develop"
-        },
-        {
-          "number": 57,
-          "title": "feat(api): bitacora de accesos para Seguridad (REC-003)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/57",
-          "updatedAt": "2026-12-11T01:57:04Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T01:57:01Z",
-          "headSha": "20e274f89e8dc780903b6f4c5baea3553bc793ae",
-          "base": "develop"
-        },
-        {
-          "number": 56,
-          "title": "feat(api): pedir a Almacen la reposicion de insumos (QX-18)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/56",
-          "updatedAt": "2026-12-11T01:46:04Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T01:45:59Z",
-          "headSha": "52b2ba47a296cd09d6f8aff6db59d7e8479424e8",
-          "base": "develop"
-        },
-        {
-          "number": 55,
-          "title": "feat(api): registrar y consultar la bitacora del quirofano (QX-15)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/55",
-          "updatedAt": "2026-12-11T00:14:36Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T00:14:33Z",
-          "headSha": "a0f4563c7a89f378123e840656f75accbbd8a603",
-          "base": "develop"
-        },
-        {
-          "number": 54,
-          "title": "feat(api): programa quirurgico del dia (QX-19)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/54",
-          "updatedAt": "2026-12-10T23:53:25Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T23:53:22Z",
-          "headSha": "a22b9744d9d989e6e036e4b6317602f307cfa56c",
-          "base": "develop"
-        },
-        {
-          "number": 53,
-          "title": "feat(api): registrar consumos y avisar a Almacen y Banco (QX-10)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/53",
-          "updatedAt": "2026-12-10T23:43:14Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T23:43:11Z",
-          "headSha": "61d2dc8fdfa67d69a29e84bdf8b56bd212598ca9",
-          "base": "develop"
-        },
-        {
-          "number": 52,
-          "title": "feat(api): pedir y confirmar estudios de imagen (QX-12)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/52",
-          "updatedAt": "2026-12-10T22:41:01Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T22:40:57Z",
-          "headSha": "0882fadbf33aff424876dbd9fae72aba97569ce5",
-          "base": "develop"
-        },
-        {
-          "number": 51,
-          "title": "feat(api): pedir sangre urgente durante la cirugia (QX-11)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/51",
-          "updatedAt": "2026-12-10T22:20:45Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T22:20:41Z",
-          "headSha": "281081c9933037bf1c2eec19613fbb65c7f9ece3",
-          "base": "develop"
-        },
-        {
-          "number": 50,
-          "title": "feat(qx-04): reprogramar, suspender o cancelar una cirugia",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/50",
-          "updatedAt": "2026-12-10T21:53:34Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T21:53:29Z",
-          "headSha": "e04443eb30f8c1408d6513977df292470172920d",
-          "base": "develop"
-        },
-        {
-          "number": 49,
-          "title": "feat(qx-09): registrar la nota postoperatoria y enviarla a Expediente",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/49",
-          "updatedAt": "2026-12-10T21:33:53Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T21:33:47Z",
-          "headSha": "47387f017cff34e1863530fffbe1471b3df7071a",
-          "base": "develop"
-        },
-        {
-          "number": 48,
-          "title": "feat(qx-08): registrar la anestesia y enviar la nota a Expediente",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/48",
-          "updatedAt": "2026-12-10T21:11:43Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T21:11:38Z",
-          "headSha": "be37af7d7c9fe467d3deb719baaf5195709e2753",
-          "base": "develop"
-        },
-        {
-          "number": 47,
-          "title": "feat(qx-13): entregar al paciente a Piso para su recuperacion",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/47",
-          "updatedAt": "2026-12-10T20:57:04Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T20:56:59Z",
-          "headSha": "158bd6ac7319c0eb7874c36fa8ee065290a8aad9",
-          "base": "develop"
-        },
-        {
-          "number": 46,
-          "title": "feat(qx-06): verificacion preoperatoria con TS, Expediente y BS",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/46",
-          "updatedAt": "2026-12-10T20:43:05Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T20:43:01Z",
-          "headSha": "cd1dd0b5855f632fbb727658ccd7ba4abcf362e6",
-          "base": "develop"
-        },
-        {
-          "number": 45,
-          "title": "feat(api): asignar equipo quirurgico validado con Trabajo Social (QX-05)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/45",
-          "updatedAt": "2026-12-10T18:27:34Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T18:27:30Z",
-          "headSha": "2f99a9dbaa00324c78275c45919aa7d419fee7af",
-          "base": "develop"
-        },
-        {
-          "number": 44,
-          "title": "feat(api): lista de cirugia segura, conteo y terminacion (QX-07)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/44",
-          "updatedAt": "2026-12-10T18:17:27Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T18:17:24Z",
-          "headSha": "e58a9a83f81f10025c1647fdaf7bd64cc6001ce4",
-          "base": "develop"
-        },
-        {
-          "number": 43,
-          "title": "feat(api): programar cirugias con sangre y cama de recuperacion (QX-03)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/43",
-          "updatedAt": "2026-12-10T18:01:17Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T18:01:13Z",
-          "headSha": "430ea937c9da03d7ace9e8e5e87cefa523ec03bc",
-          "base": "develop"
-        },
-        {
-          "number": 42,
-          "title": "feat(api): recibir y rechazar solicitudes de cirugia (QX-02)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/42",
-          "updatedAt": "2026-12-10T17:39:09Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T17:39:06Z",
-          "headSha": "810382b3af2f2cc4e45653cbdafe92f6b3d9c57c",
-          "base": "develop"
-        },
-        {
-          "number": 41,
-          "title": "feat(api): administrar salas quirurgicas (QX-01)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/41",
-          "updatedAt": "2026-12-10T17:17:22Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T17:17:18Z",
-          "headSha": "f780f04aa4702cc41674da7e439adbc9cce29f6b",
-          "base": "develop"
-        },
-        {
-          "number": 40,
-          "title": "feat(api): alinea el modulo con CONTRATO-HOSPITAL v0.2",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/40",
-          "updatedAt": "2026-12-10T16:32:34Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T16:32:30Z",
-          "headSha": "e4fafe66781d5bb86e06abc60b71c17048f44a54",
-          "base": "develop"
-        },
-        {
-          "number": 39,
-          "title": "feat(api): limite de peticiones por usuario y por cuenta",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/39",
-          "updatedAt": "2026-12-10T16:12:27Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T16:12:23Z",
-          "headSha": "11e176cdceaed0a702c50a321db6fc8a0123e3c0",
-          "base": "develop"
-        },
-        {
-          "number": 37,
-          "title": "ci(actions): ci con umbral de cobertura y cd por ssh",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/37",
-          "updatedAt": "2026-12-10T15:18:38Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T15:18:34Z",
-          "headSha": "8f4c04502098e5ef2dfdfc7ae9c219232e8926dd",
-          "base": "develop"
-        },
-        {
-          "number": 36,
-          "title": "feat(simuladores): mappings de WireMock de ENV-001 a ENV-017",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/36",
-          "updatedAt": "2026-12-10T14:58:04Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T14:58:00Z",
-          "headSha": "4375f685159c2627350b4bce74ef04149046bfd4",
-          "base": "develop"
-        },
-        {
-          "number": 34,
-          "title": "feat(web): interfaz web base con inicio de sesion y csp",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/34",
-          "updatedAt": "2026-12-10T11:05:01Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T11:04:58Z",
-          "headSha": "61b022d0288c30e748a043e73e7b550b469f13e9",
-          "base": "develop"
-        },
-        {
-          "number": 33,
-          "title": "feat(auth): autenticacion, swagger y seguridad de la api",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/33",
-          "updatedAt": "2026-12-10T10:51:41Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T10:51:38Z",
-          "headSha": "b2097db7d814e75d92c1e8df497d21abd546a4ff",
-          "base": "develop"
-        },
-        {
-          "number": 32,
-          "title": "build(compose): agrega Docker Compose con bases, api, web y simuladores",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/32",
-          "updatedAt": "2026-12-10T10:13:17Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T10:13:13Z",
-          "headSha": "d80b42068d58bc83ac9ba576e4024113f50f9426",
-          "base": "develop"
-        },
-        {
-          "number": 31,
-          "title": "feat(database): agrega esquema base y replicacion de PostgreSQL 18",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/31",
-          "updatedAt": "2026-12-10T09:35:44Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T09:35:40Z",
-          "headSha": "44cca93fc58e2b1313ad8339b7de7169f6c3068e",
-          "base": "develop"
-        },
-        {
-          "number": 30,
-          "title": "build(solucion): ajusta la estructura de la solucion de Quirofano",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/30",
-          "updatedAt": "2026-12-10T09:10:45Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T09:10:41Z",
-          "headSha": "e6d8a52c83f8235259634c98b380eb74d5a66b22",
-          "base": "develop"
-        },
-        {
-          "number": 1,
-          "title": "Implementa estructura y workflows",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_Quirofano/pull/1",
-          "updatedAt": "2026-12-07T07:09:36Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-07T07:09:36Z",
-          "headSha": "c6ec487e3d7c6bf4bd19916765066d43b2caa663",
-          "base": "develop"
-        }
-      ],
+      "pulls": null,
       "recentRuns": [
         {
           "id": 49236485895,
@@ -69602,10 +67284,12 @@
       ],
       "components": {
         "issues": "ok",
-        "pulls": "ok",
+        "pulls": "error",
         "ci": "ok"
       },
-      "warnings": [],
+      "warnings": [
+        "No se pudo actualizar pulls; no equivale a ausencia de actividad."
+      ],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -69623,9 +67307,9 @@
       "defaultBranch": "develop",
       "integrationBranch": "develop",
       "visibility": "public",
-      "status": "ok",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "status": "parcial",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [
         {
           "name": "develop",
@@ -86958,176 +84642,7 @@
         }
       ],
       "issues": [],
-      "pulls": [
-        {
-          "number": 14,
-          "title": "Usar los tokens de Seguridad con Quirófano",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/14",
-          "updatedAt": "2026-12-14T16:25:06Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T16:25:06Z",
-          "headSha": "709b436caae7b4d08347d0d9b08878e1e48fec43",
-          "base": "develop"
-        },
-        {
-          "number": 13,
-          "title": "Conectar Trabajo Social con los módulos reales",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/13",
-          "updatedAt": "2026-12-14T07:17:58Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T07:17:58Z",
-          "headSha": "e80432a2a6e3a13a88e080eb15ae5eda00c925fd",
-          "base": "develop"
-        },
-        {
-          "number": 12,
-          "title": "feat(trabajo-social): listar pacientes con caso y mostrar sus datos e…",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/12",
-          "updatedAt": "2026-12-11T16:08:51Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T16:08:51Z",
-          "headSha": "5ba42d5b73ed6a95b9abf7702716f5111ae51e6b",
-          "base": "develop"
-        },
-        {
-          "number": 11,
-          "title": "feat(trabajo-social): integracion con Almacen, cambio de estado de so…",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/11",
-          "updatedAt": "2026-12-11T15:36:09Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T15:36:09Z",
-          "headSha": "216acd895b546b8ba80b464d2aabb38517ac0caf",
-          "base": "develop"
-        },
-        {
-          "number": 10,
-          "title": "Feature/integracion piso seguridad",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/10",
-          "updatedAt": "2026-12-11T09:04:18Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T09:04:17Z",
-          "headSha": "6fd578cd273e514255ec8b5aaa5f36a72ab146f7",
-          "base": "develop"
-        },
-        {
-          "number": 9,
-          "title": "Agrega el frontend Angular de Trabajo Social",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/9",
-          "updatedAt": "2026-12-11T07:51:06Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T07:51:06Z",
-          "headSha": "0f262d2b5599d3e7e4eba518841b384205441603",
-          "base": "develop"
-        },
-        {
-          "number": 8,
-          "title": "feat(integración): avisos Urgencias, clientes Piso y Consulta Externa…",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/8",
-          "updatedAt": "2026-12-11T05:46:59Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-11T05:46:59Z",
-          "headSha": "3881a3ddb76c2a53a68ed18af2123ec8e1eb9a08",
-          "base": "develop"
-        },
-        {
-          "number": 7,
-          "title": "feat(integración): endpoints externos, Piso y auth RS256/JWKS",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/7",
-          "updatedAt": "2026-12-10T07:48:09Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T07:48:09Z",
-          "headSha": "f5fca4e0a26f6106b822ac03d69f90eb4b361af9",
-          "base": "develop"
-        },
-        {
-          "number": 6,
-          "title": "Recursos Humanos, roles por módulo e integración (Persona 3)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/6",
-          "updatedAt": "2026-12-10T05:09:13Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T05:09:13Z",
-          "headSha": "13804ba4be185852288c8c6f04c1d3b99f488469",
-          "base": "develop"
-        },
-        {
-          "number": 5,
-          "title": "Feature/atencion egreso",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/5",
-          "updatedAt": "2026-12-10T04:17:04Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T04:17:04Z",
-          "headSha": "0c34469822d63f3c83ae66e4d085d653434add29",
-          "base": "develop"
-        },
-        {
-          "number": 4,
-          "title": "Feature/api base",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/4",
-          "updatedAt": "2026-12-10T04:11:49Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-10T04:11:49Z",
-          "headSha": "681670cbc51589907cc52f939b795ee203a82046",
-          "base": "develop"
-        },
-        {
-          "number": 3,
-          "title": "test: agrega proyecto de pruebas xUnit (TAIH_TrabajoSocial.Test)",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/3",
-          "updatedAt": "2026-12-09T06:53:59Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-09T06:53:59Z",
-          "headSha": "ac26bc224fd19d9e0cee7c96c6f498d838de77ec",
-          "base": "develop"
-        },
-        {
-          "number": 2,
-          "title": "feat(api): estructura base .NET con CQRS/MediatR y casos de P1",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/2",
-          "updatedAt": "2026-12-09T06:32:48Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-09T06:32:48Z",
-          "headSha": "1e38705c14f5340b28cd86dc3147e094170191f1",
-          "base": "develop"
-        },
-        {
-          "number": 1,
-          "title": "feat(bd): base de datos Trabajo Social + RH en SQL Server con réplica",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAIH_TrabajoSocial/pull/1",
-          "updatedAt": "2026-12-09T04:54:30Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-09T04:54:30Z",
-          "headSha": "fdba1ffcaf67461d3bb3c704df53e1c0addd4929",
-          "base": "develop"
-        }
-      ],
+      "pulls": null,
       "recentRuns": [
         {
           "id": 49333760581,
@@ -87282,10 +84797,12 @@
       ],
       "components": {
         "issues": "ok",
-        "pulls": "ok",
+        "pulls": "error",
         "ci": "ok"
       },
-      "warnings": [],
+      "warnings": [
+        "No se pudo actualizar pulls; no equivale a ausencia de actividad."
+      ],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -87303,9 +84820,9 @@
       "defaultBranch": "develop",
       "integrationBranch": "develop",
       "visibility": "public",
-      "status": "ok",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "status": "parcial",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [
         {
           "name": "develop",
@@ -90903,7 +88420,7 @@
         }
       ],
       "issues": [],
-      "pulls": [],
+      "pulls": null,
       "recentRuns": [
         {
           "id": 49229140608,
@@ -91208,10 +88725,12 @@
       ],
       "components": {
         "issues": "ok",
-        "pulls": "ok",
+        "pulls": "error",
         "ci": "ok"
       },
-      "warnings": [],
+      "warnings": [
+        "No se pudo actualizar pulls; no equivale a ausencia de actividad."
+      ],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -91229,9 +88748,9 @@
       "defaultBranch": "develop",
       "integrationBranch": "develop",
       "visibility": "public",
-      "status": "ok",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "status": "parcial",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [
         {
           "name": "develop",
@@ -102304,20 +99823,7 @@
         }
       ],
       "issues": [],
-      "pulls": [
-        {
-          "number": 1,
-          "title": "Integrar la versión de revisión de Banco de Sangre en develop",
-          "state": "closed",
-          "url": "https://github.com/ITD-CoordinacionCC/TAHI_BancoSangre/pull/1",
-          "updatedAt": "2026-12-14T10:04:30Z",
-          "labels": [],
-          "assignees": [],
-          "mergedAt": "2026-12-14T10:04:30Z",
-          "headSha": "459919866b5ca0832f6a88dfce1495d800c94c01",
-          "base": "develop"
-        }
-      ],
+      "pulls": null,
       "recentRuns": [
         {
           "id": 49259800466,
@@ -102332,10 +99838,12 @@
       ],
       "components": {
         "issues": "ok",
-        "pulls": "ok",
+        "pulls": "error",
         "ci": "ok"
       },
-      "warnings": [],
+      "warnings": [
+        "No se pudo actualizar pulls; no equivale a ausencia de actividad."
+      ],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -111360,8 +108868,8 @@
       "name": "Documentacion institucional SIIT",
       "repository": "ITD-CoordinacionCC/itd.siit.docs",
       "status": "vacio",
-      "indexedAt": "2026-12-20T10:59:49.464Z",
-      "lastAttemptAt": "2026-12-20T10:59:49.464Z",
+      "indexedAt": "2026-12-20T11:28:40.944Z",
+      "lastAttemptAt": "2026-12-20T11:28:40.944Z",
       "branches": [],
       "coverage": "Solo metadatos y ramas; el contenido documental requiere revision."
     }
