@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T18:22:23.902Z",
+  "generatedAt": "2026-12-21T19:12:51.657Z",
   "collectionMethod": "github-rest",
   "project": {
     "name": "SILERIO · Hospital Index",
@@ -191,8 +191,8 @@
       "integrationBranch": "features/develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-21T18:22:23.902Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [
         {
           "name": "features/develop",
@@ -1654,9 +1654,9 @@
       "defaultBranch": "develop",
       "integrationBranch": "develop",
       "visibility": "public",
-      "status": "error",
-      "indexedAt": "2026-12-21T17:52:06.380Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "status": "ok",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [
         {
           "name": "develop",
@@ -14570,9 +14570,7 @@
         "pulls": "ok",
         "ci": "ok"
       },
-      "warnings": [
-        "Sincronización fallida. Se conserva la última evidencia disponible; no se verificó el estado actual."
-      ],
+      "warnings": [],
       "coverage": {
         "branches": "todas las configuradas",
         "files": "árbol de archivos por SHA; no análisis semántico completo",
@@ -14591,8 +14589,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-21T18:22:23.902Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [
         {
           "name": "develop",
@@ -20030,8 +20028,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-21T18:22:23.902Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [
         {
           "name": "develop",
@@ -21671,8 +21669,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-21T18:22:23.902Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [
         {
           "name": "develop",
@@ -38026,8 +38024,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-21T18:22:23.902Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [
         {
           "name": "develop",
@@ -39243,8 +39241,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-21T18:22:23.902Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [
         {
           "name": "develop",
@@ -63705,8 +63703,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-21T18:22:23.902Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [
         {
           "name": "develop",
@@ -69626,8 +69624,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-21T18:22:23.902Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [
         {
           "name": "develop",
@@ -87306,8 +87304,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-21T18:22:23.902Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [
         {
           "name": "develop",
@@ -91232,8 +91230,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-21T18:22:23.902Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [
         {
           "name": "develop",
@@ -111362,8 +111360,8 @@
       "name": "Documentacion institucional SIIT",
       "repository": "ITD-CoordinacionCC/itd.siit.docs",
       "status": "vacio",
-      "indexedAt": "2026-12-21T18:22:23.902Z",
-      "lastAttemptAt": "2026-12-21T18:22:23.902Z",
+      "indexedAt": "2026-12-21T19:12:51.657Z",
+      "lastAttemptAt": "2026-12-21T19:12:51.657Z",
       "branches": [],
       "coverage": "Solo metadatos y ramas; el contenido documental requiere revision."
     }
