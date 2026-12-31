@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T16:18:08.581Z",
+  "generatedAt": "2026-12-31T17:08:30.117Z",
   "collectionMethod": "github-rest",
   "project": {
     "name": "SILERIO · Hospital Index",
@@ -191,8 +191,8 @@
       "integrationBranch": "features/develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [
         {
           "name": "features/develop",
@@ -1715,8 +1715,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [
         {
           "name": "develop",
@@ -14649,8 +14649,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [
         {
           "name": "develop",
@@ -20088,8 +20088,8 @@
       "integrationBranch": "main",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [
         {
           "name": "develop",
@@ -21729,8 +21729,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [
         {
           "name": "develop",
@@ -38084,8 +38084,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [
         {
           "name": "develop",
@@ -39301,8 +39301,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [
         {
           "name": "develop",
@@ -63763,8 +63763,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [
         {
           "name": "develop",
@@ -69684,8 +69684,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [
         {
           "name": "develop",
@@ -87364,8 +87364,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [
         {
           "name": "develop",
@@ -91290,8 +91290,8 @@
       "integrationBranch": "develop",
       "visibility": "public",
       "status": "ok",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [
         {
           "name": "develop",
@@ -111420,8 +111420,8 @@
       "name": "Documentacion institucional SIIT",
       "repository": "ITD-CoordinacionCC/itd.siit.docs",
       "status": "vacio",
-      "indexedAt": "2026-12-31T16:18:08.581Z",
-      "lastAttemptAt": "2026-12-31T16:18:08.581Z",
+      "indexedAt": "2026-12-31T17:08:30.117Z",
+      "lastAttemptAt": "2026-12-31T17:08:30.117Z",
       "branches": [],
       "coverage": "Solo metadatos y ramas; el contenido documental requiere revision."
     }
